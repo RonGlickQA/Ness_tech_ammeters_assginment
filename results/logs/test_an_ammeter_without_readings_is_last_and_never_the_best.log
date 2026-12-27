@@ -1,0 +1,11 @@
+2026-12-27 08:33:32,687 INFO    ammeter.tests: START functional.py::test_an_ammeter_without_readings_is_last_and_never_the_best (run 2026-12-27_08-33-23_c738)
+2026-12-27 08:33:32,689 INFO    ammeter.tests: STEP  rank an ammeter with no readings against one with readings
+2026-12-27 08:33:32,696 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:33:32,697 INFO    ammeter.framework: Consistency ranking: entes, greenlee
+2026-12-27 08:33:32,697 DEBUG   ammeter.tests: ranking: {'ranking': [{'ammeter_type': 'entes', 'relative_spread': 0.47140452079103173, 'samples_used': 2, 'samples_failed': 0}, {'ammeter_type': 'greenlee', 'relative_spread': None, 'samples_used': 0, 'samples_failed': 2}], 'most_consistent': 'entes'}
+2026-12-27 08:33:32,697 INFO    ammeter.tests: PASS  rank an ammeter with no readings against one with readings
+2026-12-27 08:33:32,697 INFO    ammeter.tests: STEP  no ammeter has readings
+2026-12-27 08:33:32,702 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:33:32,702 INFO    ammeter.framework: Consistency ranking: greenlee
+2026-12-27 08:33:32,703 INFO    ammeter.tests: PASS  no ammeter has readings
+2026-12-27 08:33:32,704 INFO    ammeter.tests: END   test_an_ammeter_without_readings_is_last_and_never_the_best: PASSED, 2 of 2 steps passed

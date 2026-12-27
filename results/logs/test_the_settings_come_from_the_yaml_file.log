@@ -1,0 +1,14 @@
+2026-12-27 08:32:56,244 INFO    ammeter.tests: START sanity.py::test_the_settings_come_from_the_yaml_file (run 2026-12-27_08-32-51_23df)
+2026-12-27 08:32:56,250 WARNING ammeter.tests: On purpose: a stand-in device on port 5000 answers b'2.5'
+2026-12-27 08:32:56,252 INFO    ammeter.tests: STEP  load a config file of our own and run with it
+2026-12-27 08:32:56,254 INFO    ammeter.framework: Configuration loaded from C:\Users\user\AppData\Local\Temp\pytest-of-user\pytest-2184\test_the_settings_come_from_th0\bench.yaml
+2026-12-27 08:32:56,254 INFO    ammeter.framework: bench: sampling started: 3 measurements at 30 Hz over 0.1 s
+2026-12-27 08:32:56,270 DEBUG   ammeter.framework: bench: measured 2.5 A
+2026-12-27 08:32:56,316 DEBUG   ammeter.framework: bench: measured 2.5 A
+2026-12-27 08:32:56,347 DEBUG   ammeter.framework: bench: measured 2.5 A
+2026-12-27 08:32:56,348 INFO    ammeter.framework: bench: sampling finished: 3 ok, 0 failed
+2026-12-27 08:32:56,351 INFO    ammeter.framework: bench: statistics {'max': 2.5}
+2026-12-27 08:32:56,352 INFO    ammeter.framework: Saved run 2026-12-27_08-32-51_23df to C:\Users\user\AppData\Local\Temp\pytest-of-user\pytest-2184\test_the_settings_come_from_th0\archive
+2026-12-27 08:32:56,352 DEBUG   ammeter.tests: saved 2026-12-27_08-32-51_23df
+2026-12-27 08:32:56,352 INFO    ammeter.tests: PASS  load a config file of our own and run with it
+2026-12-27 08:32:56,354 INFO    ammeter.tests: END   test_the_settings_come_from_the_yaml_file: PASSED, 1 of 1 steps passed

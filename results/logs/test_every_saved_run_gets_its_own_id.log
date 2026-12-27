@@ -1,0 +1,14 @@
+2026-12-27 08:33:29,219 INFO    ammeter.tests: START functional.py::test_every_saved_run_gets_its_own_id (run 2026-12-27_08-33-23_c738)
+2026-12-27 08:33:29,222 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:33:29,223 INFO    ammeter.tests: STEP  save three runs
+2026-12-27 08:33:29,224 INFO    ammeter.framework: greenlee: statistics {'mean': 1.5, 'median': 1.5, 'std_dev': 0.7071067811865476, 'min': 1.0, 'max': 2.0}
+2026-12-27 08:33:29,224 INFO    ammeter.framework: Saved run 2026-12-27_08-33-23_c738 to C:\Users\user\AppData\Local\Temp\pytest-of-user\pytest-2186\test_every_saved_run_gets_its_0
+2026-12-27 08:33:29,225 INFO    ammeter.framework: greenlee: statistics {'mean': 1.5, 'median': 1.5, 'std_dev': 0.7071067811865476, 'min': 1.0, 'max': 2.0}
+2026-12-27 08:33:29,225 INFO    ammeter.framework: Saved run 2026-12-27_08-33-23_c738_02 to C:\Users\user\AppData\Local\Temp\pytest-of-user\pytest-2186\test_every_saved_run_gets_its_0
+2026-12-27 08:33:29,229 INFO    ammeter.framework: greenlee: statistics {'mean': 1.5, 'median': 1.5, 'std_dev': 0.7071067811865476, 'min': 1.0, 'max': 2.0}
+2026-12-27 08:33:29,229 INFO    ammeter.framework: Saved run 2026-12-27_08-33-23_c738_03 to C:\Users\user\AppData\Local\Temp\pytest-of-user\pytest-2186\test_every_saved_run_gets_its_0
+2026-12-27 08:33:29,229 DEBUG   ammeter.tests: IDs: ['2026-12-27_08-33-23_c738', '2026-12-27_08-33-23_c738_02', '2026-12-27_08-33-23_c738_03']
+2026-12-27 08:33:29,229 INFO    ammeter.tests: PASS  save three runs
+2026-12-27 08:33:29,229 INFO    ammeter.tests: STEP  three different IDs and three files
+2026-12-27 08:33:29,229 INFO    ammeter.tests: PASS  three different IDs and three files
+2026-12-27 08:33:29,230 INFO    ammeter.tests: END   test_every_saved_run_gets_its_own_id: PASSED, 2 of 2 steps passed

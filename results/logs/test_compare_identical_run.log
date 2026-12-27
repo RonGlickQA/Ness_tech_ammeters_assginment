@@ -1,0 +1,30 @@
+2026-12-27 08:33:29,258 INFO    ammeter.tests: START functional.py::test_compare_identical_run (run 2026-12-27_08-33-23_c738)
+2026-12-27 08:33:29,260 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:33:29,261 INFO    ammeter.tests: STEP  compare a saved run with itself
+2026-12-27 08:33:29,261 INFO    ammeter.framework: greenlee: statistics {'mean': 3.0, 'median': 3.0, 'std_dev': 1.8257418583505538, 'min': 1.0, 'max': 5.0}
+2026-12-27 08:33:29,261 INFO    ammeter.framework: Saved run 2026-12-27_08-33-23_c738 to C:\Users\user\AppData\Local\Temp\pytest-of-user\pytest-2186\test_compare_identical_run0
+2026-12-27 08:33:29,262 DEBUG   ammeter.framework: Loaded saved run 2026-12-27_08-33-23_c738
+2026-12-27 08:33:29,262 DEBUG   ammeter.framework: Loaded saved run 2026-12-27_08-33-23_c738
+2026-12-27 08:33:29,262 INFO    ammeter.framework: Compared saved runs 2026-12-27_08-33-23_c738 and 2026-12-27_08-33-23_c738
+2026-12-27 08:33:29,262 DEBUG   ammeter.tests: comparison: {'same_sampling': True, 'ammeters': {'greenlee': {'mean': {'first': 3.0, 'second': 3.0, 'change': 0.0}, 'median': {'first': 3.0, 'second': 3.0, 'change': 0.0}, 'std_dev': {'first': 1.8257418583505538, 'second': 1.8257418583505538, 'change': 0.0}, 'min': {'first': 1.0, 'second': 1.0, 'change': 0.0}, 'max': {'first': 5.0, 'second': 5.0, 'change': 0.0}}}, 'not_in_both': []}
+2026-12-27 08:33:29,262 INFO    ammeter.tests: PASS  compare a saved run with itself
+2026-12-27 08:33:29,262 INFO    ammeter.tests: STEP  compare two separate saves of the same readings
+2026-12-27 08:33:29,263 INFO    ammeter.framework: greenlee: statistics {'mean': 3.0, 'median': 3.0, 'std_dev': 1.8257418583505538, 'min': 1.0, 'max': 5.0}
+2026-12-27 08:33:29,263 INFO    ammeter.framework: Saved run 2026-12-27_08-33-23_c738_02 to C:\Users\user\AppData\Local\Temp\pytest-of-user\pytest-2186\test_compare_identical_run0
+2026-12-27 08:33:29,263 DEBUG   ammeter.framework: Loaded saved run 2026-12-27_08-33-23_c738
+2026-12-27 08:33:29,263 DEBUG   ammeter.framework: Loaded saved run 2026-12-27_08-33-23_c738_02
+2026-12-27 08:33:29,263 INFO    ammeter.framework: Compared saved runs 2026-12-27_08-33-23_c738 and 2026-12-27_08-33-23_c738_02
+2026-12-27 08:33:29,263 INFO    ammeter.tests: PASS  compare two separate saves of the same readings
+2026-12-27 08:33:29,263 INFO    ammeter.tests: STEP  --compare prints a change of zero for every statistic
+2026-12-27 08:33:29,263 DEBUG   ammeter.framework: Loaded saved run 2026-12-27_08-33-23_c738
+2026-12-27 08:33:29,264 DEBUG   ammeter.framework: Loaded saved run 2026-12-27_08-33-23_c738
+2026-12-27 08:33:29,264 INFO    ammeter.framework: Compared saved runs 2026-12-27_08-33-23_c738 and 2026-12-27_08-33-23_c738
+2026-12-27 08:33:29,264 INFO    ammeter.main: Comparison of greenlee:
+          2026-12-27_08-33-23_c738  2026-12-27_08-33-23_c738      Change
+mean                        3.0000                    3.0000      0.0000
+median                      3.0000                    3.0000      0.0000
+std_dev                     1.8257                    1.8257      0.0000
+min                         1.0000                    1.0000      0.0000
+max                         5.0000                    5.0000      0.0000
+2026-12-27 08:33:29,264 INFO    ammeter.tests: PASS  --compare prints a change of zero for every statistic
+2026-12-27 08:33:29,264 INFO    ammeter.tests: END   test_compare_identical_run: PASSED, 3 of 3 steps passed

@@ -1,0 +1,16 @@
+2026-12-27 08:33:29,293 INFO    ammeter.tests: START functional.py::test_two_runs_are_compared_statistic_by_statistic (run 2026-12-27_08-33-23_c738)
+2026-12-27 08:33:29,296 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:33:29,297 INFO    ammeter.tests: STEP  save two runs
+2026-12-27 08:33:29,299 INFO    ammeter.framework: greenlee: statistics {'mean': 2.0, 'median': 2.0, 'std_dev': 1.4142135623730951, 'min': 1.0, 'max': 3.0}
+2026-12-27 08:33:29,299 INFO    ammeter.framework: entes: statistics {'mean': 15.0, 'median': 15.0, 'std_dev': 7.0710678118654755, 'min': 10.0, 'max': 20.0}
+2026-12-27 08:33:29,299 INFO    ammeter.framework: Saved run 2026-12-27_08-33-23_c738 to C:\Users\user\AppData\Local\Temp\pytest-of-user\pytest-2186\test_two_runs_are_compared_sta0
+2026-12-27 08:33:29,299 INFO    ammeter.framework: greenlee: statistics {'mean': 4.0, 'median': 4.0, 'std_dev': 2.8284271247461903, 'min': 2.0, 'max': 6.0}
+2026-12-27 08:33:29,300 INFO    ammeter.framework: Saved run 2026-12-27_08-33-23_c738_02 to C:\Users\user\AppData\Local\Temp\pytest-of-user\pytest-2186\test_two_runs_are_compared_sta0
+2026-12-27 08:33:29,300 INFO    ammeter.tests: PASS  save two runs
+2026-12-27 08:33:29,300 INFO    ammeter.tests: STEP  compare them
+2026-12-27 08:33:29,300 DEBUG   ammeter.framework: Loaded saved run 2026-12-27_08-33-23_c738
+2026-12-27 08:33:29,300 DEBUG   ammeter.framework: Loaded saved run 2026-12-27_08-33-23_c738_02
+2026-12-27 08:33:29,300 INFO    ammeter.framework: Compared saved runs 2026-12-27_08-33-23_c738 and 2026-12-27_08-33-23_c738_02
+2026-12-27 08:33:29,300 DEBUG   ammeter.tests: comparison: {'same_sampling': True, 'ammeters': {'greenlee': {'mean': {'first': 2.0, 'second': 4.0, 'change': 2.0}, 'median': {'first': 2.0, 'second': 4.0, 'change': 2.0}, 'std_dev': {'first': 1.4142135623730951, 'second': 2.8284271247461903, 'change': 1.4142135623730951}, 'min': {'first': 1.0, 'second': 2.0, 'change': 1.0}, 'max': {'first': 3.0, 'second': 6.0, 'change': 3.0}}}, 'not_in_both': ['entes']}
+2026-12-27 08:33:29,300 INFO    ammeter.tests: PASS  compare them
+2026-12-27 08:33:29,300 INFO    ammeter.tests: END   test_two_runs_are_compared_statistic_by_statistic: PASSED, 2 of 2 steps passed

@@ -1,0 +1,75 @@
+2026-12-27 08:32:51,784 INFO    ammeter.tests: START sanity.py::test_sampling_gives_valid_readings_and_statistics (run 2026-12-27_08-32-51_23df)
+2026-12-27 08:32:51,792 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:32:51,795 INFO    ammeter.emulator: GreenleeAmmeter is running on port 5000
+2026-12-27 08:32:51,795 INFO    ammeter.emulator: CircutorAmmeter is running on port 5002
+2026-12-27 08:32:51,796 INFO    ammeter.emulator: EntesAmmeter is running on port 5001
+2026-12-27 08:32:51,799 INFO    ammeter.tests: STEP  sample greenlee 5 times
+2026-12-27 08:32:51,799 INFO    ammeter.framework: greenlee: sampling started: 5 measurements at 20 Hz over 0.25 s
+2026-12-27 08:32:51,817 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:47381
+2026-12-27 08:32:51,818 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.12383950540199574
+2026-12-27 08:32:51,819 DEBUG   ammeter.framework: greenlee: measured 0.12383950540199574 A
+2026-12-27 08:32:51,864 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:47382
+2026-12-27 08:32:51,865 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.5213417491813235
+2026-12-27 08:32:51,866 DEBUG   ammeter.framework: greenlee: measured 0.5213417491813235 A
+2026-12-27 08:32:51,926 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:47383
+2026-12-27 08:32:51,927 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.46272489278622625
+2026-12-27 08:32:51,932 DEBUG   ammeter.framework: greenlee: measured 0.46272489278622625 A
+2026-12-27 08:32:51,973 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:47384
+2026-12-27 08:32:51,974 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.09856822712966162
+2026-12-27 08:32:51,975 DEBUG   ammeter.framework: greenlee: measured 0.09856822712966162 A
+2026-12-27 08:32:52,020 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:47385
+2026-12-27 08:32:52,020 DEBUG   ammeter.emulator: GreenleeAmmeter replied 1.4673171865946084
+2026-12-27 08:32:52,021 DEBUG   ammeter.framework: greenlee: measured 1.4673171865946084 A
+2026-12-27 08:32:52,021 INFO    ammeter.framework: greenlee: sampling finished: 5 ok, 0 failed
+2026-12-27 08:32:52,022 DEBUG   ammeter.tests: readings (A): [0.12383950540199574, 0.5213417491813235, 0.46272489278622625, 0.09856822712966162, 1.4673171865946084]
+2026-12-27 08:32:52,022 INFO    ammeter.tests: PASS  sample greenlee 5 times
+2026-12-27 08:32:52,022 INFO    ammeter.tests: STEP  check the statistics of greenlee
+2026-12-27 08:32:52,023 DEBUG   ammeter.tests: metrics: {'mean': 0.5347583122187631, 'median': 0.46272489278622625, 'std_dev': 0.5554617286505387, 'min': 0.09856822712966162, 'max': 1.4673171865946084}
+2026-12-27 08:32:52,023 INFO    ammeter.tests: PASS  check the statistics of greenlee
+2026-12-27 08:32:52,030 INFO    ammeter.tests: STEP  sample entes 5 times
+2026-12-27 08:32:52,030 INFO    ammeter.framework: entes: sampling started: 5 measurements at 20 Hz over 0.25 s
+2026-12-27 08:32:52,050 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:47386
+2026-12-27 08:32:52,051 DEBUG   ammeter.emulator: EntesAmmeter replied 91.11952269216677
+2026-12-27 08:32:52,052 DEBUG   ammeter.framework: entes: measured 91.11952269216677 A
+2026-12-27 08:32:52,096 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:47387
+2026-12-27 08:32:52,098 DEBUG   ammeter.emulator: EntesAmmeter replied 111.29903305173733
+2026-12-27 08:32:52,100 DEBUG   ammeter.framework: entes: measured 111.29903305173733 A
+2026-12-27 08:32:52,144 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:47388
+2026-12-27 08:32:52,145 DEBUG   ammeter.emulator: EntesAmmeter replied 67.21496398727768
+2026-12-27 08:32:52,147 DEBUG   ammeter.framework: entes: measured 67.21496398727768 A
+2026-12-27 08:32:52,183 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:47389
+2026-12-27 08:32:52,184 DEBUG   ammeter.emulator: EntesAmmeter replied 20.956328520761403
+2026-12-27 08:32:52,185 DEBUG   ammeter.framework: entes: measured 20.956328520761403 A
+2026-12-27 08:32:52,234 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:47390
+2026-12-27 08:32:52,235 DEBUG   ammeter.emulator: EntesAmmeter replied 99.29750970600631
+2026-12-27 08:32:52,236 DEBUG   ammeter.framework: entes: measured 99.29750970600631 A
+2026-12-27 08:32:52,237 INFO    ammeter.framework: entes: sampling finished: 5 ok, 0 failed
+2026-12-27 08:32:52,237 DEBUG   ammeter.tests: readings (A): [91.11952269216677, 111.29903305173733, 67.21496398727768, 20.956328520761403, 99.29750970600631]
+2026-12-27 08:32:52,237 INFO    ammeter.tests: PASS  sample entes 5 times
+2026-12-27 08:32:52,238 INFO    ammeter.tests: STEP  check the statistics of entes
+2026-12-27 08:32:52,238 DEBUG   ammeter.tests: metrics: {'mean': 77.9774715915899, 'median': 91.11952269216677, 'std_dev': 35.724033638117824, 'min': 20.956328520761403, 'max': 111.29903305173733}
+2026-12-27 08:32:52,239 INFO    ammeter.tests: PASS  check the statistics of entes
+2026-12-27 08:32:52,248 INFO    ammeter.tests: STEP  sample circutor 5 times
+2026-12-27 08:32:52,248 INFO    ammeter.framework: circutor: sampling started: 5 measurements at 20 Hz over 0.25 s
+2026-12-27 08:32:52,252 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:47391
+2026-12-27 08:32:52,253 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.015214912067759104
+2026-12-27 08:32:52,253 DEBUG   ammeter.framework: circutor: measured 0.015214912067759104 A
+2026-12-27 08:32:52,317 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:47392
+2026-12-27 08:32:52,321 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.030156231178517116
+2026-12-27 08:32:52,323 DEBUG   ammeter.framework: circutor: measured 0.030156231178517116 A
+2026-12-27 08:32:52,366 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:47393
+2026-12-27 08:32:52,368 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.020447499111608945
+2026-12-27 08:32:52,369 DEBUG   ammeter.framework: circutor: measured 0.020447499111608945 A
+2026-12-27 08:32:52,412 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:47394
+2026-12-27 08:32:52,412 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.006882105721748221
+2026-12-27 08:32:52,413 DEBUG   ammeter.framework: circutor: measured 0.006882105721748221 A
+2026-12-27 08:32:52,473 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:47395
+2026-12-27 08:32:52,474 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.02301094763660063
+2026-12-27 08:32:52,474 DEBUG   ammeter.framework: circutor: measured 0.02301094763660063 A
+2026-12-27 08:32:52,475 INFO    ammeter.framework: circutor: sampling finished: 5 ok, 0 failed
+2026-12-27 08:32:52,475 DEBUG   ammeter.tests: readings (A): [0.015214912067759104, 0.030156231178517116, 0.020447499111608945, 0.006882105721748221, 0.02301094763660063]
+2026-12-27 08:32:52,475 INFO    ammeter.tests: PASS  sample circutor 5 times
+2026-12-27 08:32:52,475 INFO    ammeter.tests: STEP  check the statistics of circutor
+2026-12-27 08:32:52,475 DEBUG   ammeter.tests: metrics: {'mean': 0.019142339143246805, 'median': 0.020447499111608945, 'std_dev': 0.008713687493899468, 'min': 0.006882105721748221, 'max': 0.030156231178517116}
+2026-12-27 08:32:52,476 INFO    ammeter.tests: PASS  check the statistics of circutor
+2026-12-27 08:32:52,480 INFO    ammeter.tests: END   test_sampling_gives_valid_readings_and_statistics: PASSED, 6 of 6 steps passed

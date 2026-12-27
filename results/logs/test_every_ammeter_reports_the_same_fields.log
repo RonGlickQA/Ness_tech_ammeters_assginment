@@ -1,0 +1,24 @@
+2026-12-27 08:32:51,720 INFO    ammeter.tests: START sanity.py::test_every_ammeter_reports_the_same_fields (run 2026-12-27_08-32-51_23df)
+2026-12-27 08:32:51,728 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:32:51,731 INFO    ammeter.emulator: GreenleeAmmeter is running on port 5000
+2026-12-27 08:32:51,732 INFO    ammeter.emulator: CircutorAmmeter is running on port 5002
+2026-12-27 08:32:51,733 INFO    ammeter.emulator: EntesAmmeter is running on port 5001
+2026-12-27 08:32:51,737 INFO    ammeter.tests: STEP  check the result fields of greenlee
+2026-12-27 08:32:51,740 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:47378
+2026-12-27 08:32:51,741 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.053164745712007425
+2026-12-27 08:32:51,742 DEBUG   ammeter.framework: greenlee: measured 0.053164745712007425 A
+2026-12-27 08:32:51,742 DEBUG   ammeter.tests: fields: ['ammeter_type', 'current_a', 'error', 'status', 'timestamp']
+2026-12-27 08:32:51,742 INFO    ammeter.tests: PASS  check the result fields of greenlee
+2026-12-27 08:32:51,748 INFO    ammeter.tests: STEP  check the result fields of entes
+2026-12-27 08:32:51,751 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:47379
+2026-12-27 08:32:51,751 DEBUG   ammeter.emulator: EntesAmmeter replied 30.071027521109897
+2026-12-27 08:32:51,752 DEBUG   ammeter.framework: entes: measured 30.071027521109897 A
+2026-12-27 08:32:51,752 DEBUG   ammeter.tests: fields: ['ammeter_type', 'current_a', 'error', 'status', 'timestamp']
+2026-12-27 08:32:51,752 INFO    ammeter.tests: PASS  check the result fields of entes
+2026-12-27 08:32:51,754 INFO    ammeter.tests: STEP  check the result fields of circutor
+2026-12-27 08:32:51,770 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:47380
+2026-12-27 08:32:51,772 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.015008703551442302
+2026-12-27 08:32:51,773 DEBUG   ammeter.framework: circutor: measured 0.015008703551442302 A
+2026-12-27 08:32:51,773 DEBUG   ammeter.tests: fields: ['ammeter_type', 'current_a', 'error', 'status', 'timestamp']
+2026-12-27 08:32:51,773 INFO    ammeter.tests: PASS  check the result fields of circutor
+2026-12-27 08:32:51,780 INFO    ammeter.tests: END   test_every_ammeter_reports_the_same_fields: PASSED, 3 of 3 steps passed

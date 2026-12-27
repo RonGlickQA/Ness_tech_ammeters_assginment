@@ -1,0 +1,14 @@
+# Personal work log
+work.md
+changes.md
+
+# Execution logs
+#results/logs/
+
+# Local virtual environment and Python cache
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Editor settings
+.idea/

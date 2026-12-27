@@ -1,0 +1,5 @@
+2026-12-27 08:33:08,630 INFO    ammeter.tests: START invalid.py::test_an_unknown_statistic_is_refused (run 2026-12-27_08-32-59_3834)
+2026-12-27 08:33:08,632 INFO    ammeter.tests: STEP  ask for the statistic 'mode'
+2026-12-27 08:33:08,640 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:33:08,641 INFO    ammeter.tests: PASS  ask for the statistic 'mode'
+2026-12-27 08:33:08,644 INFO    ammeter.tests: END   test_an_unknown_statistic_is_refused: PASSED, 1 of 1 steps passed

@@ -1,0 +1,6 @@
+2026-12-27 08:32:56,356 INFO    ammeter.tests: START sanity.py::test_measuring_does_not_load_the_charting_library (run 2026-12-27_08-32-51_23df)
+2026-12-27 08:32:56,357 INFO    ammeter.tests: STEP  import the framework in a new Python and look for matplotlib
+2026-12-27 08:32:56,623 DEBUG   ammeter.tests: exit code 0: False
+
+2026-12-27 08:32:56,623 INFO    ammeter.tests: PASS  import the framework in a new Python and look for matplotlib
+2026-12-27 08:32:56,624 INFO    ammeter.tests: END   test_measuring_does_not_load_the_charting_library: PASSED, 1 of 1 steps passed

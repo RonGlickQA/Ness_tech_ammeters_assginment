@@ -1,0 +1,9 @@
+2026-12-27 08:32:59,769 INFO    ammeter.tests: START invalid.py::test_a_measurement_reports_an_error_and_no_value (run 2026-12-27_08-32-59_3834)
+2026-12-27 08:32:59,770 WARNING ammeter.tests: On purpose: greenlee points at port 5000, where nothing can answer
+2026-12-27 08:32:59,773 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:32:59,773 DEBUG   ammeter.tests: Test setup: greenlee uses port 5000
+2026-12-27 08:32:59,773 INFO    ammeter.tests: STEP  read greenlee and expect an error
+2026-12-27 08:33:01,837 WARNING ammeter.framework: greenlee: measurement failed: ConnectionRefusedError: [WinError 10061] No connection could be made because the target machine actively refused it
+2026-12-27 08:33:01,837 DEBUG   ammeter.tests: result: {'ammeter_type': 'greenlee', 'status': 'error', 'current_a': None, 'timestamp': '2026-12-27T06:32:59.774068+00:00', 'error': 'ConnectionRefusedError: [WinError 10061] No connection could be made because the target machine actively refused it'}
+2026-12-27 08:33:01,837 INFO    ammeter.tests: PASS  read greenlee and expect an error
+2026-12-27 08:33:01,840 INFO    ammeter.tests: END   test_a_measurement_reports_an_error_and_no_value: PASSED, 1 of 1 steps passed

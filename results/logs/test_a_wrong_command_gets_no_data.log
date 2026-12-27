@@ -1,0 +1,15 @@
+2026-12-27 08:33:06,601 INFO    ammeter.tests: START invalid.py::test_a_wrong_command_gets_no_data (run 2026-12-27_08-32-59_3834)
+2026-12-27 08:33:06,603 INFO    ammeter.tests: STEP  start the emulators
+2026-12-27 08:33:06,613 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:33:06,618 INFO    ammeter.emulator: CircutorAmmeter is running on port 5002
+2026-12-27 08:33:06,618 INFO    ammeter.emulator: GreenleeAmmeter is running on port 5000
+2026-12-27 08:33:06,619 INFO    ammeter.emulator: EntesAmmeter is running on port 5001
+2026-12-27 08:33:06,620 INFO    ammeter.tests: PASS  start the emulators
+2026-12-27 08:33:06,620 INFO    ammeter.tests: STEP  send greenlee a wrong command
+2026-12-27 08:33:06,620 WARNING ammeter.tests: On purpose: greenlee gets the command MEASURE_SOMETHING_ELSE
+2026-12-27 08:33:06,638 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_SOMETHING_ELSE' from 127.0.0.1:47504
+2026-12-27 08:33:06,638 WARNING ammeter.emulator: GreenleeAmmeter ignored an unknown command: b'MEASURE_SOMETHING_ELSE'
+2026-12-27 08:33:06,639 WARNING ammeter.framework: greenlee: measurement failed: No data received (wrong command, or the device did not answer)
+2026-12-27 08:33:06,640 DEBUG   ammeter.tests: result: {'ammeter_type': 'greenlee', 'status': 'error', 'current_a': None, 'timestamp': '2026-12-27T06:33:06.620998+00:00', 'error': 'No data received (wrong command, or the device did not answer)'}
+2026-12-27 08:33:06,640 INFO    ammeter.tests: PASS  send greenlee a wrong command
+2026-12-27 08:33:06,646 INFO    ammeter.tests: END   test_a_wrong_command_gets_no_data: PASSED, 2 of 2 steps passed

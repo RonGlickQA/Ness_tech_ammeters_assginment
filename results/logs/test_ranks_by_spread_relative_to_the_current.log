@@ -1,0 +1,7 @@
+2026-12-27 08:33:32,676 INFO    ammeter.tests: START functional.py::test_ranks_by_spread_relative_to_the_current (run 2026-12-27_08-33-23_c738)
+2026-12-27 08:33:32,677 INFO    ammeter.tests: STEP  rank a steady large current against a noisy small one
+2026-12-27 08:33:32,681 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:33:32,682 INFO    ammeter.framework: Consistency ranking: entes, circutor
+2026-12-27 08:33:32,682 DEBUG   ammeter.tests: ranking: {'ranking': [{'ammeter_type': 'entes', 'relative_spread': 0.01, 'samples_used': 3, 'samples_failed': 0}, {'ammeter_type': 'circutor', 'relative_spread': 0.5, 'samples_used': 3, 'samples_failed': 0}], 'most_consistent': 'entes'}
+2026-12-27 08:33:32,683 INFO    ammeter.tests: PASS  rank a steady large current against a noisy small one
+2026-12-27 08:33:32,684 INFO    ammeter.tests: END   test_ranks_by_spread_relative_to_the_current: PASSED, 1 of 1 steps passed

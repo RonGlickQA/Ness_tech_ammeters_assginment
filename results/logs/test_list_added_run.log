@@ -1,0 +1,21 @@
+2026-12-27 08:33:29,231 INFO    ammeter.tests: START functional.py::test_list_added_run (run 2026-12-27_08-33-23_c738)
+2026-12-27 08:33:29,235 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:33:29,235 INFO    ammeter.tests: STEP  save two runs and list them
+2026-12-27 08:33:29,236 INFO    ammeter.framework: greenlee: statistics {'mean': 1.5, 'median': 1.5, 'std_dev': 0.7071067811865476, 'min': 1.0, 'max': 2.0}
+2026-12-27 08:33:29,236 INFO    ammeter.framework: Saved run 2026-12-27_08-33-23_c738 to C:\Users\user\AppData\Local\Temp\pytest-of-user\pytest-2186\test_list_added_run0
+2026-12-27 08:33:29,237 INFO    ammeter.framework: greenlee: statistics {'mean': 1.5, 'median': 1.5, 'std_dev': 0.7071067811865476, 'min': 1.0, 'max': 2.0}
+2026-12-27 08:33:29,237 INFO    ammeter.framework: Saved run 2026-12-27_08-33-23_c738_02 to C:\Users\user\AppData\Local\Temp\pytest-of-user\pytest-2186\test_list_added_run0
+2026-12-27 08:33:29,237 DEBUG   ammeter.framework: Loaded saved run 2026-12-27_08-33-23_c738
+2026-12-27 08:33:29,238 DEBUG   ammeter.framework: Loaded saved run 2026-12-27_08-33-23_c738_02
+2026-12-27 08:33:29,238 INFO    ammeter.framework: Listed 2 saved runs in C:\Users\user\AppData\Local\Temp\pytest-of-user\pytest-2186\test_list_added_run0
+2026-12-27 08:33:29,238 INFO    ammeter.tests: PASS  save two runs and list them
+2026-12-27 08:33:29,238 INFO    ammeter.tests: STEP  save a third run: the list grows by one and the new run comes last
+2026-12-27 08:33:29,240 INFO    ammeter.framework: entes: statistics {'mean': 11.0, 'median': 11.0, 'std_dev': 1.4142135623730951, 'min': 10.0, 'max': 12.0}
+2026-12-27 08:33:29,240 INFO    ammeter.framework: Saved run 2026-12-27_08-33-23_c738_03 to C:\Users\user\AppData\Local\Temp\pytest-of-user\pytest-2186\test_list_added_run0
+2026-12-27 08:33:29,240 DEBUG   ammeter.framework: Loaded saved run 2026-12-27_08-33-23_c738
+2026-12-27 08:33:29,240 DEBUG   ammeter.framework: Loaded saved run 2026-12-27_08-33-23_c738_02
+2026-12-27 08:33:29,240 DEBUG   ammeter.framework: Loaded saved run 2026-12-27_08-33-23_c738_03
+2026-12-27 08:33:29,240 INFO    ammeter.framework: Listed 3 saved runs in C:\Users\user\AppData\Local\Temp\pytest-of-user\pytest-2186\test_list_added_run0
+2026-12-27 08:33:29,240 DEBUG   ammeter.tests: listed: ['2026-12-27_08-33-23_c738', '2026-12-27_08-33-23_c738_02', '2026-12-27_08-33-23_c738_03']
+2026-12-27 08:33:29,240 INFO    ammeter.tests: PASS  save a third run: the list grows by one and the new run comes last
+2026-12-27 08:33:29,241 INFO    ammeter.tests: END   test_list_added_run: PASSED, 2 of 2 steps passed

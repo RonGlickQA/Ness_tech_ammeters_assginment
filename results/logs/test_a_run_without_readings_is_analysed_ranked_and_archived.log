@@ -1,0 +1,27 @@
+2026-12-27 08:33:11,342 INFO    ammeter.tests: START invalid.py::test_a_run_without_readings_is_analysed_ranked_and_archived (run 2026-12-27_08-32-59_3834)
+2026-12-27 08:33:11,360 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:33:11,362 WARNING ammeter.tests: On purpose: greenlee points at port 5000, where nothing can answer
+2026-12-27 08:33:11,369 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:33:11,369 DEBUG   ammeter.tests: Test setup: greenlee uses port 5000
+2026-12-27 08:33:11,372 WARNING ammeter.tests: On purpose: a stand-in device on port 5001 answers b'10'
+2026-12-27 08:33:11,372 INFO    ammeter.tests: STEP  sample a missing and a working ammeter
+2026-12-27 08:33:11,372 INFO    ammeter.framework: greenlee: sampling started: 2 measurements at 20 Hz over 0.1 s
+2026-12-27 08:33:13,430 WARNING ammeter.framework: greenlee: measurement failed: ConnectionRefusedError: [WinError 10061] No connection could be made because the target machine actively refused it
+2026-12-27 08:33:15,471 WARNING ammeter.framework: greenlee: measurement failed: ConnectionRefusedError: [WinError 10061] No connection could be made because the target machine actively refused it
+2026-12-27 08:33:15,472 INFO    ammeter.framework: greenlee: sampling finished: 0 ok, 2 failed
+2026-12-27 08:33:15,472 INFO    ammeter.framework: entes: sampling started: 2 measurements at 20 Hz over 0.1 s
+2026-12-27 08:33:15,475 DEBUG   ammeter.framework: entes: measured 10.0 A
+2026-12-27 08:33:15,550 DEBUG   ammeter.framework: entes: measured 10.0 A
+2026-12-27 08:33:15,550 INFO    ammeter.framework: entes: sampling finished: 2 ok, 0 failed
+2026-12-27 08:33:15,551 INFO    ammeter.tests: PASS  sample a missing and a working ammeter
+2026-12-27 08:33:15,551 INFO    ammeter.tests: STEP  the missing one has no statistics and is ranked last
+2026-12-27 08:33:15,552 INFO    ammeter.framework: Consistency ranking: entes, greenlee
+2026-12-27 08:33:15,552 DEBUG   ammeter.tests: analysis: {'ammeter_type': 'greenlee', 'samples_used': 0, 'samples_failed': 2, 'metrics': {'mean': None, 'median': None, 'std_dev': None, 'min': None, 'max': None}}, ranking: {'ranking': [{'ammeter_type': 'entes', 'relative_spread': 0.0, 'samples_used': 2, 'samples_failed': 0}, {'ammeter_type': 'greenlee', 'relative_spread': None, 'samples_used': 0, 'samples_failed': 2}], 'most_consistent': 'entes'}
+2026-12-27 08:33:15,552 INFO    ammeter.tests: PASS  the missing one has no statistics and is ranked last
+2026-12-27 08:33:15,552 INFO    ammeter.tests: STEP  the saved run keeps every failure and its reason
+2026-12-27 08:33:15,742 INFO    ammeter.framework: greenlee: statistics {'mean': None, 'median': None, 'std_dev': None, 'min': None, 'max': None}
+2026-12-27 08:33:15,742 INFO    ammeter.framework: entes: statistics {'mean': 10.0, 'median': 10.0, 'std_dev': 0.0, 'min': 10.0, 'max': 10.0}
+2026-12-27 08:33:15,742 INFO    ammeter.framework: Saved run 2026-12-27_08-32-59_3834 to C:\Users\user\AppData\Local\Temp\pytest-of-user\pytest-2185\test_a_run_without_readings_is0
+2026-12-27 08:33:15,742 DEBUG   ammeter.framework: Loaded saved run 2026-12-27_08-32-59_3834
+2026-12-27 08:33:15,743 INFO    ammeter.tests: PASS  the saved run keeps every failure and its reason
+2026-12-27 08:33:15,744 INFO    ammeter.tests: END   test_a_run_without_readings_is_analysed_ranked_and_archived: PASSED, 3 of 3 steps passed

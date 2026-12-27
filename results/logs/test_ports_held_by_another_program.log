@@ -1,0 +1,86 @@
+2026-12-27 08:33:34,811 INFO    ammeter.tests: START functional.py::test_ports_held_by_another_program (run 2026-12-27_08-33-23_c738)
+2026-12-27 08:33:34,815 INFO    ammeter.tests: STEP  another program holds the ports of ['greenlee']
+2026-12-27 08:33:34,816 WARNING ammeter.tests: On purpose: another program holds the ports [5000]
+2026-12-27 08:33:34,822 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:33:34,826 ERROR   ammeter.emulator: GreenleeAmmeter could not start on port 5000: [WinError 10048] Only one usage of each socket address (protocol/network address/port) is normally permitted
+2026-12-27 08:33:34,828 INFO    ammeter.emulator: EntesAmmeter is running on port 5001
+2026-12-27 08:33:34,829 INFO    ammeter.emulator: CircutorAmmeter is running on port 5002
+2026-12-27 08:33:34,829 WARNING ammeter.main: greenlee will not be tested: port 5000: [WinError 10048] Only one usage of each socket address (protocol/network address/port) is normally permitted
+2026-12-27 08:33:34,829 DEBUG   ammeter.tests: ready: ['entes', 'circutor'], skipped: {'greenlee': 'port 5000: [WinError 10048] Only one usage of each socket address (protocol/network address/port) is normally permitted'}
+2026-12-27 08:33:34,849 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:2817
+2026-12-27 08:33:34,850 DEBUG   ammeter.emulator: EntesAmmeter replied 8.967436161767994
+2026-12-27 08:33:34,851 DEBUG   ammeter.framework: entes: measured 8.967436161767994 A
+2026-12-27 08:33:34,880 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:2818
+2026-12-27 08:33:34,883 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.03311569415121563
+2026-12-27 08:33:34,884 DEBUG   ammeter.framework: circutor: measured 0.03311569415121563 A
+2026-12-27 08:33:34,885 INFO    ammeter.tests: PASS  another program holds the ports of ['greenlee']
+2026-12-27 08:33:34,891 INFO    ammeter.tests: STEP  another program holds the ports of ['entes']
+2026-12-27 08:33:34,893 WARNING ammeter.tests: On purpose: another program holds the ports [5001]
+2026-12-27 08:33:34,925 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:33:34,931 ERROR   ammeter.emulator: EntesAmmeter could not start on port 5001: [WinError 10048] Only one usage of each socket address (protocol/network address/port) is normally permitted
+2026-12-27 08:33:34,933 INFO    ammeter.emulator: GreenleeAmmeter is running on port 5000
+2026-12-27 08:33:34,933 INFO    ammeter.emulator: CircutorAmmeter is running on port 5002
+2026-12-27 08:33:34,934 WARNING ammeter.main: entes will not be tested: port 5001: [WinError 10048] Only one usage of each socket address (protocol/network address/port) is normally permitted
+2026-12-27 08:33:34,934 DEBUG   ammeter.tests: ready: ['greenlee', 'circutor'], skipped: {'entes': 'port 5001: [WinError 10048] Only one usage of each socket address (protocol/network address/port) is normally permitted'}
+2026-12-27 08:33:34,957 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:2819
+2026-12-27 08:33:34,958 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.33565499201768506
+2026-12-27 08:33:34,959 DEBUG   ammeter.framework: greenlee: measured 0.33565499201768506 A
+2026-12-27 08:33:34,961 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:2820
+2026-12-27 08:33:34,964 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.04197692396136131
+2026-12-27 08:33:34,965 DEBUG   ammeter.framework: circutor: measured 0.04197692396136131 A
+2026-12-27 08:33:34,966 INFO    ammeter.tests: PASS  another program holds the ports of ['entes']
+2026-12-27 08:33:34,971 INFO    ammeter.tests: STEP  another program holds the ports of ['circutor']
+2026-12-27 08:33:34,974 WARNING ammeter.tests: On purpose: another program holds the ports [5002]
+2026-12-27 08:33:34,981 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:33:34,985 INFO    ammeter.emulator: EntesAmmeter is running on port 5001
+2026-12-27 08:33:34,985 INFO    ammeter.emulator: GreenleeAmmeter is running on port 5000
+2026-12-27 08:33:34,986 ERROR   ammeter.emulator: CircutorAmmeter could not start on port 5002: [WinError 10048] Only one usage of each socket address (protocol/network address/port) is normally permitted
+2026-12-27 08:33:34,986 WARNING ammeter.main: circutor will not be tested: port 5002: [WinError 10048] Only one usage of each socket address (protocol/network address/port) is normally permitted
+2026-12-27 08:33:34,987 DEBUG   ammeter.tests: ready: ['greenlee', 'entes'], skipped: {'circutor': 'port 5002: [WinError 10048] Only one usage of each socket address (protocol/network address/port) is normally permitted'}
+2026-12-27 08:33:35,004 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:2821
+2026-12-27 08:33:35,005 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.1908663570767153
+2026-12-27 08:33:35,006 DEBUG   ammeter.framework: greenlee: measured 0.1908663570767153 A
+2026-12-27 08:33:35,020 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:2822
+2026-12-27 08:33:35,021 DEBUG   ammeter.emulator: EntesAmmeter replied 33.826375487949385
+2026-12-27 08:33:35,024 DEBUG   ammeter.framework: entes: measured 33.826375487949385 A
+2026-12-27 08:33:35,024 INFO    ammeter.tests: PASS  another program holds the ports of ['circutor']
+2026-12-27 08:33:35,029 INFO    ammeter.tests: STEP  another program holds the ports of ['greenlee', 'entes']
+2026-12-27 08:33:35,030 WARNING ammeter.tests: On purpose: another program holds the ports [5000, 5001]
+2026-12-27 08:33:35,036 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:33:35,039 ERROR   ammeter.emulator: GreenleeAmmeter could not start on port 5000: [WinError 10048] Only one usage of each socket address (protocol/network address/port) is normally permitted
+2026-12-27 08:33:35,040 ERROR   ammeter.emulator: EntesAmmeter could not start on port 5001: [WinError 10048] Only one usage of each socket address (protocol/network address/port) is normally permitted
+2026-12-27 08:33:35,041 INFO    ammeter.emulator: CircutorAmmeter is running on port 5002
+2026-12-27 08:33:35,042 WARNING ammeter.main: greenlee will not be tested: port 5000: [WinError 10048] Only one usage of each socket address (protocol/network address/port) is normally permitted
+2026-12-27 08:33:35,042 WARNING ammeter.main: entes will not be tested: port 5001: [WinError 10048] Only one usage of each socket address (protocol/network address/port) is normally permitted
+2026-12-27 08:33:35,042 DEBUG   ammeter.tests: ready: ['circutor'], skipped: {'greenlee': 'port 5000: [WinError 10048] Only one usage of each socket address (protocol/network address/port) is normally permitted', 'entes': 'port 5001: [WinError 10048] Only one usage of each socket address (protocol/network address/port) is normally permitted'}
+2026-12-27 08:33:35,044 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:2823
+2026-12-27 08:33:35,046 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.03756426344203318
+2026-12-27 08:33:35,047 DEBUG   ammeter.framework: circutor: measured 0.03756426344203318 A
+2026-12-27 08:33:35,048 INFO    ammeter.tests: PASS  another program holds the ports of ['greenlee', 'entes']
+2026-12-27 08:33:35,052 INFO    ammeter.tests: STEP  another program holds the ports of ['greenlee', 'circutor']
+2026-12-27 08:33:35,053 WARNING ammeter.tests: On purpose: another program holds the ports [5000, 5002]
+2026-12-27 08:33:35,059 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:33:35,061 ERROR   ammeter.emulator: GreenleeAmmeter could not start on port 5000: [WinError 10048] Only one usage of each socket address (protocol/network address/port) is normally permitted
+2026-12-27 08:33:35,062 ERROR   ammeter.emulator: CircutorAmmeter could not start on port 5002: [WinError 10048] Only one usage of each socket address (protocol/network address/port) is normally permitted
+2026-12-27 08:33:35,062 INFO    ammeter.emulator: EntesAmmeter is running on port 5001
+2026-12-27 08:33:35,063 WARNING ammeter.main: greenlee will not be tested: port 5000: [WinError 10048] Only one usage of each socket address (protocol/network address/port) is normally permitted
+2026-12-27 08:33:35,063 WARNING ammeter.main: circutor will not be tested: port 5002: [WinError 10048] Only one usage of each socket address (protocol/network address/port) is normally permitted
+2026-12-27 08:33:35,064 DEBUG   ammeter.tests: ready: ['entes'], skipped: {'greenlee': 'port 5000: [WinError 10048] Only one usage of each socket address (protocol/network address/port) is normally permitted', 'circutor': 'port 5002: [WinError 10048] Only one usage of each socket address (protocol/network address/port) is normally permitted'}
+2026-12-27 08:33:35,083 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:2824
+2026-12-27 08:33:35,084 DEBUG   ammeter.emulator: EntesAmmeter replied 57.15149020046413
+2026-12-27 08:33:35,085 DEBUG   ammeter.framework: entes: measured 57.15149020046413 A
+2026-12-27 08:33:35,086 INFO    ammeter.tests: PASS  another program holds the ports of ['greenlee', 'circutor']
+2026-12-27 08:33:35,091 INFO    ammeter.tests: STEP  another program holds the ports of ['entes', 'circutor']
+2026-12-27 08:33:35,092 WARNING ammeter.tests: On purpose: another program holds the ports [5001, 5002]
+2026-12-27 08:33:35,098 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:33:35,100 INFO    ammeter.emulator: GreenleeAmmeter is running on port 5000
+2026-12-27 08:33:35,100 ERROR   ammeter.emulator: EntesAmmeter could not start on port 5001: [WinError 10048] Only one usage of each socket address (protocol/network address/port) is normally permitted
+2026-12-27 08:33:35,101 ERROR   ammeter.emulator: CircutorAmmeter could not start on port 5002: [WinError 10048] Only one usage of each socket address (protocol/network address/port) is normally permitted
+2026-12-27 08:33:35,102 WARNING ammeter.main: entes will not be tested: port 5001: [WinError 10048] Only one usage of each socket address (protocol/network address/port) is normally permitted
+2026-12-27 08:33:35,102 WARNING ammeter.main: circutor will not be tested: port 5002: [WinError 10048] Only one usage of each socket address (protocol/network address/port) is normally permitted
+2026-12-27 08:33:35,102 DEBUG   ammeter.tests: ready: ['greenlee'], skipped: {'entes': 'port 5001: [WinError 10048] Only one usage of each socket address (protocol/network address/port) is normally permitted', 'circutor': 'port 5002: [WinError 10048] Only one usage of each socket address (protocol/network address/port) is normally permitted'}
+2026-12-27 08:33:35,115 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:2825
+2026-12-27 08:33:35,115 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.08780787023200029
+2026-12-27 08:33:35,116 DEBUG   ammeter.framework: greenlee: measured 0.08780787023200029 A
+2026-12-27 08:33:35,116 INFO    ammeter.tests: PASS  another program holds the ports of ['entes', 'circutor']
+2026-12-27 08:33:35,119 INFO    ammeter.tests: END   test_ports_held_by_another_program: PASSED, 6 of 6 steps passed

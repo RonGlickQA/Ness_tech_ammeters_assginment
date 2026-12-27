@@ -1,0 +1,52 @@
+2026-12-27 08:33:06,650 INFO    ammeter.tests: START invalid.py::test_settings_that_cannot_be_sampled_are_refused (run 2026-12-27_08-32-59_3834)
+2026-12-27 08:33:06,657 INFO    ammeter.tests: STEP  sample with nothing set
+2026-12-27 08:33:06,657 DEBUG   ammeter.tests: sampling settings: {}
+2026-12-27 08:33:06,664 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:33:06,664 DEBUG   ammeter.tests: refused: Set at least two of measurements_count, total_duration_seconds, sampling_frequency_hz
+2026-12-27 08:33:06,665 INFO    ammeter.tests: PASS  sample with nothing set
+2026-12-27 08:33:06,670 INFO    ammeter.tests: STEP  sample with only one value
+2026-12-27 08:33:06,670 DEBUG   ammeter.tests: sampling settings: {'measurements_count': 10}
+2026-12-27 08:33:06,677 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:33:06,678 DEBUG   ammeter.tests: refused: Set at least two of measurements_count, total_duration_seconds, sampling_frequency_hz
+2026-12-27 08:33:06,678 INFO    ammeter.tests: PASS  sample with only one value
+2026-12-27 08:33:06,685 INFO    ammeter.tests: STEP  sample with values that disagree
+2026-12-27 08:33:06,686 DEBUG   ammeter.tests: sampling settings: {'measurements_count': 10, 'total_duration_seconds': 1, 'sampling_frequency_hz': 5}
+2026-12-27 08:33:06,696 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:33:06,696 DEBUG   ammeter.tests: refused: Sampling settings disagree: 10 measurements != 1 s x 5 Hz
+2026-12-27 08:33:06,697 INFO    ammeter.tests: PASS  sample with values that disagree
+2026-12-27 08:33:06,704 INFO    ammeter.tests: STEP  sample with zero count
+2026-12-27 08:33:06,705 DEBUG   ammeter.tests: sampling settings: {'measurements_count': 0, 'sampling_frequency_hz': 20}
+2026-12-27 08:33:06,715 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:33:06,716 DEBUG   ammeter.tests: refused: Sampling values must be positive, finite numbers, got [0, 20]
+2026-12-27 08:33:06,717 INFO    ammeter.tests: PASS  sample with zero count
+2026-12-27 08:33:06,727 INFO    ammeter.tests: STEP  sample with negative frequency
+2026-12-27 08:33:06,727 DEBUG   ammeter.tests: sampling settings: {'measurements_count': 10, 'sampling_frequency_hz': -20}
+2026-12-27 08:33:06,737 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:33:06,737 DEBUG   ammeter.tests: refused: Sampling values must be positive, finite numbers, got [10, -20]
+2026-12-27 08:33:06,738 INFO    ammeter.tests: PASS  sample with negative frequency
+2026-12-27 08:33:06,747 INFO    ammeter.tests: STEP  sample with text instead of a number
+2026-12-27 08:33:06,748 DEBUG   ammeter.tests: sampling settings: {'measurements_count': 'ten', 'sampling_frequency_hz': 20}
+2026-12-27 08:33:06,757 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:33:06,757 DEBUG   ammeter.tests: refused: Sampling values must be positive, finite numbers, got ['ten', 20]
+2026-12-27 08:33:06,758 INFO    ammeter.tests: PASS  sample with text instead of a number
+2026-12-27 08:33:06,766 INFO    ammeter.tests: STEP  sample with half a measurement
+2026-12-27 08:33:06,767 DEBUG   ammeter.tests: sampling settings: {'total_duration_seconds': 0.25, 'sampling_frequency_hz': 10}
+2026-12-27 08:33:06,776 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:33:06,777 DEBUG   ammeter.tests: refused: The number of measurements must be a whole number, got 2.5
+2026-12-27 08:33:06,777 INFO    ammeter.tests: PASS  sample with half a measurement
+2026-12-27 08:33:06,783 INFO    ammeter.tests: STEP  sample with infinite count
+2026-12-27 08:33:06,783 DEBUG   ammeter.tests: sampling settings: {'measurements_count': inf, 'sampling_frequency_hz': 20}
+2026-12-27 08:33:06,790 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:33:06,790 DEBUG   ammeter.tests: refused: Sampling values must be positive, finite numbers, got [inf, 20]
+2026-12-27 08:33:06,790 INFO    ammeter.tests: PASS  sample with infinite count
+2026-12-27 08:33:06,795 INFO    ammeter.tests: STEP  sample with infinite duration
+2026-12-27 08:33:06,796 DEBUG   ammeter.tests: sampling settings: {'total_duration_seconds': inf, 'sampling_frequency_hz': 20}
+2026-12-27 08:33:06,802 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:33:06,802 DEBUG   ammeter.tests: refused: Sampling values must be positive, finite numbers, got [inf, 20]
+2026-12-27 08:33:06,803 INFO    ammeter.tests: PASS  sample with infinite duration
+2026-12-27 08:33:06,806 INFO    ammeter.tests: STEP  sample with infinite frequency
+2026-12-27 08:33:06,806 DEBUG   ammeter.tests: sampling settings: {'measurements_count': 5, 'sampling_frequency_hz': inf}
+2026-12-27 08:33:06,812 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:33:06,812 DEBUG   ammeter.tests: refused: Sampling values must be positive, finite numbers, got [5, inf]
+2026-12-27 08:33:06,812 INFO    ammeter.tests: PASS  sample with infinite frequency
+2026-12-27 08:33:06,814 INFO    ammeter.tests: END   test_settings_that_cannot_be_sampled_are_refused: PASSED, 10 of 10 steps passed

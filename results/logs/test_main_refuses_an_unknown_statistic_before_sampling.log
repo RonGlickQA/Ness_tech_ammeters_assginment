@@ -1,0 +1,8 @@
+2026-12-27 08:33:21,961 INFO    ammeter.tests: START invalid.py::test_main_refuses_an_unknown_statistic_before_sampling (run 2026-12-27_08-32-59_3834)
+2026-12-27 08:33:21,997 INFO    ammeter.tests: STEP  run main.py with the statistic 'mode'
+2026-12-27 08:33:22,446 DEBUG   ammeter.tests: main.py  ended with exit code 1
+Invalid analysis.statistical_metrics in config.yaml: Unknown statistical metrics ['mode']. Available: ['mean', 'median', 'std_dev', 'min', 'max']
+
+2026-12-27 08:33:22,446 DEBUG   ammeter.tests: stopped after 0.4 s
+2026-12-27 08:33:22,447 INFO    ammeter.tests: PASS  run main.py with the statistic 'mode'
+2026-12-27 08:33:22,448 INFO    ammeter.tests: END   test_main_refuses_an_unknown_statistic_before_sampling: PASSED, 1 of 1 steps passed

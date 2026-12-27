@@ -1,0 +1,917 @@
+2026-12-27 08:31:48,932 INFO    ammeter: Started: main.py
+2026-12-27 08:31:48,933 INFO    ammeter.framework: Configuration loaded from config/config.yaml
+2026-12-27 08:31:48,938 INFO    ammeter.emulator: EntesAmmeter is running on port 5001
+2026-12-27 08:31:48,938 INFO    ammeter.emulator: GreenleeAmmeter is running on port 5000
+2026-12-27 08:31:48,938 INFO    ammeter.emulator: CircutorAmmeter is running on port 5002
+2026-12-27 08:31:48,938 INFO    ammeter.framework: greenlee: sampling started: 100 measurements at 20 Hz over 5 s
+2026-12-27 08:31:48,957 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54842
+2026-12-27 08:31:48,958 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.04862439568923313
+2026-12-27 08:31:48,958 DEBUG   ammeter.framework: greenlee: measured 0.04862439568923313 A
+2026-12-27 08:31:49,005 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54843
+2026-12-27 08:31:49,006 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.08552825465996439
+2026-12-27 08:31:49,006 DEBUG   ammeter.framework: greenlee: measured 0.08552825465996439 A
+2026-12-27 08:31:49,054 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54844
+2026-12-27 08:31:49,055 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.11736093247566096
+2026-12-27 08:31:49,056 DEBUG   ammeter.framework: greenlee: measured 0.11736093247566096 A
+2026-12-27 08:31:49,116 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54845
+2026-12-27 08:31:49,117 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.043367479954376995
+2026-12-27 08:31:49,118 DEBUG   ammeter.framework: greenlee: measured 0.043367479954376995 A
+2026-12-27 08:31:49,162 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54846
+2026-12-27 08:31:49,163 DEBUG   ammeter.emulator: GreenleeAmmeter replied 1.8637165657221229
+2026-12-27 08:31:49,164 DEBUG   ammeter.framework: greenlee: measured 1.8637165657221229 A
+2026-12-27 08:31:49,208 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54847
+2026-12-27 08:31:49,209 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.020857130260379792
+2026-12-27 08:31:49,209 DEBUG   ammeter.framework: greenlee: measured 0.020857130260379792 A
+2026-12-27 08:31:49,255 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54848
+2026-12-27 08:31:49,256 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.6143991751342938
+2026-12-27 08:31:49,256 DEBUG   ammeter.framework: greenlee: measured 0.6143991751342938 A
+2026-12-27 08:31:49,302 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54849
+2026-12-27 08:31:49,303 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.09862838352777602
+2026-12-27 08:31:49,304 DEBUG   ammeter.framework: greenlee: measured 0.09862838352777602 A
+2026-12-27 08:31:49,363 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54850
+2026-12-27 08:31:49,364 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.16384210269689836
+2026-12-27 08:31:49,365 DEBUG   ammeter.framework: greenlee: measured 0.16384210269689836 A
+2026-12-27 08:31:49,410 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54851
+2026-12-27 08:31:49,410 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.7837105146848826
+2026-12-27 08:31:49,410 DEBUG   ammeter.framework: greenlee: measured 0.7837105146848826 A
+2026-12-27 08:31:49,441 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54852
+2026-12-27 08:31:49,442 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.01959439228025398
+2026-12-27 08:31:49,442 DEBUG   ammeter.framework: greenlee: measured 0.01959439228025398 A
+2026-12-27 08:31:49,503 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54853
+2026-12-27 08:31:49,504 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.07136314670260537
+2026-12-27 08:31:49,505 DEBUG   ammeter.framework: greenlee: measured 0.07136314670260537 A
+2026-12-27 08:31:49,566 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54854
+2026-12-27 08:31:49,567 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.1349995375657897
+2026-12-27 08:31:49,568 DEBUG   ammeter.framework: greenlee: measured 0.1349995375657897 A
+2026-12-27 08:31:49,613 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54855
+2026-12-27 08:31:49,613 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.21382955890362007
+2026-12-27 08:31:49,614 DEBUG   ammeter.framework: greenlee: measured 0.21382955890362007 A
+2026-12-27 08:31:49,641 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54856
+2026-12-27 08:31:49,641 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.24309975396918437
+2026-12-27 08:31:49,642 DEBUG   ammeter.framework: greenlee: measured 0.24309975396918437 A
+2026-12-27 08:31:49,705 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54857
+2026-12-27 08:31:49,706 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.06199058632255004
+2026-12-27 08:31:49,706 DEBUG   ammeter.framework: greenlee: measured 0.06199058632255004 A
+2026-12-27 08:31:49,752 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54858
+2026-12-27 08:31:49,753 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.1283321848901957
+2026-12-27 08:31:49,753 DEBUG   ammeter.framework: greenlee: measured 0.1283321848901957 A
+2026-12-27 08:31:49,815 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54859
+2026-12-27 08:31:49,816 DEBUG   ammeter.emulator: GreenleeAmmeter replied 1.665522293607902
+2026-12-27 08:31:49,816 DEBUG   ammeter.framework: greenlee: measured 1.665522293607902 A
+2026-12-27 08:31:49,861 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54860
+2026-12-27 08:31:49,862 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.08994156470753717
+2026-12-27 08:31:49,862 DEBUG   ammeter.framework: greenlee: measured 0.08994156470753717 A
+2026-12-27 08:31:49,907 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54861
+2026-12-27 08:31:49,908 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.015354772368975837
+2026-12-27 08:31:49,909 DEBUG   ammeter.framework: greenlee: measured 0.015354772368975837 A
+2026-12-27 08:31:49,955 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54862
+2026-12-27 08:31:49,955 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.05513798265613547
+2026-12-27 08:31:49,956 DEBUG   ammeter.framework: greenlee: measured 0.05513798265613547 A
+2026-12-27 08:31:49,991 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54863
+2026-12-27 08:31:49,992 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.11346864501977971
+2026-12-27 08:31:49,993 DEBUG   ammeter.framework: greenlee: measured 0.11346864501977971 A
+2026-12-27 08:31:50,064 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54864
+2026-12-27 08:31:50,064 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.06850572452871473
+2026-12-27 08:31:50,064 DEBUG   ammeter.framework: greenlee: measured 0.06850572452871473 A
+2026-12-27 08:31:50,092 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54865
+2026-12-27 08:31:50,093 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.10339486053453734
+2026-12-27 08:31:50,093 DEBUG   ammeter.framework: greenlee: measured 0.10339486053453734 A
+2026-12-27 08:31:50,160 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54866
+2026-12-27 08:31:50,161 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.28986178926316203
+2026-12-27 08:31:50,161 DEBUG   ammeter.framework: greenlee: measured 0.28986178926316203 A
+2026-12-27 08:31:50,193 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54867
+2026-12-27 08:31:50,193 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.1941579364678005
+2026-12-27 08:31:50,194 DEBUG   ammeter.framework: greenlee: measured 0.1941579364678005 A
+2026-12-27 08:31:50,253 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54868
+2026-12-27 08:31:50,253 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.8268974488345578
+2026-12-27 08:31:50,254 DEBUG   ammeter.framework: greenlee: measured 0.8268974488345578 A
+2026-12-27 08:31:50,302 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54869
+2026-12-27 08:31:50,302 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.05172396069748052
+2026-12-27 08:31:50,303 DEBUG   ammeter.framework: greenlee: measured 0.05172396069748052 A
+2026-12-27 08:31:50,364 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54870
+2026-12-27 08:31:50,365 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.15234258289144348
+2026-12-27 08:31:50,365 DEBUG   ammeter.framework: greenlee: measured 0.15234258289144348 A
+2026-12-27 08:31:50,411 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54871
+2026-12-27 08:31:50,411 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.19935565783930498
+2026-12-27 08:31:50,412 DEBUG   ammeter.framework: greenlee: measured 0.19935565783930498 A
+2026-12-27 08:31:50,441 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54872
+2026-12-27 08:31:50,442 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.09334258905404173
+2026-12-27 08:31:50,442 DEBUG   ammeter.framework: greenlee: measured 0.09334258905404173 A
+2026-12-27 08:31:50,505 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54873
+2026-12-27 08:31:50,506 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.23700174804113983
+2026-12-27 08:31:50,506 DEBUG   ammeter.framework: greenlee: measured 0.23700174804113983 A
+2026-12-27 08:31:50,552 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54874
+2026-12-27 08:31:50,553 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.5659965091977753
+2026-12-27 08:31:50,554 DEBUG   ammeter.framework: greenlee: measured 0.5659965091977753 A
+2026-12-27 08:31:50,614 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54875
+2026-12-27 08:31:50,615 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.24900684046414864
+2026-12-27 08:31:50,615 DEBUG   ammeter.framework: greenlee: measured 0.24900684046414864 A
+2026-12-27 08:31:50,661 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54876
+2026-12-27 08:31:50,661 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.05032400042702479
+2026-12-27 08:31:50,662 DEBUG   ammeter.framework: greenlee: measured 0.05032400042702479 A
+2026-12-27 08:31:50,708 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54877
+2026-12-27 08:31:50,708 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.03641760094545306
+2026-12-27 08:31:50,709 DEBUG   ammeter.framework: greenlee: measured 0.03641760094545306 A
+2026-12-27 08:31:50,755 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54878
+2026-12-27 08:31:50,755 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.06832041170666069
+2026-12-27 08:31:50,756 DEBUG   ammeter.framework: greenlee: measured 0.06832041170666069 A
+2026-12-27 08:31:50,803 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54879
+2026-12-27 08:31:50,804 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.06753859352696676
+2026-12-27 08:31:50,804 DEBUG   ammeter.framework: greenlee: measured 0.06753859352696676 A
+2026-12-27 08:31:50,864 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54880
+2026-12-27 08:31:50,865 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.0320131235833824
+2026-12-27 08:31:50,865 DEBUG   ammeter.framework: greenlee: measured 0.0320131235833824 A
+2026-12-27 08:31:50,892 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54881
+2026-12-27 08:31:50,892 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.10999154590989475
+2026-12-27 08:31:50,893 DEBUG   ammeter.framework: greenlee: measured 0.10999154590989475 A
+2026-12-27 08:31:50,959 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54882
+2026-12-27 08:31:50,960 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.11151181948803797
+2026-12-27 08:31:50,960 DEBUG   ammeter.framework: greenlee: measured 0.11151181948803797 A
+2026-12-27 08:31:51,006 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54883
+2026-12-27 08:31:51,006 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.04311115071109734
+2026-12-27 08:31:51,007 DEBUG   ammeter.framework: greenlee: measured 0.04311115071109734 A
+2026-12-27 08:31:51,052 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54884
+2026-12-27 08:31:51,052 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.05635995069660373
+2026-12-27 08:31:51,053 DEBUG   ammeter.framework: greenlee: measured 0.05635995069660373 A
+2026-12-27 08:31:51,115 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54885
+2026-12-27 08:31:51,116 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.2544733908433831
+2026-12-27 08:31:51,116 DEBUG   ammeter.framework: greenlee: measured 0.2544733908433831 A
+2026-12-27 08:31:51,162 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54886
+2026-12-27 08:31:51,162 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.11736783079412816
+2026-12-27 08:31:51,163 DEBUG   ammeter.framework: greenlee: measured 0.11736783079412816 A
+2026-12-27 08:31:51,208 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54887
+2026-12-27 08:31:51,208 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.5655727354860626
+2026-12-27 08:31:51,208 DEBUG   ammeter.framework: greenlee: measured 0.5655727354860626 A
+2026-12-27 08:31:51,255 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54888
+2026-12-27 08:31:51,255 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.018004223860530424
+2026-12-27 08:31:51,256 DEBUG   ammeter.framework: greenlee: measured 0.018004223860530424 A
+2026-12-27 08:31:51,301 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54889
+2026-12-27 08:31:51,301 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.0917946156387084
+2026-12-27 08:31:51,302 DEBUG   ammeter.framework: greenlee: measured 0.0917946156387084 A
+2026-12-27 08:31:51,363 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54890
+2026-12-27 08:31:51,364 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.02650034179497565
+2026-12-27 08:31:51,365 DEBUG   ammeter.framework: greenlee: measured 0.02650034179497565 A
+2026-12-27 08:31:51,409 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54891
+2026-12-27 08:31:51,409 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.17392401718199554
+2026-12-27 08:31:51,410 DEBUG   ammeter.framework: greenlee: measured 0.17392401718199554 A
+2026-12-27 08:31:51,441 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54892
+2026-12-27 08:31:51,442 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.27619015318573387
+2026-12-27 08:31:51,443 DEBUG   ammeter.framework: greenlee: measured 0.27619015318573387 A
+2026-12-27 08:31:51,503 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54893
+2026-12-27 08:31:51,504 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.08245716578445418
+2026-12-27 08:31:51,505 DEBUG   ammeter.framework: greenlee: measured 0.08245716578445418 A
+2026-12-27 08:31:51,541 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54894
+2026-12-27 08:31:51,541 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.018943726543400104
+2026-12-27 08:31:51,542 DEBUG   ammeter.framework: greenlee: measured 0.018943726543400104 A
+2026-12-27 08:31:51,612 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54895
+2026-12-27 08:31:51,613 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.07014656469883715
+2026-12-27 08:31:51,613 DEBUG   ammeter.framework: greenlee: measured 0.07014656469883715 A
+2026-12-27 08:31:51,658 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54896
+2026-12-27 08:31:51,659 DEBUG   ammeter.emulator: GreenleeAmmeter replied 1.4686877570255554
+2026-12-27 08:31:51,659 DEBUG   ammeter.framework: greenlee: measured 1.4686877570255554 A
+2026-12-27 08:31:51,705 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54897
+2026-12-27 08:31:51,706 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.13640815597487507
+2026-12-27 08:31:51,706 DEBUG   ammeter.framework: greenlee: measured 0.13640815597487507 A
+2026-12-27 08:31:51,752 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54898
+2026-12-27 08:31:51,752 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.04749165924280571
+2026-12-27 08:31:51,753 DEBUG   ammeter.framework: greenlee: measured 0.04749165924280571 A
+2026-12-27 08:31:51,815 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54899
+2026-12-27 08:31:51,816 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.051468482579334805
+2026-12-27 08:31:51,817 DEBUG   ammeter.framework: greenlee: measured 0.051468482579334805 A
+2026-12-27 08:31:51,862 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54900
+2026-12-27 08:31:51,862 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.07990381400572326
+2026-12-27 08:31:51,863 DEBUG   ammeter.framework: greenlee: measured 0.07990381400572326 A
+2026-12-27 08:31:51,908 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54901
+2026-12-27 08:31:51,909 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.07462381834202891
+2026-12-27 08:31:51,909 DEBUG   ammeter.framework: greenlee: measured 0.07462381834202891 A
+2026-12-27 08:31:51,956 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54902
+2026-12-27 08:31:51,956 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.10567474107212843
+2026-12-27 08:31:51,957 DEBUG   ammeter.framework: greenlee: measured 0.10567474107212843 A
+2026-12-27 08:31:51,991 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54903
+2026-12-27 08:31:51,991 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.0204318312460663
+2026-12-27 08:31:51,991 DEBUG   ammeter.framework: greenlee: measured 0.0204318312460663 A
+2026-12-27 08:31:52,064 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54904
+2026-12-27 08:31:52,065 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.04536774987507708
+2026-12-27 08:31:52,066 DEBUG   ammeter.framework: greenlee: measured 0.04536774987507708 A
+2026-12-27 08:31:52,111 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54905
+2026-12-27 08:31:52,112 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.1825456145480258
+2026-12-27 08:31:52,113 DEBUG   ammeter.framework: greenlee: measured 0.1825456145480258 A
+2026-12-27 08:31:52,159 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54906
+2026-12-27 08:31:52,160 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.37335582955627955
+2026-12-27 08:31:52,160 DEBUG   ammeter.framework: greenlee: measured 0.37335582955627955 A
+2026-12-27 08:31:52,205 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54907
+2026-12-27 08:31:52,206 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.16081219889982154
+2026-12-27 08:31:52,206 DEBUG   ammeter.framework: greenlee: measured 0.16081219889982154 A
+2026-12-27 08:31:52,254 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54908
+2026-12-27 08:31:52,254 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.08506176044889326
+2026-12-27 08:31:52,255 DEBUG   ammeter.framework: greenlee: measured 0.08506176044889326 A
+2026-12-27 08:31:52,303 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54909
+2026-12-27 08:31:52,303 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.21790976280089122
+2026-12-27 08:31:52,304 DEBUG   ammeter.framework: greenlee: measured 0.21790976280089122 A
+2026-12-27 08:31:52,363 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54910
+2026-12-27 08:31:52,364 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.032743053285143535
+2026-12-27 08:31:52,364 DEBUG   ammeter.framework: greenlee: measured 0.032743053285143535 A
+2026-12-27 08:31:52,410 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54911
+2026-12-27 08:31:52,410 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.024364772657632122
+2026-12-27 08:31:52,410 DEBUG   ammeter.framework: greenlee: measured 0.024364772657632122 A
+2026-12-27 08:31:52,456 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54912
+2026-12-27 08:31:52,456 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.05471926899815022
+2026-12-27 08:31:52,457 DEBUG   ammeter.framework: greenlee: measured 0.05471926899815022 A
+2026-12-27 08:31:52,504 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54913
+2026-12-27 08:31:52,504 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.05805419807303964
+2026-12-27 08:31:52,505 DEBUG   ammeter.framework: greenlee: measured 0.05805419807303964 A
+2026-12-27 08:31:52,566 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54914
+2026-12-27 08:31:52,566 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.06644506038322914
+2026-12-27 08:31:52,567 DEBUG   ammeter.framework: greenlee: measured 0.06644506038322914 A
+2026-12-27 08:31:52,612 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54915
+2026-12-27 08:31:52,613 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.2110476446009018
+2026-12-27 08:31:52,613 DEBUG   ammeter.framework: greenlee: measured 0.2110476446009018 A
+2026-12-27 08:31:52,658 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54916
+2026-12-27 08:31:52,658 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.08828500595415874
+2026-12-27 08:31:52,659 DEBUG   ammeter.framework: greenlee: measured 0.08828500595415874 A
+2026-12-27 08:31:52,706 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54917
+2026-12-27 08:31:52,706 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.11959647432120786
+2026-12-27 08:31:52,707 DEBUG   ammeter.framework: greenlee: measured 0.11959647432120786 A
+2026-12-27 08:31:52,753 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54918
+2026-12-27 08:31:52,753 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.045637414753971
+2026-12-27 08:31:52,754 DEBUG   ammeter.framework: greenlee: measured 0.045637414753971 A
+2026-12-27 08:31:52,814 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54919
+2026-12-27 08:31:52,815 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.5597374506618755
+2026-12-27 08:31:52,815 DEBUG   ammeter.framework: greenlee: measured 0.5597374506618755 A
+2026-12-27 08:31:52,861 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54920
+2026-12-27 08:31:52,861 DEBUG   ammeter.emulator: GreenleeAmmeter replied 3.4249211621930127
+2026-12-27 08:31:52,862 DEBUG   ammeter.framework: greenlee: measured 3.4249211621930127 A
+2026-12-27 08:31:52,907 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54921
+2026-12-27 08:31:52,907 DEBUG   ammeter.emulator: GreenleeAmmeter replied 2.4471636863427793
+2026-12-27 08:31:52,908 DEBUG   ammeter.framework: greenlee: measured 2.4471636863427793 A
+2026-12-27 08:31:52,954 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54922
+2026-12-27 08:31:52,954 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.14899238396670308
+2026-12-27 08:31:52,955 DEBUG   ammeter.framework: greenlee: measured 0.14899238396670308 A
+2026-12-27 08:31:53,015 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54923
+2026-12-27 08:31:53,016 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.0428651239077144
+2026-12-27 08:31:53,017 DEBUG   ammeter.framework: greenlee: measured 0.0428651239077144 A
+2026-12-27 08:31:53,062 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54924
+2026-12-27 08:31:53,062 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.3093662179271532
+2026-12-27 08:31:53,063 DEBUG   ammeter.framework: greenlee: measured 0.3093662179271532 A
+2026-12-27 08:31:53,091 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54925
+2026-12-27 08:31:53,091 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.12687251150499101
+2026-12-27 08:31:53,092 DEBUG   ammeter.framework: greenlee: measured 0.12687251150499101 A
+2026-12-27 08:31:53,156 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54926
+2026-12-27 08:31:53,157 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.05361385151398667
+2026-12-27 08:31:53,157 DEBUG   ammeter.framework: greenlee: measured 0.05361385151398667 A
+2026-12-27 08:31:53,203 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54927
+2026-12-27 08:31:53,203 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.08422005523528027
+2026-12-27 08:31:53,204 DEBUG   ammeter.framework: greenlee: measured 0.08422005523528027 A
+2026-12-27 08:31:53,265 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54928
+2026-12-27 08:31:53,266 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.2426990003916588
+2026-12-27 08:31:53,266 DEBUG   ammeter.framework: greenlee: measured 0.2426990003916588 A
+2026-12-27 08:31:53,313 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54929
+2026-12-27 08:31:53,314 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.0761941741529613
+2026-12-27 08:31:53,314 DEBUG   ammeter.framework: greenlee: measured 0.0761941741529613 A
+2026-12-27 08:31:53,341 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54930
+2026-12-27 08:31:53,341 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.05396852527442595
+2026-12-27 08:31:53,341 DEBUG   ammeter.framework: greenlee: measured 0.05396852527442595 A
+2026-12-27 08:31:53,406 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54931
+2026-12-27 08:31:53,407 DEBUG   ammeter.emulator: GreenleeAmmeter replied 4.243248234818667
+2026-12-27 08:31:53,407 DEBUG   ammeter.framework: greenlee: measured 4.243248234818667 A
+2026-12-27 08:31:53,453 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54932
+2026-12-27 08:31:53,453 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.13482913282512937
+2026-12-27 08:31:53,454 DEBUG   ammeter.framework: greenlee: measured 0.13482913282512937 A
+2026-12-27 08:31:53,491 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54933
+2026-12-27 08:31:53,491 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.3002715706279832
+2026-12-27 08:31:53,492 DEBUG   ammeter.framework: greenlee: measured 0.3002715706279832 A
+2026-12-27 08:31:53,563 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54934
+2026-12-27 08:31:53,563 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.03302519810311304
+2026-12-27 08:31:53,564 DEBUG   ammeter.framework: greenlee: measured 0.03302519810311304 A
+2026-12-27 08:31:53,611 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54935
+2026-12-27 08:31:53,611 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.2626635054351583
+2026-12-27 08:31:53,612 DEBUG   ammeter.framework: greenlee: measured 0.2626635054351583 A
+2026-12-27 08:31:53,658 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54936
+2026-12-27 08:31:53,658 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.14229382162713403
+2026-12-27 08:31:53,659 DEBUG   ammeter.framework: greenlee: measured 0.14229382162713403 A
+2026-12-27 08:31:53,692 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54937
+2026-12-27 08:31:53,693 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.021780479020754893
+2026-12-27 08:31:53,694 DEBUG   ammeter.framework: greenlee: measured 0.021780479020754893 A
+2026-12-27 08:31:53,752 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54938
+2026-12-27 08:31:53,752 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.21580695692508003
+2026-12-27 08:31:53,753 DEBUG   ammeter.framework: greenlee: measured 0.21580695692508003 A
+2026-12-27 08:31:53,814 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54939
+2026-12-27 08:31:53,815 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.10205138809045376
+2026-12-27 08:31:53,816 DEBUG   ammeter.framework: greenlee: measured 0.10205138809045376 A
+2026-12-27 08:31:53,861 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54940
+2026-12-27 08:31:53,862 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.17762522682700316
+2026-12-27 08:31:53,862 DEBUG   ammeter.framework: greenlee: measured 0.17762522682700316 A
+2026-12-27 08:31:53,907 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:54941
+2026-12-27 08:31:53,908 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.024081946229323702
+2026-12-27 08:31:53,908 DEBUG   ammeter.framework: greenlee: measured 0.024081946229323702 A
+2026-12-27 08:31:53,909 INFO    ammeter.framework: greenlee: sampling finished: 100 ok, 0 failed
+2026-12-27 08:31:53,909 INFO    ammeter.framework: entes: sampling started: 100 measurements at 20 Hz over 5 s
+2026-12-27 08:31:53,911 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:54942
+2026-12-27 08:31:53,912 DEBUG   ammeter.emulator: EntesAmmeter replied 73.27584987142421
+2026-12-27 08:31:53,912 DEBUG   ammeter.framework: entes: measured 73.27584987142421 A
+2026-12-27 08:31:53,985 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:54943
+2026-12-27 08:31:53,986 DEBUG   ammeter.emulator: EntesAmmeter replied 69.08899201100454
+2026-12-27 08:31:53,986 DEBUG   ammeter.framework: entes: measured 69.08899201100454 A
+2026-12-27 08:31:54,032 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:54944
+2026-12-27 08:31:54,033 DEBUG   ammeter.emulator: EntesAmmeter replied 98.7813840241144
+2026-12-27 08:31:54,034 DEBUG   ammeter.framework: entes: measured 98.7813840241144 A
+2026-12-27 08:31:54,078 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:54945
+2026-12-27 08:31:54,079 DEBUG   ammeter.emulator: EntesAmmeter replied 115.00420786660744
+2026-12-27 08:31:54,079 DEBUG   ammeter.framework: entes: measured 115.00420786660744 A
+2026-12-27 08:31:54,124 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:54946
+2026-12-27 08:31:54,124 DEBUG   ammeter.emulator: EntesAmmeter replied 49.95451675474292
+2026-12-27 08:31:54,125 DEBUG   ammeter.framework: entes: measured 49.95451675474292 A
+2026-12-27 08:31:54,188 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:54947
+2026-12-27 08:31:54,188 DEBUG   ammeter.emulator: EntesAmmeter replied 32.77270534631399
+2026-12-27 08:31:54,188 DEBUG   ammeter.framework: entes: measured 32.77270534631399 A
+2026-12-27 08:31:54,235 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:54948
+2026-12-27 08:31:54,235 DEBUG   ammeter.emulator: EntesAmmeter replied 78.95101978420172
+2026-12-27 08:31:54,236 DEBUG   ammeter.framework: entes: measured 78.95101978420172 A
+2026-12-27 08:31:54,282 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:54949
+2026-12-27 08:31:54,283 DEBUG   ammeter.emulator: EntesAmmeter replied 66.69868267068229
+2026-12-27 08:31:54,283 DEBUG   ammeter.framework: entes: measured 66.69868267068229 A
+2026-12-27 08:31:54,328 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:54950
+2026-12-27 08:31:54,329 DEBUG   ammeter.emulator: EntesAmmeter replied 146.26696275725644
+2026-12-27 08:31:54,330 DEBUG   ammeter.framework: entes: measured 146.26696275725644 A
+2026-12-27 08:31:54,374 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:54951
+2026-12-27 08:31:54,378 DEBUG   ammeter.emulator: EntesAmmeter replied 37.59601902057873
+2026-12-27 08:31:54,379 DEBUG   ammeter.framework: entes: measured 37.59601902057873 A
+2026-12-27 08:31:54,436 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:54952
+2026-12-27 08:31:54,436 DEBUG   ammeter.emulator: EntesAmmeter replied 61.01586252524017
+2026-12-27 08:31:54,437 DEBUG   ammeter.framework: entes: measured 61.01586252524017 A
+2026-12-27 08:31:54,483 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:54953
+2026-12-27 08:31:54,483 DEBUG   ammeter.emulator: EntesAmmeter replied 36.41166630281771
+2026-12-27 08:31:54,484 DEBUG   ammeter.framework: entes: measured 36.41166630281771 A
+2026-12-27 08:31:54,529 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:54954
+2026-12-27 08:31:54,530 DEBUG   ammeter.emulator: EntesAmmeter replied 84.04946955873201
+2026-12-27 08:31:54,531 DEBUG   ammeter.framework: entes: measured 84.04946955873201 A
+2026-12-27 08:31:54,561 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:54955
+2026-12-27 08:31:54,561 DEBUG   ammeter.emulator: EntesAmmeter replied 120.9174546934099
+2026-12-27 08:31:54,562 DEBUG   ammeter.framework: entes: measured 120.9174546934099 A
+2026-12-27 08:31:54,624 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:54956
+2026-12-27 08:31:54,624 DEBUG   ammeter.emulator: EntesAmmeter replied 17.11476918483811
+2026-12-27 08:31:54,625 DEBUG   ammeter.framework: entes: measured 17.11476918483811 A
+2026-12-27 08:31:54,686 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:54957
+2026-12-27 08:31:54,687 DEBUG   ammeter.emulator: EntesAmmeter replied 133.07254757458105
+2026-12-27 08:31:54,688 DEBUG   ammeter.framework: entes: measured 133.07254757458105 A
+2026-12-27 08:31:54,732 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:54958
+2026-12-27 08:31:54,733 DEBUG   ammeter.emulator: EntesAmmeter replied 51.354754405358904
+2026-12-27 08:31:54,733 DEBUG   ammeter.framework: entes: measured 51.354754405358904 A
+2026-12-27 08:31:54,780 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:54959
+2026-12-27 08:31:54,781 DEBUG   ammeter.emulator: EntesAmmeter replied 25.575859247454513
+2026-12-27 08:31:54,782 DEBUG   ammeter.framework: entes: measured 25.575859247454513 A
+2026-12-27 08:31:54,811 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:54960
+2026-12-27 08:31:54,812 DEBUG   ammeter.emulator: EntesAmmeter replied 25.907970267368047
+2026-12-27 08:31:54,812 DEBUG   ammeter.framework: entes: measured 25.907970267368047 A
+2026-12-27 08:31:54,874 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:54961
+2026-12-27 08:31:54,875 DEBUG   ammeter.emulator: EntesAmmeter replied 66.58201948025555
+2026-12-27 08:31:54,876 DEBUG   ammeter.framework: entes: measured 66.58201948025555 A
+2026-12-27 08:31:54,936 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:54962
+2026-12-27 08:31:54,937 DEBUG   ammeter.emulator: EntesAmmeter replied 110.07436612253385
+2026-12-27 08:31:54,937 DEBUG   ammeter.framework: entes: measured 110.07436612253385 A
+2026-12-27 08:31:54,982 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:54963
+2026-12-27 08:31:54,983 DEBUG   ammeter.emulator: EntesAmmeter replied 30.338737475091975
+2026-12-27 08:31:54,984 DEBUG   ammeter.framework: entes: measured 30.338737475091975 A
+2026-12-27 08:31:55,029 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:54964
+2026-12-27 08:31:55,029 DEBUG   ammeter.emulator: EntesAmmeter replied 28.666251366059306
+2026-12-27 08:31:55,030 DEBUG   ammeter.framework: entes: measured 28.666251366059306 A
+2026-12-27 08:31:55,076 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:54965
+2026-12-27 08:31:55,077 DEBUG   ammeter.emulator: EntesAmmeter replied 100.85392000282482
+2026-12-27 08:31:55,078 DEBUG   ammeter.framework: entes: measured 100.85392000282482 A
+2026-12-27 08:31:55,123 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:54966
+2026-12-27 08:31:55,123 DEBUG   ammeter.emulator: EntesAmmeter replied 149.49200293057936
+2026-12-27 08:31:55,124 DEBUG   ammeter.framework: entes: measured 149.49200293057936 A
+2026-12-27 08:31:55,185 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:54967
+2026-12-27 08:31:55,185 DEBUG   ammeter.emulator: EntesAmmeter replied 38.77666296046026
+2026-12-27 08:31:55,186 DEBUG   ammeter.framework: entes: measured 38.77666296046026 A
+2026-12-27 08:31:55,231 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:54968
+2026-12-27 08:31:55,232 DEBUG   ammeter.emulator: EntesAmmeter replied 136.22615740667277
+2026-12-27 08:31:55,232 DEBUG   ammeter.framework: entes: measured 136.22615740667277 A
+2026-12-27 08:31:55,278 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:54969
+2026-12-27 08:31:55,279 DEBUG   ammeter.emulator: EntesAmmeter replied 43.547125848156796
+2026-12-27 08:31:55,279 DEBUG   ammeter.framework: entes: measured 43.547125848156796 A
+2026-12-27 08:31:55,325 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:54970
+2026-12-27 08:31:55,325 DEBUG   ammeter.emulator: EntesAmmeter replied 47.10910641576814
+2026-12-27 08:31:55,326 DEBUG   ammeter.framework: entes: measured 47.10910641576814 A
+2026-12-27 08:31:55,387 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:54971
+2026-12-27 08:31:55,387 DEBUG   ammeter.emulator: EntesAmmeter replied 64.07212436620675
+2026-12-27 08:31:55,388 DEBUG   ammeter.framework: entes: measured 64.07212436620675 A
+2026-12-27 08:31:55,433 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:54972
+2026-12-27 08:31:55,434 DEBUG   ammeter.emulator: EntesAmmeter replied 77.1922525456218
+2026-12-27 08:31:55,434 DEBUG   ammeter.framework: entes: measured 77.1922525456218 A
+2026-12-27 08:31:55,479 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:54973
+2026-12-27 08:31:55,480 DEBUG   ammeter.emulator: EntesAmmeter replied 173.70275077187378
+2026-12-27 08:31:55,481 DEBUG   ammeter.framework: entes: measured 173.70275077187378 A
+2026-12-27 08:31:55,512 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:54974
+2026-12-27 08:31:55,513 DEBUG   ammeter.emulator: EntesAmmeter replied 72.57381451679419
+2026-12-27 08:31:55,513 DEBUG   ammeter.framework: entes: measured 72.57381451679419 A
+2026-12-27 08:31:55,561 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:54975
+2026-12-27 08:31:55,561 DEBUG   ammeter.emulator: EntesAmmeter replied 130.63592078026545
+2026-12-27 08:31:55,562 DEBUG   ammeter.framework: entes: measured 130.63592078026545 A
+2026-12-27 08:31:55,636 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:54976
+2026-12-27 08:31:55,637 DEBUG   ammeter.emulator: EntesAmmeter replied 87.75469415616566
+2026-12-27 08:31:55,638 DEBUG   ammeter.framework: entes: measured 87.75469415616566 A
+2026-12-27 08:31:55,683 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:54977
+2026-12-27 08:31:55,684 DEBUG   ammeter.emulator: EntesAmmeter replied 43.20562118604295
+2026-12-27 08:31:55,684 DEBUG   ammeter.framework: entes: measured 43.20562118604295 A
+2026-12-27 08:31:55,731 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:54978
+2026-12-27 08:31:55,732 DEBUG   ammeter.emulator: EntesAmmeter replied 65.54641935001341
+2026-12-27 08:31:55,733 DEBUG   ammeter.framework: entes: measured 65.54641935001341 A
+2026-12-27 08:31:55,777 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:54979
+2026-12-27 08:31:55,778 DEBUG   ammeter.emulator: EntesAmmeter replied 107.885018405275
+2026-12-27 08:31:55,778 DEBUG   ammeter.framework: entes: measured 107.885018405275 A
+2026-12-27 08:31:55,824 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:54980
+2026-12-27 08:31:55,825 DEBUG   ammeter.emulator: EntesAmmeter replied 43.54749790012472
+2026-12-27 08:31:55,825 DEBUG   ammeter.framework: entes: measured 43.54749790012472 A
+2026-12-27 08:31:55,887 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:54981
+2026-12-27 08:31:55,887 DEBUG   ammeter.emulator: EntesAmmeter replied 54.24396319363433
+2026-12-27 08:31:55,888 DEBUG   ammeter.framework: entes: measured 54.24396319363433 A
+2026-12-27 08:31:55,933 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:54982
+2026-12-27 08:31:55,934 DEBUG   ammeter.emulator: EntesAmmeter replied 13.727584904326992
+2026-12-27 08:31:55,934 DEBUG   ammeter.framework: entes: measured 13.727584904326992 A
+2026-12-27 08:31:55,980 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:54983
+2026-12-27 08:31:55,981 DEBUG   ammeter.emulator: EntesAmmeter replied 131.74017355021078
+2026-12-27 08:31:55,981 DEBUG   ammeter.framework: entes: measured 131.74017355021078 A
+2026-12-27 08:31:56,011 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:54984
+2026-12-27 08:31:56,012 DEBUG   ammeter.emulator: EntesAmmeter replied 71.7544473774872
+2026-12-27 08:31:56,012 DEBUG   ammeter.framework: entes: measured 71.7544473774872 A
+2026-12-27 08:31:56,073 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:54985
+2026-12-27 08:31:56,074 DEBUG   ammeter.emulator: EntesAmmeter replied 19.226478635899976
+2026-12-27 08:31:56,074 DEBUG   ammeter.framework: entes: measured 19.226478635899976 A
+2026-12-27 08:31:56,135 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:54986
+2026-12-27 08:31:56,136 DEBUG   ammeter.emulator: EntesAmmeter replied 58.747952276539465
+2026-12-27 08:31:56,136 DEBUG   ammeter.framework: entes: measured 58.747952276539465 A
+2026-12-27 08:31:56,182 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:54987
+2026-12-27 08:31:56,183 DEBUG   ammeter.emulator: EntesAmmeter replied 41.84854527643386
+2026-12-27 08:31:56,183 DEBUG   ammeter.framework: entes: measured 41.84854527643386 A
+2026-12-27 08:31:56,228 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:54988
+2026-12-27 08:31:56,228 DEBUG   ammeter.emulator: EntesAmmeter replied 42.99506702639451
+2026-12-27 08:31:56,229 DEBUG   ammeter.framework: entes: measured 42.99506702639451 A
+2026-12-27 08:31:56,274 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:54989
+2026-12-27 08:31:56,275 DEBUG   ammeter.emulator: EntesAmmeter replied 10.518868212265618
+2026-12-27 08:31:56,275 DEBUG   ammeter.framework: entes: measured 10.518868212265618 A
+2026-12-27 08:31:56,312 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:54990
+2026-12-27 08:31:56,313 DEBUG   ammeter.emulator: EntesAmmeter replied 104.07940186907177
+2026-12-27 08:31:56,313 DEBUG   ammeter.framework: entes: measured 104.07940186907177 A
+2026-12-27 08:31:56,384 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:54991
+2026-12-27 08:31:56,384 DEBUG   ammeter.emulator: EntesAmmeter replied 76.29222896841124
+2026-12-27 08:31:56,385 DEBUG   ammeter.framework: entes: measured 76.29222896841124 A
+2026-12-27 08:31:56,432 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:54992
+2026-12-27 08:31:56,433 DEBUG   ammeter.emulator: EntesAmmeter replied 67.08756843696128
+2026-12-27 08:31:56,433 DEBUG   ammeter.framework: entes: measured 67.08756843696128 A
+2026-12-27 08:31:56,478 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:54993
+2026-12-27 08:31:56,479 DEBUG   ammeter.emulator: EntesAmmeter replied 99.99041921075252
+2026-12-27 08:31:56,479 DEBUG   ammeter.framework: entes: measured 99.99041921075252 A
+2026-12-27 08:31:56,525 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:54994
+2026-12-27 08:31:56,525 DEBUG   ammeter.emulator: EntesAmmeter replied 34.201578476327434
+2026-12-27 08:31:56,526 DEBUG   ammeter.framework: entes: measured 34.201578476327434 A
+2026-12-27 08:31:56,572 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:54995
+2026-12-27 08:31:56,572 DEBUG   ammeter.emulator: EntesAmmeter replied 40.00312072924572
+2026-12-27 08:31:56,572 DEBUG   ammeter.framework: entes: measured 40.00312072924572 A
+2026-12-27 08:31:56,635 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:54996
+2026-12-27 08:31:56,635 DEBUG   ammeter.emulator: EntesAmmeter replied 58.74567736114705
+2026-12-27 08:31:56,636 DEBUG   ammeter.framework: entes: measured 58.74567736114705 A
+2026-12-27 08:31:56,681 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:54997
+2026-12-27 08:31:56,681 DEBUG   ammeter.emulator: EntesAmmeter replied 71.10474339261958
+2026-12-27 08:31:56,682 DEBUG   ammeter.framework: entes: measured 71.10474339261958 A
+2026-12-27 08:31:56,729 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:54998
+2026-12-27 08:31:56,729 DEBUG   ammeter.emulator: EntesAmmeter replied 55.53832695747303
+2026-12-27 08:31:56,730 DEBUG   ammeter.framework: entes: measured 55.53832695747303 A
+2026-12-27 08:31:56,776 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:54999
+2026-12-27 08:31:56,777 DEBUG   ammeter.emulator: EntesAmmeter replied 106.65412607639838
+2026-12-27 08:31:56,777 DEBUG   ammeter.framework: entes: measured 106.65412607639838 A
+2026-12-27 08:31:56,823 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:55000
+2026-12-27 08:31:56,824 DEBUG   ammeter.emulator: EntesAmmeter replied 104.63281218988817
+2026-12-27 08:31:56,824 DEBUG   ammeter.framework: entes: measured 104.63281218988817 A
+2026-12-27 08:31:56,886 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:55001
+2026-12-27 08:31:56,887 DEBUG   ammeter.emulator: EntesAmmeter replied 76.27530698733054
+2026-12-27 08:31:56,887 DEBUG   ammeter.framework: entes: measured 76.27530698733054 A
+2026-12-27 08:31:56,933 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:55002
+2026-12-27 08:31:56,933 DEBUG   ammeter.emulator: EntesAmmeter replied 46.440647411381946
+2026-12-27 08:31:56,934 DEBUG   ammeter.framework: entes: measured 46.440647411381946 A
+2026-12-27 08:31:56,962 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:55003
+2026-12-27 08:31:56,963 DEBUG   ammeter.emulator: EntesAmmeter replied 40.02029740946531
+2026-12-27 08:31:56,964 DEBUG   ammeter.framework: entes: measured 40.02029740946531 A
+2026-12-27 08:31:57,012 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:55004
+2026-12-27 08:31:57,013 DEBUG   ammeter.emulator: EntesAmmeter replied 52.585121799720696
+2026-12-27 08:31:57,013 DEBUG   ammeter.framework: entes: measured 52.585121799720696 A
+2026-12-27 08:31:57,075 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:55005
+2026-12-27 08:31:57,075 DEBUG   ammeter.emulator: EntesAmmeter replied 38.458433128198806
+2026-12-27 08:31:57,076 DEBUG   ammeter.framework: entes: measured 38.458433128198806 A
+2026-12-27 08:31:57,136 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:55006
+2026-12-27 08:31:57,137 DEBUG   ammeter.emulator: EntesAmmeter replied 107.23122465911725
+2026-12-27 08:31:57,137 DEBUG   ammeter.framework: entes: measured 107.23122465911725 A
+2026-12-27 08:31:57,182 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:55007
+2026-12-27 08:31:57,183 DEBUG   ammeter.emulator: EntesAmmeter replied 67.11889655857262
+2026-12-27 08:31:57,184 DEBUG   ammeter.framework: entes: measured 67.11889655857262 A
+2026-12-27 08:31:57,229 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:55008
+2026-12-27 08:31:57,229 DEBUG   ammeter.emulator: EntesAmmeter replied 73.15527647156445
+2026-12-27 08:31:57,230 DEBUG   ammeter.framework: entes: measured 73.15527647156445 A
+2026-12-27 08:31:57,276 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:55009
+2026-12-27 08:31:57,276 DEBUG   ammeter.emulator: EntesAmmeter replied 43.46586132639761
+2026-12-27 08:31:57,277 DEBUG   ammeter.framework: entes: measured 43.46586132639761 A
+2026-12-27 08:31:57,322 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:55010
+2026-12-27 08:31:57,323 DEBUG   ammeter.emulator: EntesAmmeter replied 22.799060494967613
+2026-12-27 08:31:57,323 DEBUG   ammeter.framework: entes: measured 22.799060494967613 A
+2026-12-27 08:31:57,362 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:55011
+2026-12-27 08:31:57,362 DEBUG   ammeter.emulator: EntesAmmeter replied 66.88922004088131
+2026-12-27 08:31:57,362 DEBUG   ammeter.framework: entes: measured 66.88922004088131 A
+2026-12-27 08:31:57,434 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:55012
+2026-12-27 08:31:57,434 DEBUG   ammeter.emulator: EntesAmmeter replied 39.880940152409565
+2026-12-27 08:31:57,435 DEBUG   ammeter.framework: entes: measured 39.880940152409565 A
+2026-12-27 08:31:57,462 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:55013
+2026-12-27 08:31:57,462 DEBUG   ammeter.emulator: EntesAmmeter replied 43.745845579958434
+2026-12-27 08:31:57,463 DEBUG   ammeter.framework: entes: measured 43.745845579958434 A
+2026-12-27 08:31:57,526 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:55014
+2026-12-27 08:31:57,527 DEBUG   ammeter.emulator: EntesAmmeter replied 116.51382835711577
+2026-12-27 08:31:57,527 DEBUG   ammeter.framework: entes: measured 116.51382835711577 A
+2026-12-27 08:31:57,574 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:55015
+2026-12-27 08:31:57,574 DEBUG   ammeter.emulator: EntesAmmeter replied 135.38858535924825
+2026-12-27 08:31:57,575 DEBUG   ammeter.framework: entes: measured 135.38858535924825 A
+2026-12-27 08:31:57,634 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:55016
+2026-12-27 08:31:57,635 DEBUG   ammeter.emulator: EntesAmmeter replied 51.89520808972361
+2026-12-27 08:31:57,635 DEBUG   ammeter.framework: entes: measured 51.89520808972361 A
+2026-12-27 08:31:57,681 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:55017
+2026-12-27 08:31:57,682 DEBUG   ammeter.emulator: EntesAmmeter replied 76.43913694190184
+2026-12-27 08:31:57,682 DEBUG   ammeter.framework: entes: measured 76.43913694190184 A
+2026-12-27 08:31:57,729 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:55018
+2026-12-27 08:31:57,729 DEBUG   ammeter.emulator: EntesAmmeter replied 67.63571565393613
+2026-12-27 08:31:57,730 DEBUG   ammeter.framework: entes: measured 67.63571565393613 A
+2026-12-27 08:31:57,763 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:55019
+2026-12-27 08:31:57,764 DEBUG   ammeter.framework: entes: measured 30.070583060211995 A
+2026-12-27 08:31:57,764 DEBUG   ammeter.emulator: EntesAmmeter replied 30.070583060211995
+2026-12-27 08:31:57,813 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:55020
+2026-12-27 08:31:57,813 DEBUG   ammeter.emulator: EntesAmmeter replied 160.71997865891475
+2026-12-27 08:31:57,814 DEBUG   ammeter.framework: entes: measured 160.71997865891475 A
+2026-12-27 08:31:57,883 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:55021
+2026-12-27 08:31:57,884 DEBUG   ammeter.emulator: EntesAmmeter replied 117.63536940600594
+2026-12-27 08:31:57,885 DEBUG   ammeter.framework: entes: measured 117.63536940600594 A
+2026-12-27 08:31:57,930 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:55022
+2026-12-27 08:31:57,930 DEBUG   ammeter.emulator: EntesAmmeter replied 95.09060964025036
+2026-12-27 08:31:57,931 DEBUG   ammeter.framework: entes: measured 95.09060964025036 A
+2026-12-27 08:31:57,963 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:55023
+2026-12-27 08:31:57,963 DEBUG   ammeter.emulator: EntesAmmeter replied 42.8189647597084
+2026-12-27 08:31:57,964 DEBUG   ammeter.framework: entes: measured 42.8189647597084 A
+2026-12-27 08:31:58,025 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:55024
+2026-12-27 08:31:58,025 DEBUG   ammeter.emulator: EntesAmmeter replied 47.80454867394774
+2026-12-27 08:31:58,026 DEBUG   ammeter.framework: entes: measured 47.80454867394774 A
+2026-12-27 08:31:58,062 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:55025
+2026-12-27 08:31:58,063 DEBUG   ammeter.emulator: EntesAmmeter replied 42.61857036550518
+2026-12-27 08:31:58,063 DEBUG   ammeter.framework: entes: measured 42.61857036550518 A
+2026-12-27 08:31:58,134 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:55026
+2026-12-27 08:31:58,135 DEBUG   ammeter.emulator: EntesAmmeter replied 30.646764308150594
+2026-12-27 08:31:58,135 DEBUG   ammeter.framework: entes: measured 30.646764308150594 A
+2026-12-27 08:31:58,181 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:55027
+2026-12-27 08:31:58,181 DEBUG   ammeter.emulator: EntesAmmeter replied 42.64286638377212
+2026-12-27 08:31:58,182 DEBUG   ammeter.framework: entes: measured 42.64286638377212 A
+2026-12-27 08:31:58,213 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:55028
+2026-12-27 08:31:58,213 DEBUG   ammeter.emulator: EntesAmmeter replied 10.793447492537261
+2026-12-27 08:31:58,214 DEBUG   ammeter.framework: entes: measured 10.793447492537261 A
+2026-12-27 08:31:58,275 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:55029
+2026-12-27 08:31:58,276 DEBUG   ammeter.emulator: EntesAmmeter replied 47.83413666420604
+2026-12-27 08:31:58,276 DEBUG   ammeter.framework: entes: measured 47.83413666420604 A
+2026-12-27 08:31:58,322 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:55030
+2026-12-27 08:31:58,323 DEBUG   ammeter.emulator: EntesAmmeter replied 14.593550357810985
+2026-12-27 08:31:58,323 DEBUG   ammeter.framework: entes: measured 14.593550357810985 A
+2026-12-27 08:31:58,365 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:55031
+2026-12-27 08:31:58,365 DEBUG   ammeter.emulator: EntesAmmeter replied 54.28864482460916
+2026-12-27 08:31:58,366 DEBUG   ammeter.framework: entes: measured 54.28864482460916 A
+2026-12-27 08:31:58,432 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:55032
+2026-12-27 08:31:58,432 DEBUG   ammeter.emulator: EntesAmmeter replied 94.99744437029052
+2026-12-27 08:31:58,433 DEBUG   ammeter.framework: entes: measured 94.99744437029052 A
+2026-12-27 08:31:58,461 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:55033
+2026-12-27 08:31:58,461 DEBUG   ammeter.emulator: EntesAmmeter replied 113.06808553113508
+2026-12-27 08:31:58,461 DEBUG   ammeter.framework: entes: measured 113.06808553113508 A
+2026-12-27 08:31:58,527 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:55034
+2026-12-27 08:31:58,528 DEBUG   ammeter.emulator: EntesAmmeter replied 89.25122547462846
+2026-12-27 08:31:58,528 DEBUG   ammeter.framework: entes: measured 89.25122547462846 A
+2026-12-27 08:31:58,587 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:55035
+2026-12-27 08:31:58,588 DEBUG   ammeter.emulator: EntesAmmeter replied 104.21702821119234
+2026-12-27 08:31:58,588 DEBUG   ammeter.framework: entes: measured 104.21702821119234 A
+2026-12-27 08:31:58,634 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:55036
+2026-12-27 08:31:58,636 DEBUG   ammeter.emulator: EntesAmmeter replied 13.064071695424524
+2026-12-27 08:31:58,637 DEBUG   ammeter.framework: entes: measured 13.064071695424524 A
+2026-12-27 08:31:58,681 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:55037
+2026-12-27 08:31:58,682 DEBUG   ammeter.emulator: EntesAmmeter replied 41.04387591882336
+2026-12-27 08:31:58,683 DEBUG   ammeter.framework: entes: measured 41.04387591882336 A
+2026-12-27 08:31:58,713 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:55038
+2026-12-27 08:31:58,714 DEBUG   ammeter.emulator: EntesAmmeter replied 32.24000201953671
+2026-12-27 08:31:58,715 DEBUG   ammeter.framework: entes: measured 32.24000201953671 A
+2026-12-27 08:31:58,764 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:55039
+2026-12-27 08:31:58,765 DEBUG   ammeter.emulator: EntesAmmeter replied 113.6647109241659
+2026-12-27 08:31:58,765 DEBUG   ammeter.framework: entes: measured 113.6647109241659 A
+2026-12-27 08:31:58,813 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:55040
+2026-12-27 08:31:58,814 DEBUG   ammeter.emulator: EntesAmmeter replied 59.772773738572305
+2026-12-27 08:31:58,814 DEBUG   ammeter.framework: entes: measured 59.772773738572305 A
+2026-12-27 08:31:58,882 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:55041
+2026-12-27 08:31:58,882 DEBUG   ammeter.emulator: EntesAmmeter replied 17.53226960852844
+2026-12-27 08:31:58,883 DEBUG   ammeter.framework: entes: measured 17.53226960852844 A
+2026-12-27 08:31:58,883 INFO    ammeter.framework: entes: sampling finished: 100 ok, 0 failed
+2026-12-27 08:31:58,883 INFO    ammeter.framework: circutor: sampling started: 100 measurements at 20 Hz over 5 s
+2026-12-27 08:31:58,898 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55042
+2026-12-27 08:31:58,899 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.019073281176483475
+2026-12-27 08:31:58,899 DEBUG   ammeter.framework: circutor: measured 0.019073281176483475 A
+2026-12-27 08:31:58,944 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55043
+2026-12-27 08:31:58,945 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.021229641772201158
+2026-12-27 08:31:58,945 DEBUG   ammeter.framework: circutor: measured 0.021229641772201158 A
+2026-12-27 08:31:59,008 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55044
+2026-12-27 08:31:59,008 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.06317938548126395
+2026-12-27 08:31:59,008 DEBUG   ammeter.framework: circutor: measured 0.06317938548126395 A
+2026-12-27 08:31:59,035 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55045
+2026-12-27 08:31:59,035 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.040466292409835444
+2026-12-27 08:31:59,035 DEBUG   ammeter.framework: circutor: measured 0.040466292409835444 A
+2026-12-27 08:31:59,084 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55046
+2026-12-27 08:31:59,084 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.038425906647867394
+2026-12-27 08:31:59,084 DEBUG   ammeter.framework: circutor: measured 0.038425906647867394 A
+2026-12-27 08:31:59,135 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55047
+2026-12-27 08:31:59,136 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.03655853542665795
+2026-12-27 08:31:59,136 DEBUG   ammeter.framework: circutor: measured 0.03655853542665795 A
+2026-12-27 08:31:59,208 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55048
+2026-12-27 08:31:59,209 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.05258300549271497
+2026-12-27 08:31:59,209 DEBUG   ammeter.framework: circutor: measured 0.05258300549271497 A
+2026-12-27 08:31:59,256 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55049
+2026-12-27 08:31:59,256 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.008420381701200016
+2026-12-27 08:31:59,257 DEBUG   ammeter.framework: circutor: measured 0.008420381701200016 A
+2026-12-27 08:31:59,301 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55050
+2026-12-27 08:31:59,302 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.01852751290243793
+2026-12-27 08:31:59,302 DEBUG   ammeter.framework: circutor: measured 0.01852751290243793 A
+2026-12-27 08:31:59,349 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55051
+2026-12-27 08:31:59,349 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.0178173676881219
+2026-12-27 08:31:59,350 DEBUG   ammeter.framework: circutor: measured 0.0178173676881219 A
+2026-12-27 08:31:59,396 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55052
+2026-12-27 08:31:59,396 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.04532251607512982
+2026-12-27 08:31:59,397 DEBUG   ammeter.framework: circutor: measured 0.04532251607512982 A
+2026-12-27 08:31:59,459 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55053
+2026-12-27 08:31:59,459 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.028479331932485474
+2026-12-27 08:31:59,460 DEBUG   ammeter.framework: circutor: measured 0.028479331932485474 A
+2026-12-27 08:31:59,505 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55054
+2026-12-27 08:31:59,506 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.022420420149182517
+2026-12-27 08:31:59,506 DEBUG   ammeter.framework: circutor: measured 0.022420420149182517 A
+2026-12-27 08:31:59,552 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55055
+2026-12-27 08:31:59,553 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.014075713908078328
+2026-12-27 08:31:59,554 DEBUG   ammeter.framework: circutor: measured 0.014075713908078328 A
+2026-12-27 08:31:59,600 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55056
+2026-12-27 08:31:59,600 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.02399603381301657
+2026-12-27 08:31:59,601 DEBUG   ammeter.framework: circutor: measured 0.02399603381301657 A
+2026-12-27 08:31:59,639 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55057
+2026-12-27 08:31:59,640 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.024334886265261875
+2026-12-27 08:31:59,640 DEBUG   ammeter.framework: circutor: measured 0.024334886265261875 A
+2026-12-27 08:31:59,709 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55058
+2026-12-27 08:31:59,710 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.025473716284025928
+2026-12-27 08:31:59,711 DEBUG   ammeter.framework: circutor: measured 0.025473716284025928 A
+2026-12-27 08:31:59,737 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55059
+2026-12-27 08:31:59,737 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.010672793034434533
+2026-12-27 08:31:59,738 DEBUG   ammeter.framework: circutor: measured 0.010672793034434533 A
+2026-12-27 08:31:59,786 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55060
+2026-12-27 08:31:59,787 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.019030457201674348
+2026-12-27 08:31:59,787 DEBUG   ammeter.framework: circutor: measured 0.019030457201674348 A
+2026-12-27 08:31:59,850 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55061
+2026-12-27 08:31:59,851 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.04114454269894641
+2026-12-27 08:31:59,851 DEBUG   ammeter.framework: circutor: measured 0.04114454269894641 A
+2026-12-27 08:31:59,899 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55062
+2026-12-27 08:31:59,900 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.024579318116815598
+2026-12-27 08:31:59,900 DEBUG   ammeter.framework: circutor: measured 0.024579318116815598 A
+2026-12-27 08:31:59,960 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55063
+2026-12-27 08:31:59,960 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.014475056037309144
+2026-12-27 08:31:59,960 DEBUG   ammeter.framework: circutor: measured 0.014475056037309144 A
+2026-12-27 08:32:00,007 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55064
+2026-12-27 08:32:00,008 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.036563393683982495
+2026-12-27 08:32:00,008 DEBUG   ammeter.framework: circutor: measured 0.036563393683982495 A
+2026-12-27 08:32:00,054 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55065
+2026-12-27 08:32:00,054 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.011143662697516902
+2026-12-27 08:32:00,056 DEBUG   ammeter.framework: circutor: measured 0.011143662697516902 A
+2026-12-27 08:32:00,101 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55066
+2026-12-27 08:32:00,102 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.016174503474727975
+2026-12-27 08:32:00,102 DEBUG   ammeter.framework: circutor: measured 0.016174503474727975 A
+2026-12-27 08:32:00,147 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55067
+2026-12-27 08:32:00,148 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.05188149756980229
+2026-12-27 08:32:00,148 DEBUG   ammeter.framework: circutor: measured 0.05188149756980229 A
+2026-12-27 08:32:00,187 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55068
+2026-12-27 08:32:00,187 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.0280410109080444
+2026-12-27 08:32:00,188 DEBUG   ammeter.framework: circutor: measured 0.0280410109080444 A
+2026-12-27 08:32:00,257 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55069
+2026-12-27 08:32:00,258 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.05302413876421317
+2026-12-27 08:32:00,258 DEBUG   ammeter.framework: circutor: measured 0.05302413876421317 A
+2026-12-27 08:32:00,304 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55070
+2026-12-27 08:32:00,305 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.02576470302083039
+2026-12-27 08:32:00,305 DEBUG   ammeter.framework: circutor: measured 0.02576470302083039 A
+2026-12-27 08:32:00,337 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55071
+2026-12-27 08:32:00,337 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.01706730678938514
+2026-12-27 08:32:00,338 DEBUG   ammeter.framework: circutor: measured 0.01706730678938514 A
+2026-12-27 08:32:00,412 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55072
+2026-12-27 08:32:00,412 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.04689984912887029
+2026-12-27 08:32:00,413 DEBUG   ammeter.framework: circutor: measured 0.04689984912887029 A
+2026-12-27 08:32:00,460 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55073
+2026-12-27 08:32:00,461 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.03640785421692307
+2026-12-27 08:32:00,461 DEBUG   ammeter.framework: circutor: measured 0.03640785421692307 A
+2026-12-27 08:32:00,508 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55074
+2026-12-27 08:32:00,509 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.009695738982014241
+2026-12-27 08:32:00,509 DEBUG   ammeter.framework: circutor: measured 0.009695738982014241 A
+2026-12-27 08:32:00,555 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55075
+2026-12-27 08:32:00,556 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.007858314361420385
+2026-12-27 08:32:00,557 DEBUG   ammeter.framework: circutor: measured 0.007858314361420385 A
+2026-12-27 08:32:00,588 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55076
+2026-12-27 08:32:00,589 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.04762667058620008
+2026-12-27 08:32:00,590 DEBUG   ammeter.framework: circutor: measured 0.04762667058620008 A
+2026-12-27 08:32:00,636 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55077
+2026-12-27 08:32:00,636 DEBUG   ammeter.framework: circutor: measured 0.012743709988075756 A
+2026-12-27 08:32:00,637 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.012743709988075756
+2026-12-27 08:32:00,687 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55078
+2026-12-27 08:32:00,688 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.016835580592160528
+2026-12-27 08:32:00,688 DEBUG   ammeter.framework: circutor: measured 0.016835580592160528 A
+2026-12-27 08:32:00,735 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55079
+2026-12-27 08:32:00,736 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.04302184308161739
+2026-12-27 08:32:00,736 DEBUG   ammeter.framework: circutor: measured 0.04302184308161739 A
+2026-12-27 08:32:00,805 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55080
+2026-12-27 08:32:00,806 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.024455629975449224
+2026-12-27 08:32:00,806 DEBUG   ammeter.framework: circutor: measured 0.024455629975449224 A
+2026-12-27 08:32:00,852 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55081
+2026-12-27 08:32:00,854 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.015381152524131194
+2026-12-27 08:32:00,854 DEBUG   ammeter.framework: circutor: measured 0.015381152524131194 A
+2026-12-27 08:32:00,886 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55082
+2026-12-27 08:32:00,887 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.011912396580388241
+2026-12-27 08:32:00,887 DEBUG   ammeter.framework: circutor: measured 0.011912396580388241 A
+2026-12-27 08:32:00,946 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55083
+2026-12-27 08:32:00,947 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.03919937191256736
+2026-12-27 08:32:00,948 DEBUG   ammeter.framework: circutor: measured 0.03919937191256736 A
+2026-12-27 08:32:01,008 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55084
+2026-12-27 08:32:01,009 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.04244105194272677
+2026-12-27 08:32:01,010 DEBUG   ammeter.framework: circutor: measured 0.04244105194272677 A
+2026-12-27 08:32:01,056 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55085
+2026-12-27 08:32:01,056 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.017775639855305028
+2026-12-27 08:32:01,057 DEBUG   ammeter.framework: circutor: measured 0.017775639855305028 A
+2026-12-27 08:32:01,103 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55086
+2026-12-27 08:32:01,104 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.013750347839771379
+2026-12-27 08:32:01,105 DEBUG   ammeter.framework: circutor: measured 0.013750347839771379 A
+2026-12-27 08:32:01,148 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55087
+2026-12-27 08:32:01,148 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.010197744413207619
+2026-12-27 08:32:01,148 DEBUG   ammeter.framework: circutor: measured 0.010197744413207619 A
+2026-12-27 08:32:01,211 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55088
+2026-12-27 08:32:01,212 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.016875065830472713
+2026-12-27 08:32:01,213 DEBUG   ammeter.framework: circutor: measured 0.016875065830472713 A
+2026-12-27 08:32:01,257 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55089
+2026-12-27 08:32:01,257 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.015855655079810686
+2026-12-27 08:32:01,258 DEBUG   ammeter.framework: circutor: measured 0.015855655079810686 A
+2026-12-27 08:32:01,303 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55090
+2026-12-27 08:32:01,304 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.006833728656938786
+2026-12-27 08:32:01,304 DEBUG   ammeter.framework: circutor: measured 0.006833728656938786 A
+2026-12-27 08:32:01,336 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55091
+2026-12-27 08:32:01,336 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.051264103129036745
+2026-12-27 08:32:01,337 DEBUG   ammeter.framework: circutor: measured 0.051264103129036745 A
+2026-12-27 08:32:01,398 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55092
+2026-12-27 08:32:01,398 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.03782779598715711
+2026-12-27 08:32:01,399 DEBUG   ammeter.framework: circutor: measured 0.03782779598715711 A
+2026-12-27 08:32:01,460 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55093
+2026-12-27 08:32:01,461 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.04061668225075874
+2026-12-27 08:32:01,462 DEBUG   ammeter.framework: circutor: measured 0.04061668225075874 A
+2026-12-27 08:32:01,506 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55094
+2026-12-27 08:32:01,507 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.04103114454366789
+2026-12-27 08:32:01,508 DEBUG   ammeter.framework: circutor: measured 0.04103114454366789 A
+2026-12-27 08:32:01,537 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55095
+2026-12-27 08:32:01,539 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.047987222967738954
+2026-12-27 08:32:01,539 DEBUG   ammeter.framework: circutor: measured 0.047987222967738954 A
+2026-12-27 08:32:01,600 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55096
+2026-12-27 08:32:01,601 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.021137111435745395
+2026-12-27 08:32:01,602 DEBUG   ammeter.framework: circutor: measured 0.021137111435745395 A
+2026-12-27 08:32:01,636 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55097
+2026-12-27 08:32:01,637 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.046108846671968545
+2026-12-27 08:32:01,638 DEBUG   ammeter.framework: circutor: measured 0.046108846671968545 A
+2026-12-27 08:32:01,708 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55098
+2026-12-27 08:32:01,709 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.03499899607142964
+2026-12-27 08:32:01,709 DEBUG   ammeter.framework: circutor: measured 0.03499899607142964 A
+2026-12-27 08:32:01,736 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55099
+2026-12-27 08:32:01,737 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.03433745863351082
+2026-12-27 08:32:01,738 DEBUG   ammeter.framework: circutor: measured 0.03433745863351082 A
+2026-12-27 08:32:01,803 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55100
+2026-12-27 08:32:01,804 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.0272265266399332
+2026-12-27 08:32:01,804 DEBUG   ammeter.framework: circutor: measured 0.0272265266399332 A
+2026-12-27 08:32:01,849 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55101
+2026-12-27 08:32:01,849 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.017689267105098983
+2026-12-27 08:32:01,850 DEBUG   ammeter.framework: circutor: measured 0.017689267105098983 A
+2026-12-27 08:32:01,912 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55102
+2026-12-27 08:32:01,912 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.04037549147647052
+2026-12-27 08:32:01,913 DEBUG   ammeter.framework: circutor: measured 0.04037549147647052 A
+2026-12-27 08:32:01,958 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55103
+2026-12-27 08:32:01,958 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.03953482017595055
+2026-12-27 08:32:01,959 DEBUG   ammeter.framework: circutor: measured 0.03953482017595055 A
+2026-12-27 08:32:02,005 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55104
+2026-12-27 08:32:02,006 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.006477805263907275
+2026-12-27 08:32:02,007 DEBUG   ammeter.framework: circutor: measured 0.006477805263907275 A
+2026-12-27 08:32:02,053 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55105
+2026-12-27 08:32:02,053 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.01918670906151069
+2026-12-27 08:32:02,054 DEBUG   ammeter.framework: circutor: measured 0.01918670906151069 A
+2026-12-27 08:32:02,100 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55106
+2026-12-27 08:32:02,101 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.046169123685832286
+2026-12-27 08:32:02,102 DEBUG   ammeter.framework: circutor: measured 0.046169123685832286 A
+2026-12-27 08:32:02,148 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55107
+2026-12-27 08:32:02,149 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.013814450014025524
+2026-12-27 08:32:02,150 DEBUG   ammeter.framework: circutor: measured 0.013814450014025524 A
+2026-12-27 08:32:02,197 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55108
+2026-12-27 08:32:02,197 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.03128623807173403
+2026-12-27 08:32:02,198 DEBUG   ammeter.framework: circutor: measured 0.03128623807173403 A
+2026-12-27 08:32:02,259 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55109
+2026-12-27 08:32:02,259 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.05013693074580183
+2026-12-27 08:32:02,260 DEBUG   ammeter.framework: circutor: measured 0.05013693074580183 A
+2026-12-27 08:32:02,305 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55110
+2026-12-27 08:32:02,305 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.008988103982155736
+2026-12-27 08:32:02,306 DEBUG   ammeter.framework: circutor: measured 0.008988103982155736 A
+2026-12-27 08:32:02,353 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55111
+2026-12-27 08:32:02,353 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.07007352046876755
+2026-12-27 08:32:02,354 DEBUG   ammeter.framework: circutor: measured 0.07007352046876755 A
+2026-12-27 08:32:02,399 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55112
+2026-12-27 08:32:02,400 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.05198013733453016
+2026-12-27 08:32:02,401 DEBUG   ammeter.framework: circutor: measured 0.05198013733453016 A
+2026-12-27 08:32:02,446 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55113
+2026-12-27 08:32:02,447 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.023613216534864232
+2026-12-27 08:32:02,447 DEBUG   ammeter.framework: circutor: measured 0.023613216534864232 A
+2026-12-27 08:32:02,487 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55114
+2026-12-27 08:32:02,487 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.02638542218210997
+2026-12-27 08:32:02,488 DEBUG   ammeter.framework: circutor: measured 0.02638542218210997 A
+2026-12-27 08:32:02,537 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55115
+2026-12-27 08:32:02,538 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.010460706397586008
+2026-12-27 08:32:02,538 DEBUG   ammeter.framework: circutor: measured 0.010460706397586008 A
+2026-12-27 08:32:02,604 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55116
+2026-12-27 08:32:02,605 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.02368906775966024
+2026-12-27 08:32:02,606 DEBUG   ammeter.framework: circutor: measured 0.02368906775966024 A
+2026-12-27 08:32:02,636 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55117
+2026-12-27 08:32:02,636 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.05103474497156353
+2026-12-27 08:32:02,637 DEBUG   ammeter.framework: circutor: measured 0.05103474497156353 A
+2026-12-27 08:32:02,698 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55118
+2026-12-27 08:32:02,699 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.019759496602349255
+2026-12-27 08:32:02,700 DEBUG   ammeter.framework: circutor: measured 0.019759496602349255 A
+2026-12-27 08:32:02,761 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55119
+2026-12-27 08:32:02,762 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.019874312450117948
+2026-12-27 08:32:02,763 DEBUG   ammeter.framework: circutor: measured 0.019874312450117948 A
+2026-12-27 08:32:02,786 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55120
+2026-12-27 08:32:02,787 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.02722870100942502
+2026-12-27 08:32:02,787 DEBUG   ammeter.framework: circutor: measured 0.02722870100942502 A
+2026-12-27 08:32:02,854 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55121
+2026-12-27 08:32:02,855 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.010462295097766404
+2026-12-27 08:32:02,855 DEBUG   ammeter.framework: circutor: measured 0.010462295097766404 A
+2026-12-27 08:32:02,901 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55122
+2026-12-27 08:32:02,901 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.010900080799820893
+2026-12-27 08:32:02,902 DEBUG   ammeter.framework: circutor: measured 0.010900080799820893 A
+2026-12-27 08:32:02,935 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55123
+2026-12-27 08:32:02,935 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.05547498301958636
+2026-12-27 08:32:02,936 DEBUG   ammeter.framework: circutor: measured 0.05547498301958636 A
+2026-12-27 08:32:02,995 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55124
+2026-12-27 08:32:02,995 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.04299493450398596
+2026-12-27 08:32:02,996 DEBUG   ammeter.framework: circutor: measured 0.04299493450398596 A
+2026-12-27 08:32:03,059 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55125
+2026-12-27 08:32:03,060 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.03600345928608591
+2026-12-27 08:32:03,060 DEBUG   ammeter.framework: circutor: measured 0.03600345928608591 A
+2026-12-27 08:32:03,086 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55126
+2026-12-27 08:32:03,086 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.011855189093772114
+2026-12-27 08:32:03,086 DEBUG   ammeter.framework: circutor: measured 0.011855189093772114 A
+2026-12-27 08:32:03,154 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55127
+2026-12-27 08:32:03,154 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.033893721246991394
+2026-12-27 08:32:03,155 DEBUG   ammeter.framework: circutor: measured 0.033893721246991394 A
+2026-12-27 08:32:03,201 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55128
+2026-12-27 08:32:03,201 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.021764619401237053
+2026-12-27 08:32:03,202 DEBUG   ammeter.framework: circutor: measured 0.021764619401237053 A
+2026-12-27 08:32:03,247 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55129
+2026-12-27 08:32:03,248 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.01857746145413674
+2026-12-27 08:32:03,248 DEBUG   ammeter.framework: circutor: measured 0.01857746145413674 A
+2026-12-27 08:32:03,285 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55130
+2026-12-27 08:32:03,285 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.00721432366115235
+2026-12-27 08:32:03,286 DEBUG   ammeter.framework: circutor: measured 0.00721432366115235 A
+2026-12-27 08:32:03,358 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55131
+2026-12-27 08:32:03,358 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.04769691904471312
+2026-12-27 08:32:03,358 DEBUG   ammeter.framework: circutor: measured 0.04769691904471312 A
+2026-12-27 08:32:03,385 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55132
+2026-12-27 08:32:03,385 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.04070459854194661
+2026-12-27 08:32:03,385 DEBUG   ammeter.framework: circutor: measured 0.04070459854194661 A
+2026-12-27 08:32:03,434 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55133
+2026-12-27 08:32:03,434 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.009867971465890225
+2026-12-27 08:32:03,435 DEBUG   ammeter.framework: circutor: measured 0.009867971465890225 A
+2026-12-27 08:32:03,486 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55134
+2026-12-27 08:32:03,486 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.017549914097189374
+2026-12-27 08:32:03,487 DEBUG   ammeter.framework: circutor: measured 0.017549914097189374 A
+2026-12-27 08:32:03,535 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55135
+2026-12-27 08:32:03,536 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.03926577745226688
+2026-12-27 08:32:03,536 DEBUG   ammeter.framework: circutor: measured 0.03926577745226688 A
+2026-12-27 08:32:03,584 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55136
+2026-12-27 08:32:03,585 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.01354207542121207
+2026-12-27 08:32:03,585 DEBUG   ammeter.framework: circutor: measured 0.01354207542121207 A
+2026-12-27 08:32:03,635 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55137
+2026-12-27 08:32:03,636 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.04612880423863925
+2026-12-27 08:32:03,637 DEBUG   ammeter.framework: circutor: measured 0.04612880423863925 A
+2026-12-27 08:32:03,696 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55138
+2026-12-27 08:32:03,697 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.03308634935686723
+2026-12-27 08:32:03,697 DEBUG   ammeter.framework: circutor: measured 0.03308634935686723 A
+2026-12-27 08:32:03,757 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55139
+2026-12-27 08:32:03,758 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.061064702250226484
+2026-12-27 08:32:03,759 DEBUG   ammeter.framework: circutor: measured 0.061064702250226484 A
+2026-12-27 08:32:03,804 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55140
+2026-12-27 08:32:03,805 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.010904311188377123
+2026-12-27 08:32:03,805 DEBUG   ammeter.framework: circutor: measured 0.010904311188377123 A
+2026-12-27 08:32:03,854 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:55141
+2026-12-27 08:32:03,854 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.028685041019999104
+2026-12-27 08:32:03,855 DEBUG   ammeter.framework: circutor: measured 0.028685041019999104 A
+2026-12-27 08:32:03,855 INFO    ammeter.framework: circutor: sampling finished: 100 ok, 0 failed
+2026-12-27 08:32:03,862 INFO    ammeter.framework: Consistency ranking: circutor, entes, greenlee
+2026-12-27 08:32:04,230 INFO    ammeter.framework: greenlee: statistics {'mean': 0.2893414763666884, 'median': 0.10272312431249556, 'std_dev': 0.6363246530109028, 'min': 0.015354772368975837, 'max': 4.243248234818667}
+2026-12-27 08:32:04,231 INFO    ammeter.framework: entes: statistics {'mean': 67.87074370484822, 'median': 60.39431813190624, 'std_dev': 37.46807963893205, 'min': 10.518868212265618, 'max': 173.70275077187378}
+2026-12-27 08:32:04,231 INFO    ammeter.framework: circutor: statistics {'mean': 0.02863645343937969, 'median': 0.02502651720042076, 'std_dev': 0.015338972052360804, 'min': 0.006477805263907275, 'max': 0.07007352046876755}
+2026-12-27 08:32:04,231 INFO    ammeter.framework: Saved run 2026-12-27_08-31-48_8355 to results
+2026-12-27 08:32:04,232 INFO    ammeter: Finished

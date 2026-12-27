@@ -1,0 +1,16 @@
+2026-12-27 08:33:06,326 INFO    ammeter.tests: START invalid.py::test_no_usable_port_stops_with_a_message (run 2026-12-27_08-32-59_3834)
+2026-12-27 08:33:06,329 INFO    ammeter.tests: STEP  start the emulators with no usable port
+2026-12-27 08:33:06,341 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:33:06,342 DEBUG   ammeter.tests: Test setup: greenlee uses port 70000
+2026-12-27 08:33:06,342 DEBUG   ammeter.tests: Test setup: entes uses port 'abc'
+2026-12-27 08:33:06,342 DEBUG   ammeter.tests: Test setup: circutor uses port 0
+2026-12-27 08:33:06,345 ERROR   ammeter.emulator: EntesAmmeter could not start on port abc: 'str' object cannot be interpreted as an integer
+2026-12-27 08:33:06,345 ERROR   ammeter.emulator: CircutorAmmeter could not start on port 0: port must be 1-65535
+2026-12-27 08:33:06,346 ERROR   ammeter.emulator: GreenleeAmmeter could not start on port 70000: bind(): port must be 0-65535.
+2026-12-27 08:33:06,348 DEBUG   ammeter.tests: stopped with: Cannot start the emulators:
+  GreenleeAmmeter, port 70000: bind(): port must be 0-65535.
+  EntesAmmeter, port abc: 'str' object cannot be interpreted as an integer
+  CircutorAmmeter, port 0: port must be 1-65535
+Close the program using the port (for example another main.py), or change the port in config/config.yaml.
+2026-12-27 08:33:06,348 INFO    ammeter.tests: PASS  start the emulators with no usable port
+2026-12-27 08:33:06,351 INFO    ammeter.tests: END   test_no_usable_port_stops_with_a_message: PASSED, 1 of 1 steps passed

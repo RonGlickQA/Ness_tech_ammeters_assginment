@@ -1,0 +1,70 @@
+2026-12-27 08:33:06,100 INFO    ammeter.tests: START invalid.py::test_that_ammeter_is_skipped_and_the_others_are_tested (run 2026-12-27_08-32-59_3834)
+2026-12-27 08:33:06,111 INFO    ammeter.tests: STEP  start the emulators with greenlee on port 70000
+2026-12-27 08:33:06,121 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:33:06,121 DEBUG   ammeter.tests: Test setup: greenlee uses port 70000
+2026-12-27 08:33:06,140 ERROR   ammeter.emulator: GreenleeAmmeter could not start on port 70000: bind(): port must be 0-65535.
+2026-12-27 08:33:06,144 INFO    ammeter.emulator: EntesAmmeter is running on port 5001
+2026-12-27 08:33:06,145 INFO    ammeter.emulator: CircutorAmmeter is running on port 5002
+2026-12-27 08:33:06,146 WARNING ammeter.main: greenlee will not be tested: port 70000: bind(): port must be 0-65535.
+2026-12-27 08:33:06,147 DEBUG   ammeter.tests: ready: ['entes', 'circutor'], skipped: {'greenlee': 'port 70000: bind(): port must be 0-65535.'}
+2026-12-27 08:33:06,147 INFO    ammeter.tests: PASS  start the emulators with greenlee on port 70000
+2026-12-27 08:33:06,147 INFO    ammeter.tests: STEP  read the ammeters that were not skipped
+2026-12-27 08:33:06,152 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:47492
+2026-12-27 08:33:06,153 DEBUG   ammeter.emulator: EntesAmmeter replied 29.694904521263947
+2026-12-27 08:33:06,154 DEBUG   ammeter.framework: entes: measured 29.694904521263947 A
+2026-12-27 08:33:06,159 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:47493
+2026-12-27 08:33:06,162 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.06345138244355109
+2026-12-27 08:33:06,163 DEBUG   ammeter.framework: circutor: measured 0.06345138244355109 A
+2026-12-27 08:33:06,164 INFO    ammeter.tests: PASS  read the ammeters that were not skipped
+2026-12-27 08:33:06,172 INFO    ammeter.tests: STEP  start the emulators with greenlee on port -1
+2026-12-27 08:33:06,183 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:33:06,184 DEBUG   ammeter.tests: Test setup: greenlee uses port -1
+2026-12-27 08:33:06,187 ERROR   ammeter.emulator: GreenleeAmmeter could not start on port -1: bind(): port must be 0-65535.
+2026-12-27 08:33:06,189 INFO    ammeter.emulator: EntesAmmeter is running on port 5001
+2026-12-27 08:33:06,191 INFO    ammeter.emulator: CircutorAmmeter is running on port 5002
+2026-12-27 08:33:06,191 WARNING ammeter.main: greenlee will not be tested: port -1: bind(): port must be 0-65535.
+2026-12-27 08:33:06,192 DEBUG   ammeter.tests: ready: ['entes', 'circutor'], skipped: {'greenlee': 'port -1: bind(): port must be 0-65535.'}
+2026-12-27 08:33:06,192 INFO    ammeter.tests: PASS  start the emulators with greenlee on port -1
+2026-12-27 08:33:06,193 INFO    ammeter.tests: STEP  read the ammeters that were not skipped
+2026-12-27 08:33:06,218 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:47494
+2026-12-27 08:33:06,218 DEBUG   ammeter.emulator: EntesAmmeter replied 63.47042714013647
+2026-12-27 08:33:06,219 DEBUG   ammeter.framework: entes: measured 63.47042714013647 A
+2026-12-27 08:33:06,222 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:47495
+2026-12-27 08:33:06,224 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.042668010402326775
+2026-12-27 08:33:06,225 DEBUG   ammeter.framework: circutor: measured 0.042668010402326775 A
+2026-12-27 08:33:06,225 INFO    ammeter.tests: PASS  read the ammeters that were not skipped
+2026-12-27 08:33:06,231 INFO    ammeter.tests: STEP  start the emulators with greenlee on port 'abc'
+2026-12-27 08:33:06,241 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:33:06,242 DEBUG   ammeter.tests: Test setup: greenlee uses port 'abc'
+2026-12-27 08:33:06,243 ERROR   ammeter.emulator: GreenleeAmmeter could not start on port abc: 'str' object cannot be interpreted as an integer
+2026-12-27 08:33:06,246 INFO    ammeter.emulator: EntesAmmeter is running on port 5001
+2026-12-27 08:33:06,247 INFO    ammeter.emulator: CircutorAmmeter is running on port 5002
+2026-12-27 08:33:06,247 WARNING ammeter.main: greenlee will not be tested: port abc: 'str' object cannot be interpreted as an integer
+2026-12-27 08:33:06,247 DEBUG   ammeter.tests: ready: ['entes', 'circutor'], skipped: {'greenlee': "port abc: 'str' object cannot be interpreted as an integer"}
+2026-12-27 08:33:06,247 INFO    ammeter.tests: PASS  start the emulators with greenlee on port 'abc'
+2026-12-27 08:33:06,248 INFO    ammeter.tests: STEP  read the ammeters that were not skipped
+2026-12-27 08:33:06,264 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:47496
+2026-12-27 08:33:06,265 DEBUG   ammeter.emulator: EntesAmmeter replied 61.023142191874044
+2026-12-27 08:33:06,266 DEBUG   ammeter.framework: entes: measured 61.023142191874044 A
+2026-12-27 08:33:06,268 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:47497
+2026-12-27 08:33:06,270 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.033003845301264406
+2026-12-27 08:33:06,270 DEBUG   ammeter.framework: circutor: measured 0.033003845301264406 A
+2026-12-27 08:33:06,270 INFO    ammeter.tests: PASS  read the ammeters that were not skipped
+2026-12-27 08:33:06,277 INFO    ammeter.tests: STEP  start the emulators with greenlee on port 0
+2026-12-27 08:33:06,288 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:33:06,288 DEBUG   ammeter.tests: Test setup: greenlee uses port 0
+2026-12-27 08:33:06,290 ERROR   ammeter.emulator: GreenleeAmmeter could not start on port 0: port must be 1-65535
+2026-12-27 08:33:06,294 INFO    ammeter.emulator: CircutorAmmeter is running on port 5002
+2026-12-27 08:33:06,294 INFO    ammeter.emulator: EntesAmmeter is running on port 5001
+2026-12-27 08:33:06,295 WARNING ammeter.main: greenlee will not be tested: port 0: port must be 1-65535
+2026-12-27 08:33:06,296 DEBUG   ammeter.tests: ready: ['entes', 'circutor'], skipped: {'greenlee': 'port 0: port must be 1-65535'}
+2026-12-27 08:33:06,296 INFO    ammeter.tests: PASS  start the emulators with greenlee on port 0
+2026-12-27 08:33:06,296 INFO    ammeter.tests: STEP  read the ammeters that were not skipped
+2026-12-27 08:33:06,300 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:47498
+2026-12-27 08:33:06,301 DEBUG   ammeter.emulator: EntesAmmeter replied 16.997180053898315
+2026-12-27 08:33:06,302 DEBUG   ammeter.framework: entes: measured 16.997180053898315 A
+2026-12-27 08:33:06,305 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:47499
+2026-12-27 08:33:06,308 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.030850460660781245
+2026-12-27 08:33:06,309 DEBUG   ammeter.framework: circutor: measured 0.030850460660781245 A
+2026-12-27 08:33:06,310 INFO    ammeter.tests: PASS  read the ammeters that were not skipped
+2026-12-27 08:33:06,320 INFO    ammeter.tests: END   test_that_ammeter_is_skipped_and_the_others_are_tested: PASSED, 8 of 8 steps passed

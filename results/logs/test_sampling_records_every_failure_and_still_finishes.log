@@ -1,0 +1,12 @@
+2026-12-27 08:33:01,844 INFO    ammeter.tests: START invalid.py::test_sampling_records_every_failure_and_still_finishes (run 2026-12-27_08-32-59_3834)
+2026-12-27 08:33:01,845 WARNING ammeter.tests: On purpose: greenlee points at port 5000, where nothing can answer
+2026-12-27 08:33:01,851 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:33:01,851 DEBUG   ammeter.tests: Test setup: greenlee uses port 5000
+2026-12-27 08:33:01,851 INFO    ammeter.tests: STEP  sample greenlee twice and expect two failures
+2026-12-27 08:33:01,852 INFO    ammeter.framework: greenlee: sampling started: 2 measurements at 20 Hz over 0.1 s
+2026-12-27 08:33:03,900 WARNING ammeter.framework: greenlee: measurement failed: ConnectionRefusedError: [WinError 10061] No connection could be made because the target machine actively refused it
+2026-12-27 08:33:05,954 WARNING ammeter.framework: greenlee: measurement failed: ConnectionRefusedError: [WinError 10061] No connection could be made because the target machine actively refused it
+2026-12-27 08:33:05,954 INFO    ammeter.framework: greenlee: sampling finished: 0 ok, 2 failed
+2026-12-27 08:33:05,955 DEBUG   ammeter.tests: samples: [{'ammeter_type': 'greenlee', 'status': 'error', 'current_a': None, 'timestamp': '2026-12-27T06:33:01.852593+00:00', 'error': 'ConnectionRefusedError: [WinError 10061] No connection could be made because the target machine actively refused it', 'scheduled_s': 0.0, 'offset_s': 0.0003358999965712428}, {'ammeter_type': 'greenlee', 'status': 'error', 'current_a': None, 'timestamp': '2026-12-27T06:33:03.900626+00:00', 'error': 'ConnectionRefusedError: [WinError 10061] No connection could be made because the target machine actively refused it', 'scheduled_s': 0.05, 'offset_s': 2.0483746000099927}]
+2026-12-27 08:33:05,955 INFO    ammeter.tests: PASS  sample greenlee twice and expect two failures
+2026-12-27 08:33:05,957 INFO    ammeter.tests: END   test_sampling_records_every_failure_and_still_finishes: PASSED, 1 of 1 steps passed

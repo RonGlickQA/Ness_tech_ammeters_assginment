@@ -1,0 +1,2799 @@
+{
+  "run_id": "2026-12-27_08-31-48_8355",
+  "metadata": {
+    "created": "2026-12-27T08:31:48.925261",
+    "python_version": "3.15.2",
+    "operating_system": "Windows-11-10.0.26300-SP0",
+    "sampling": {
+      "measurements_count": 100,
+      "sampling_frequency_hz": 20,
+      "total_duration_seconds": null
+    },
+    "ammeters": {
+      "greenlee": {
+        "port": 5000,
+        "command": "MEASURE_GREENLEE -get_measurement"
+      },
+      "entes": {
+        "port": 5001,
+        "command": "MEASURE_ENTES -get_data"
+      },
+      "circutor": {
+        "port": 5002,
+        "command": "MEASURE_CIRCUTOR -get_measurement"
+      }
+    },
+    "error_simulation": {
+      "enabled": false,
+      "probability": 0.1,
+      "types": [
+        "no_reply",
+        "bad_value",
+        "delay"
+      ],
+      "delay_seconds": 0.2
+    }
+  },
+  "ammeters": {
+    "greenlee": {
+      "ammeter_type": "greenlee",
+      "measurements_count": 100,
+      "total_duration_seconds": 5.0,
+      "sampling_frequency_hz": 20,
+      "samples": [
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.04862439568923313,
+          "timestamp": "2026-12-27T06:31:48.938942+00:00",
+          "error": null,
+          "scheduled_s": 0.0,
+          "offset_s": 6.999995093792677e-06
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.08552825465996439,
+          "timestamp": "2026-12-27T06:31:48.989952+00:00",
+          "error": null,
+          "scheduled_s": 0.05,
+          "offset_s": 0.050982600019779056
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.11736093247566096,
+          "timestamp": "2026-12-27T06:31:49.039381+00:00",
+          "error": null,
+          "scheduled_s": 0.1,
+          "offset_s": 0.10042139998404309
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.043367479954376995,
+          "timestamp": "2026-12-27T06:31:49.089530+00:00",
+          "error": null,
+          "scheduled_s": 0.15,
+          "offset_s": 0.1505602999823168
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 1.8637165657221229,
+          "timestamp": "2026-12-27T06:31:49.139304+00:00",
+          "error": null,
+          "scheduled_s": 0.2,
+          "offset_s": 0.20034290000330657
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.020857130260379792,
+          "timestamp": "2026-12-27T06:31:49.189891+00:00",
+          "error": null,
+          "scheduled_s": 0.25,
+          "offset_s": 0.25093290000222623
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.6143991751342938,
+          "timestamp": "2026-12-27T06:31:49.239668+00:00",
+          "error": null,
+          "scheduled_s": 0.3,
+          "offset_s": 0.30071049998514354
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.09862838352777602,
+          "timestamp": "2026-12-27T06:31:49.289502+00:00",
+          "error": null,
+          "scheduled_s": 0.35,
+          "offset_s": 0.3504981999867596
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.16384210269689836,
+          "timestamp": "2026-12-27T06:31:49.339134+00:00",
+          "error": null,
+          "scheduled_s": 0.4,
+          "offset_s": 0.4001744000124745
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.7837105146848826,
+          "timestamp": "2026-12-27T06:31:49.389726+00:00",
+          "error": null,
+          "scheduled_s": 0.45,
+          "offset_s": 0.4507762999855913
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.01959439228025398,
+          "timestamp": "2026-12-27T06:31:49.439447+00:00",
+          "error": null,
+          "scheduled_s": 0.5,
+          "offset_s": 0.5004847999662161
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.07136314670260537,
+          "timestamp": "2026-12-27T06:31:49.489362+00:00",
+          "error": null,
+          "scheduled_s": 0.55,
+          "offset_s": 0.550398999999743
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.1349995375657897,
+          "timestamp": "2026-12-27T06:31:49.539511+00:00",
+          "error": null,
+          "scheduled_s": 0.6,
+          "offset_s": 0.6005457999999635
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.21382955890362007,
+          "timestamp": "2026-12-27T06:31:49.590007+00:00",
+          "error": null,
+          "scheduled_s": 0.65,
+          "offset_s": 0.6510463000158779
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.24309975396918437,
+          "timestamp": "2026-12-27T06:31:49.639245+00:00",
+          "error": null,
+          "scheduled_s": 0.7,
+          "offset_s": 0.7002884999965318
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.06199058632255004,
+          "timestamp": "2026-12-27T06:31:49.690068+00:00",
+          "error": null,
+          "scheduled_s": 0.75,
+          "offset_s": 0.7508934999932535
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.1283321848901957,
+          "timestamp": "2026-12-27T06:31:49.739370+00:00",
+          "error": null,
+          "scheduled_s": 0.8,
+          "offset_s": 0.8004135999944992
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 1.665522293607902,
+          "timestamp": "2026-12-27T06:31:49.789217+00:00",
+          "error": null,
+          "scheduled_s": 0.85,
+          "offset_s": 0.8502657000208274
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.08994156470753717,
+          "timestamp": "2026-12-27T06:31:49.839518+00:00",
+          "error": null,
+          "scheduled_s": 0.9,
+          "offset_s": 0.9005640000104904
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.015354772368975837,
+          "timestamp": "2026-12-27T06:31:49.889359+00:00",
+          "error": null,
+          "scheduled_s": 0.95,
+          "offset_s": 0.9503962000017054
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.05513798265613547,
+          "timestamp": "2026-12-27T06:31:49.940055+00:00",
+          "error": null,
+          "scheduled_s": 1.0,
+          "offset_s": 1.0011039999662898
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.11346864501977971,
+          "timestamp": "2026-12-27T06:31:49.989327+00:00",
+          "error": null,
+          "scheduled_s": 1.05,
+          "offset_s": 1.050370600016322
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.06850572452871473,
+          "timestamp": "2026-12-27T06:31:50.039576+00:00",
+          "error": null,
+          "scheduled_s": 1.1,
+          "offset_s": 1.100622400001157
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.10339486053453734,
+          "timestamp": "2026-12-27T06:31:50.089680+00:00",
+          "error": null,
+          "scheduled_s": 1.15,
+          "offset_s": 1.1507169000105932
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.28986178926316203,
+          "timestamp": "2026-12-27T06:31:50.139345+00:00",
+          "error": null,
+          "scheduled_s": 1.2,
+          "offset_s": 1.2003928999765776
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.1941579364678005,
+          "timestamp": "2026-12-27T06:31:50.190327+00:00",
+          "error": null,
+          "scheduled_s": 1.25,
+          "offset_s": 1.2513652999768965
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.8268974488345578,
+          "timestamp": "2026-12-27T06:31:50.239573+00:00",
+          "error": null,
+          "scheduled_s": 1.3,
+          "offset_s": 1.3006173999747261
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.05172396069748052,
+          "timestamp": "2026-12-27T06:31:50.289584+00:00",
+          "error": null,
+          "scheduled_s": 1.35,
+          "offset_s": 1.3506384000065736
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.15234258289144348,
+          "timestamp": "2026-12-27T06:31:50.339330+00:00",
+          "error": null,
+          "scheduled_s": 1.4,
+          "offset_s": 1.4003677999717183
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.19935565783930498,
+          "timestamp": "2026-12-27T06:31:50.389260+00:00",
+          "error": null,
+          "scheduled_s": 1.45,
+          "offset_s": 1.4503099999856204
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.09334258905404173,
+          "timestamp": "2026-12-27T06:31:50.439255+00:00",
+          "error": null,
+          "scheduled_s": 1.5,
+          "offset_s": 1.500298400002066
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.23700174804113983,
+          "timestamp": "2026-12-27T06:31:50.490402+00:00",
+          "error": null,
+          "scheduled_s": 1.55,
+          "offset_s": 1.5514396000071429
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.5659965091977753,
+          "timestamp": "2026-12-27T06:31:50.539350+00:00",
+          "error": null,
+          "scheduled_s": 1.6,
+          "offset_s": 1.600396100024227
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.24900684046414864,
+          "timestamp": "2026-12-27T06:31:50.589551+00:00",
+          "error": null,
+          "scheduled_s": 1.65,
+          "offset_s": 1.6505946000106633
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.05032400042702479,
+          "timestamp": "2026-12-27T06:31:50.639486+00:00",
+          "error": null,
+          "scheduled_s": 1.7,
+          "offset_s": 1.7005342000047676
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.03641760094545306,
+          "timestamp": "2026-12-27T06:31:50.689338+00:00",
+          "error": null,
+          "scheduled_s": 1.75,
+          "offset_s": 1.7503735999925993
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.06832041170666069,
+          "timestamp": "2026-12-27T06:31:50.739522+00:00",
+          "error": null,
+          "scheduled_s": 1.8,
+          "offset_s": 1.800559900002554
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.06753859352696676,
+          "timestamp": "2026-12-27T06:31:50.789434+00:00",
+          "error": null,
+          "scheduled_s": 1.85,
+          "offset_s": 1.8504684999934398
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.0320131235833824,
+          "timestamp": "2026-12-27T06:31:50.839283+00:00",
+          "error": null,
+          "scheduled_s": 1.9,
+          "offset_s": 1.9003288999665529
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.10999154590989475,
+          "timestamp": "2026-12-27T06:31:50.889347+00:00",
+          "error": null,
+          "scheduled_s": 1.95,
+          "offset_s": 1.9503853999776766
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.11151181948803797,
+          "timestamp": "2026-12-27T06:31:50.939609+00:00",
+          "error": null,
+          "scheduled_s": 2.0,
+          "offset_s": 2.000647399981972
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.04311115071109734,
+          "timestamp": "2026-12-27T06:31:50.990498+00:00",
+          "error": null,
+          "scheduled_s": 2.05,
+          "offset_s": 2.051361999998335
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.05635995069660373,
+          "timestamp": "2026-12-27T06:31:51.039181+00:00",
+          "error": null,
+          "scheduled_s": 2.1,
+          "offset_s": 2.100219800020568
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.2544733908433831,
+          "timestamp": "2026-12-27T06:31:51.089459+00:00",
+          "error": null,
+          "scheduled_s": 2.15,
+          "offset_s": 2.1504907999769785
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.11736783079412816,
+          "timestamp": "2026-12-27T06:31:51.139460+00:00",
+          "error": null,
+          "scheduled_s": 2.2,
+          "offset_s": 2.2004532999708317
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.5655727354860626,
+          "timestamp": "2026-12-27T06:31:51.189619+00:00",
+          "error": null,
+          "scheduled_s": 2.25,
+          "offset_s": 2.250665100000333
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.018004223860530424,
+          "timestamp": "2026-12-27T06:31:51.239910+00:00",
+          "error": null,
+          "scheduled_s": 2.3,
+          "offset_s": 2.3009518000180833
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.0917946156387084,
+          "timestamp": "2026-12-27T06:31:51.289290+00:00",
+          "error": null,
+          "scheduled_s": 2.35,
+          "offset_s": 2.3503363999770954
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.02650034179497565,
+          "timestamp": "2026-12-27T06:31:51.339450+00:00",
+          "error": null,
+          "scheduled_s": 2.4,
+          "offset_s": 2.4004884000169113
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.17392401718199554,
+          "timestamp": "2026-12-27T06:31:51.389750+00:00",
+          "error": null,
+          "scheduled_s": 2.45,
+          "offset_s": 2.450782599975355
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.27619015318573387,
+          "timestamp": "2026-12-27T06:31:51.439393+00:00",
+          "error": null,
+          "scheduled_s": 2.5,
+          "offset_s": 2.500440099975094
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.08245716578445418,
+          "timestamp": "2026-12-27T06:31:51.489233+00:00",
+          "error": null,
+          "scheduled_s": 2.55,
+          "offset_s": 2.5502800999674946
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.018943726543400104,
+          "timestamp": "2026-12-27T06:31:51.539260+00:00",
+          "error": null,
+          "scheduled_s": 2.6,
+          "offset_s": 2.6003081999951974
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.07014656469883715,
+          "timestamp": "2026-12-27T06:31:51.589711+00:00",
+          "error": null,
+          "scheduled_s": 2.65,
+          "offset_s": 2.650751399982255
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 1.4686877570255554,
+          "timestamp": "2026-12-27T06:31:51.639931+00:00",
+          "error": null,
+          "scheduled_s": 2.7,
+          "offset_s": 2.7009774000034668
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.13640815597487507,
+          "timestamp": "2026-12-27T06:31:51.690084+00:00",
+          "error": null,
+          "scheduled_s": 2.75,
+          "offset_s": 2.7511245000059716
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.04749165924280571,
+          "timestamp": "2026-12-27T06:31:51.739310+00:00",
+          "error": null,
+          "scheduled_s": 2.8,
+          "offset_s": 2.8003499999758787
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.051468482579334805,
+          "timestamp": "2026-12-27T06:31:51.789593+00:00",
+          "error": null,
+          "scheduled_s": 2.85,
+          "offset_s": 2.8506347999791615
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.07990381400572326,
+          "timestamp": "2026-12-27T06:31:51.839745+00:00",
+          "error": null,
+          "scheduled_s": 2.9,
+          "offset_s": 2.90078889997676
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.07462381834202891,
+          "timestamp": "2026-12-27T06:31:51.890106+00:00",
+          "error": null,
+          "scheduled_s": 2.95,
+          "offset_s": 2.9511493999743834
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.10567474107212843,
+          "timestamp": "2026-12-27T06:31:51.939590+00:00",
+          "error": null,
+          "scheduled_s": 3.0,
+          "offset_s": 3.0006320999818854
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.0204318312460663,
+          "timestamp": "2026-12-27T06:31:51.989427+00:00",
+          "error": null,
+          "scheduled_s": 3.05,
+          "offset_s": 3.05047790001845
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.04536774987507708,
+          "timestamp": "2026-12-27T06:31:52.039660+00:00",
+          "error": null,
+          "scheduled_s": 3.1,
+          "offset_s": 3.1007073000073433
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.1825456145480258,
+          "timestamp": "2026-12-27T06:31:52.089412+00:00",
+          "error": null,
+          "scheduled_s": 3.15,
+          "offset_s": 3.150392399984412
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.37335582955627955,
+          "timestamp": "2026-12-27T06:31:52.139499+00:00",
+          "error": null,
+          "scheduled_s": 3.2,
+          "offset_s": 3.2005264000035822
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.16081219889982154,
+          "timestamp": "2026-12-27T06:31:52.190014+00:00",
+          "error": null,
+          "scheduled_s": 3.25,
+          "offset_s": 3.2510505999671295
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.08506176044889326,
+          "timestamp": "2026-12-27T06:31:52.239598+00:00",
+          "error": null,
+          "scheduled_s": 3.3,
+          "offset_s": 3.30063389998395
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.21790976280089122,
+          "timestamp": "2026-12-27T06:31:52.289304+00:00",
+          "error": null,
+          "scheduled_s": 3.35,
+          "offset_s": 3.350349600019399
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.032743053285143535,
+          "timestamp": "2026-12-27T06:31:52.339177+00:00",
+          "error": null,
+          "scheduled_s": 3.4,
+          "offset_s": 3.4002254999941215
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.024364772657632122,
+          "timestamp": "2026-12-27T06:31:52.389329+00:00",
+          "error": null,
+          "scheduled_s": 3.45,
+          "offset_s": 3.4503728999989107
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.05471926899815022,
+          "timestamp": "2026-12-27T06:31:52.439421+00:00",
+          "error": null,
+          "scheduled_s": 3.5,
+          "offset_s": 3.500462999974843
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.05805419807303964,
+          "timestamp": "2026-12-27T06:31:52.489496+00:00",
+          "error": null,
+          "scheduled_s": 3.55,
+          "offset_s": 3.5505423999857157
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.06644506038322914,
+          "timestamp": "2026-12-27T06:31:52.539562+00:00",
+          "error": null,
+          "scheduled_s": 3.6,
+          "offset_s": 3.6006075000041164
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.2110476446009018,
+          "timestamp": "2026-12-27T06:31:52.589823+00:00",
+          "error": null,
+          "scheduled_s": 3.65,
+          "offset_s": 3.6508624000125565
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.08828500595415874,
+          "timestamp": "2026-12-27T06:31:52.639556+00:00",
+          "error": null,
+          "scheduled_s": 3.7,
+          "offset_s": 3.7006018999964
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.11959647432120786,
+          "timestamp": "2026-12-27T06:31:52.690066+00:00",
+          "error": null,
+          "scheduled_s": 3.75,
+          "offset_s": 3.7509696999914013
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.045637414753971,
+          "timestamp": "2026-12-27T06:31:52.739663+00:00",
+          "error": null,
+          "scheduled_s": 3.8,
+          "offset_s": 3.8007031999877654
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.5597374506618755,
+          "timestamp": "2026-12-27T06:31:52.789378+00:00",
+          "error": null,
+          "scheduled_s": 3.85,
+          "offset_s": 3.8504130999790505
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 3.4249211621930127,
+          "timestamp": "2026-12-27T06:31:52.839650+00:00",
+          "error": null,
+          "scheduled_s": 3.9,
+          "offset_s": 3.9006932000047527
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 2.4471636863427793,
+          "timestamp": "2026-12-27T06:31:52.889542+00:00",
+          "error": null,
+          "scheduled_s": 3.95,
+          "offset_s": 3.9505820000194944
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.14899238396670308,
+          "timestamp": "2026-12-27T06:31:52.939729+00:00",
+          "error": null,
+          "scheduled_s": 4.0,
+          "offset_s": 4.000552700017579
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.0428651239077144,
+          "timestamp": "2026-12-27T06:31:52.989528+00:00",
+          "error": null,
+          "scheduled_s": 4.05,
+          "offset_s": 4.050579299975652
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.3093662179271532,
+          "timestamp": "2026-12-27T06:31:53.039656+00:00",
+          "error": null,
+          "scheduled_s": 4.1,
+          "offset_s": 4.100649399973918
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.12687251150499101,
+          "timestamp": "2026-12-27T06:31:53.089192+00:00",
+          "error": null,
+          "scheduled_s": 4.15,
+          "offset_s": 4.150241199997254
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.05361385151398667,
+          "timestamp": "2026-12-27T06:31:53.139114+00:00",
+          "error": null,
+          "scheduled_s": 4.2,
+          "offset_s": 4.200163599976804
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.08422005523528027,
+          "timestamp": "2026-12-27T06:31:53.189387+00:00",
+          "error": null,
+          "scheduled_s": 4.25,
+          "offset_s": 4.250428100000136
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.2426990003916588,
+          "timestamp": "2026-12-27T06:31:53.239373+00:00",
+          "error": null,
+          "scheduled_s": 4.3,
+          "offset_s": 4.300370300014038
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.0761941741529613,
+          "timestamp": "2026-12-27T06:31:53.289226+00:00",
+          "error": null,
+          "scheduled_s": 4.35,
+          "offset_s": 4.350258699967526
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.05396852527442595,
+          "timestamp": "2026-12-27T06:31:53.339578+00:00",
+          "error": null,
+          "scheduled_s": 4.4,
+          "offset_s": 4.400626600021496
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 4.243248234818667,
+          "timestamp": "2026-12-27T06:31:53.389630+00:00",
+          "error": null,
+          "scheduled_s": 4.45,
+          "offset_s": 4.450670099991839
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.13482913282512937,
+          "timestamp": "2026-12-27T06:31:53.439519+00:00",
+          "error": null,
+          "scheduled_s": 4.5,
+          "offset_s": 4.500569799973164
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.3002715706279832,
+          "timestamp": "2026-12-27T06:31:53.489547+00:00",
+          "error": null,
+          "scheduled_s": 4.55,
+          "offset_s": 4.550593000021763
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.03302519810311304,
+          "timestamp": "2026-12-27T06:31:53.539473+00:00",
+          "error": null,
+          "scheduled_s": 4.6,
+          "offset_s": 4.600479300017469
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.2626635054351583,
+          "timestamp": "2026-12-27T06:31:53.589180+00:00",
+          "error": null,
+          "scheduled_s": 4.65,
+          "offset_s": 4.650229699967895
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.14229382162713403,
+          "timestamp": "2026-12-27T06:31:53.639630+00:00",
+          "error": null,
+          "scheduled_s": 4.7,
+          "offset_s": 4.700679500005208
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.021780479020754893,
+          "timestamp": "2026-12-27T06:31:53.689308+00:00",
+          "error": null,
+          "scheduled_s": 4.75,
+          "offset_s": 4.750338800018653
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.21580695692508003,
+          "timestamp": "2026-12-27T06:31:53.739173+00:00",
+          "error": null,
+          "scheduled_s": 4.8,
+          "offset_s": 4.800217800016981
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.10205138809045376,
+          "timestamp": "2026-12-27T06:31:53.789342+00:00",
+          "error": null,
+          "scheduled_s": 4.85,
+          "offset_s": 4.850384199991822
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.17762522682700316,
+          "timestamp": "2026-12-27T06:31:53.839212+00:00",
+          "error": null,
+          "scheduled_s": 4.9,
+          "offset_s": 4.900250700011384
+        },
+        {
+          "ammeter_type": "greenlee",
+          "status": "ok",
+          "current_a": 0.024081946229323702,
+          "timestamp": "2026-12-27T06:31:53.889560+00:00",
+          "error": null,
+          "scheduled_s": 4.95,
+          "offset_s": 4.950604400015436
+        }
+      ],
+      "analysis": {
+        "ammeter_type": "greenlee",
+        "samples_used": 100,
+        "samples_failed": 0,
+        "metrics": {
+          "mean": 0.2893414763666884,
+          "median": 0.10272312431249556,
+          "std_dev": 0.6363246530109028,
+          "min": 0.015354772368975837,
+          "max": 4.243248234818667
+        }
+      }
+    },
+    "entes": {
+      "ammeter_type": "entes",
+      "measurements_count": 100,
+      "total_duration_seconds": 5.0,
+      "sampling_frequency_hz": 20,
+      "samples": [
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 73.27584987142421,
+          "timestamp": "2026-12-27T06:31:53.909532+00:00",
+          "error": null,
+          "scheduled_s": 0.0,
+          "offset_s": 1.1200027074664831e-05
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 69.08899201100454,
+          "timestamp": "2026-12-27T06:31:53.959853+00:00",
+          "error": null,
+          "scheduled_s": 0.05,
+          "offset_s": 0.05032130004838109
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 98.7813840241144,
+          "timestamp": "2026-12-27T06:31:54.010051+00:00",
+          "error": null,
+          "scheduled_s": 0.1,
+          "offset_s": 0.10051540000131354
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 115.00420786660744,
+          "timestamp": "2026-12-27T06:31:54.059977+00:00",
+          "error": null,
+          "scheduled_s": 0.15,
+          "offset_s": 0.15043370000785217
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 49.95451675474292,
+          "timestamp": "2026-12-27T06:31:54.109972+00:00",
+          "error": null,
+          "scheduled_s": 0.2,
+          "offset_s": 0.20044210000196472
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 32.77270534631399,
+          "timestamp": "2026-12-27T06:31:54.159915+00:00",
+          "error": null,
+          "scheduled_s": 0.25,
+          "offset_s": 0.25037170003633946
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 78.95101978420172,
+          "timestamp": "2026-12-27T06:31:54.209765+00:00",
+          "error": null,
+          "scheduled_s": 0.3,
+          "offset_s": 0.3002260000212118
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 66.69868267068229,
+          "timestamp": "2026-12-27T06:31:54.260063+00:00",
+          "error": null,
+          "scheduled_s": 0.35,
+          "offset_s": 0.35052710003219545
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 146.26696275725644,
+          "timestamp": "2026-12-27T06:31:54.310003+00:00",
+          "error": null,
+          "scheduled_s": 0.4,
+          "offset_s": 0.400459700031206
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 37.59601902057873,
+          "timestamp": "2026-12-27T06:31:54.360178+00:00",
+          "error": null,
+          "scheduled_s": 0.45,
+          "offset_s": 0.45063520001713187
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 61.01586252524017,
+          "timestamp": "2026-12-27T06:31:54.410082+00:00",
+          "error": null,
+          "scheduled_s": 0.5,
+          "offset_s": 0.5005507000023499
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 36.41166630281771,
+          "timestamp": "2026-12-27T06:31:54.460146+00:00",
+          "error": null,
+          "scheduled_s": 0.55,
+          "offset_s": 0.5506114000454545
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 84.04946955873201,
+          "timestamp": "2026-12-27T06:31:54.510079+00:00",
+          "error": null,
+          "scheduled_s": 0.6,
+          "offset_s": 0.6005360000417568
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 120.9174546934099,
+          "timestamp": "2026-12-27T06:31:54.560002+00:00",
+          "error": null,
+          "scheduled_s": 0.65,
+          "offset_s": 0.650469200045336
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 17.11476918483811,
+          "timestamp": "2026-12-27T06:31:54.610262+00:00",
+          "error": null,
+          "scheduled_s": 0.7,
+          "offset_s": 0.7007242999970913
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 133.07254757458105,
+          "timestamp": "2026-12-27T06:31:54.659898+00:00",
+          "error": null,
+          "scheduled_s": 0.75,
+          "offset_s": 0.750364100036677
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 51.354754405358904,
+          "timestamp": "2026-12-27T06:31:54.709804+00:00",
+          "error": null,
+          "scheduled_s": 0.8,
+          "offset_s": 0.8002656000317074
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 25.575859247454513,
+          "timestamp": "2026-12-27T06:31:54.760163+00:00",
+          "error": null,
+          "scheduled_s": 0.85,
+          "offset_s": 0.8506227000034414
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 25.907970267368047,
+          "timestamp": "2026-12-27T06:31:54.809831+00:00",
+          "error": null,
+          "scheduled_s": 0.9,
+          "offset_s": 0.9002964000101201
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 66.58201948025555,
+          "timestamp": "2026-12-27T06:31:54.860065+00:00",
+          "error": null,
+          "scheduled_s": 0.95,
+          "offset_s": 0.9505230000359006
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 110.07436612253385,
+          "timestamp": "2026-12-27T06:31:54.910178+00:00",
+          "error": null,
+          "scheduled_s": 1.0,
+          "offset_s": 1.000644600018859
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 30.338737475091975,
+          "timestamp": "2026-12-27T06:31:54.959846+00:00",
+          "error": null,
+          "scheduled_s": 1.05,
+          "offset_s": 1.0503029000246897
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 28.666251366059306,
+          "timestamp": "2026-12-27T06:31:55.010338+00:00",
+          "error": null,
+          "scheduled_s": 1.1,
+          "offset_s": 1.100789399992209
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 100.85392000282482,
+          "timestamp": "2026-12-27T06:31:55.060590+00:00",
+          "error": null,
+          "scheduled_s": 1.15,
+          "offset_s": 1.1510523000033572
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 149.49200293057936,
+          "timestamp": "2026-12-27T06:31:55.109695+00:00",
+          "error": null,
+          "scheduled_s": 1.2,
+          "offset_s": 1.200155700033065
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 38.77666296046026,
+          "timestamp": "2026-12-27T06:31:55.159760+00:00",
+          "error": null,
+          "scheduled_s": 1.25,
+          "offset_s": 1.2502264000358991
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 136.22615740667277,
+          "timestamp": "2026-12-27T06:31:55.209813+00:00",
+          "error": null,
+          "scheduled_s": 1.3,
+          "offset_s": 1.3002694000024348
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 43.547125848156796,
+          "timestamp": "2026-12-27T06:31:55.260077+00:00",
+          "error": null,
+          "scheduled_s": 1.35,
+          "offset_s": 1.3505401000147685
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 47.10910641576814,
+          "timestamp": "2026-12-27T06:31:55.309986+00:00",
+          "error": null,
+          "scheduled_s": 1.4,
+          "offset_s": 1.4004485000041313
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 64.07212436620675,
+          "timestamp": "2026-12-27T06:31:55.360351+00:00",
+          "error": null,
+          "scheduled_s": 1.45,
+          "offset_s": 1.4508128000306897
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 77.1922525456218,
+          "timestamp": "2026-12-27T06:31:55.409914+00:00",
+          "error": null,
+          "scheduled_s": 1.5,
+          "offset_s": 1.5003827000036836
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 173.70275077187378,
+          "timestamp": "2026-12-27T06:31:55.459816+00:00",
+          "error": null,
+          "scheduled_s": 1.55,
+          "offset_s": 1.5502848000032827
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 72.57381451679419,
+          "timestamp": "2026-12-27T06:31:55.510183+00:00",
+          "error": null,
+          "scheduled_s": 1.6,
+          "offset_s": 1.6006402000202797
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 130.63592078026545,
+          "timestamp": "2026-12-27T06:31:55.560103+00:00",
+          "error": null,
+          "scheduled_s": 1.65,
+          "offset_s": 1.6505699999979697
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 87.75469415616566,
+          "timestamp": "2026-12-27T06:31:55.610381+00:00",
+          "error": null,
+          "scheduled_s": 1.7,
+          "offset_s": 1.700774100027047
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 43.20562118604295,
+          "timestamp": "2026-12-27T06:31:55.660200+00:00",
+          "error": null,
+          "scheduled_s": 1.75,
+          "offset_s": 1.7506683000246994
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 65.54641935001341,
+          "timestamp": "2026-12-27T06:31:55.710016+00:00",
+          "error": null,
+          "scheduled_s": 1.8,
+          "offset_s": 1.800478800025303
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 107.885018405275,
+          "timestamp": "2026-12-27T06:31:55.760100+00:00",
+          "error": null,
+          "scheduled_s": 1.85,
+          "offset_s": 1.850562700012233
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 43.54749790012472,
+          "timestamp": "2026-12-27T06:31:55.810201+00:00",
+          "error": null,
+          "scheduled_s": 1.9,
+          "offset_s": 1.9006705000065267
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 54.24396319363433,
+          "timestamp": "2026-12-27T06:31:55.860344+00:00",
+          "error": null,
+          "scheduled_s": 1.95,
+          "offset_s": 1.9508008999982849
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 13.727584904326992,
+          "timestamp": "2026-12-27T06:31:55.909861+00:00",
+          "error": null,
+          "scheduled_s": 2.0,
+          "offset_s": 2.0003265000414103
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 131.74017355021078,
+          "timestamp": "2026-12-27T06:31:55.960496+00:00",
+          "error": null,
+          "scheduled_s": 2.05,
+          "offset_s": 2.0509573000017554
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 71.7544473774872,
+          "timestamp": "2026-12-27T06:31:56.009960+00:00",
+          "error": null,
+          "scheduled_s": 2.1,
+          "offset_s": 2.1004291000426747
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 19.226478635899976,
+          "timestamp": "2026-12-27T06:31:56.059855+00:00",
+          "error": null,
+          "scheduled_s": 2.15,
+          "offset_s": 2.150309999997262
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 58.747952276539465,
+          "timestamp": "2026-12-27T06:31:56.109951+00:00",
+          "error": null,
+          "scheduled_s": 2.2,
+          "offset_s": 2.2004176000482403
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 41.84854527643386,
+          "timestamp": "2026-12-27T06:31:56.159865+00:00",
+          "error": null,
+          "scheduled_s": 2.25,
+          "offset_s": 2.2503236000193283
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 42.99506702639451,
+          "timestamp": "2026-12-27T06:31:56.209926+00:00",
+          "error": null,
+          "scheduled_s": 2.3,
+          "offset_s": 2.300377000006847
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 10.518868212265618,
+          "timestamp": "2026-12-27T06:31:56.259972+00:00",
+          "error": null,
+          "scheduled_s": 2.35,
+          "offset_s": 2.3504266000236385
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 104.07940186907177,
+          "timestamp": "2026-12-27T06:31:56.310199+00:00",
+          "error": null,
+          "scheduled_s": 2.4,
+          "offset_s": 2.4006563000148162
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 76.29222896841124,
+          "timestamp": "2026-12-27T06:31:56.359966+00:00",
+          "error": null,
+          "scheduled_s": 2.45,
+          "offset_s": 2.4504350000061095
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 67.08756843696128,
+          "timestamp": "2026-12-27T06:31:56.409949+00:00",
+          "error": null,
+          "scheduled_s": 2.5,
+          "offset_s": 2.500413400004618
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 99.99041921075252,
+          "timestamp": "2026-12-27T06:31:56.459913+00:00",
+          "error": null,
+          "scheduled_s": 2.55,
+          "offset_s": 2.5503677999950014
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 34.201578476327434,
+          "timestamp": "2026-12-27T06:31:56.510245+00:00",
+          "error": null,
+          "scheduled_s": 2.6,
+          "offset_s": 2.6006128000444733
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 40.00312072924572,
+          "timestamp": "2026-12-27T06:31:56.559869+00:00",
+          "error": null,
+          "scheduled_s": 2.65,
+          "offset_s": 2.650328800023999
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 58.74567736114705,
+          "timestamp": "2026-12-27T06:31:56.609950+00:00",
+          "error": null,
+          "scheduled_s": 2.7,
+          "offset_s": 2.7002768000238575
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 71.10474339261958,
+          "timestamp": "2026-12-27T06:31:56.660069+00:00",
+          "error": null,
+          "scheduled_s": 2.75,
+          "offset_s": 2.7505290000117384
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 55.53832695747303,
+          "timestamp": "2026-12-27T06:31:56.709925+00:00",
+          "error": null,
+          "scheduled_s": 2.8,
+          "offset_s": 2.8003862000186928
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 106.65412607639838,
+          "timestamp": "2026-12-27T06:31:56.761167+00:00",
+          "error": null,
+          "scheduled_s": 2.85,
+          "offset_s": 2.851622699992731
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 104.63281218988817,
+          "timestamp": "2026-12-27T06:31:56.809903+00:00",
+          "error": null,
+          "scheduled_s": 2.9,
+          "offset_s": 2.9003000000375323
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 76.27530698733054,
+          "timestamp": "2026-12-27T06:31:56.859796+00:00",
+          "error": null,
+          "scheduled_s": 2.95,
+          "offset_s": 2.950265199993737
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 46.440647411381946,
+          "timestamp": "2026-12-27T06:31:56.909888+00:00",
+          "error": null,
+          "scheduled_s": 3.0,
+          "offset_s": 3.0003486000350676
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 40.02029740946531,
+          "timestamp": "2026-12-27T06:31:56.959803+00:00",
+          "error": null,
+          "scheduled_s": 3.05,
+          "offset_s": 3.0502678000484593
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 52.585121799720696,
+          "timestamp": "2026-12-27T06:31:57.010363+00:00",
+          "error": null,
+          "scheduled_s": 3.1,
+          "offset_s": 3.1008255000342615
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 38.458433128198806,
+          "timestamp": "2026-12-27T06:31:57.060137+00:00",
+          "error": null,
+          "scheduled_s": 3.15,
+          "offset_s": 3.1505960000213236
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 107.23122465911725,
+          "timestamp": "2026-12-27T06:31:57.109745+00:00",
+          "error": null,
+          "scheduled_s": 3.2,
+          "offset_s": 3.2002021000371315
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 67.11889655857262,
+          "timestamp": "2026-12-27T06:31:57.160271+00:00",
+          "error": null,
+          "scheduled_s": 3.25,
+          "offset_s": 3.25072380003985
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 73.15527647156445,
+          "timestamp": "2026-12-27T06:31:57.209805+00:00",
+          "error": null,
+          "scheduled_s": 3.3,
+          "offset_s": 3.3002681999932975
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 43.46586132639761,
+          "timestamp": "2026-12-27T06:31:57.260321+00:00",
+          "error": null,
+          "scheduled_s": 3.35,
+          "offset_s": 3.3507814000477083
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 22.799060494967613,
+          "timestamp": "2026-12-27T06:31:57.310434+00:00",
+          "error": null,
+          "scheduled_s": 3.4,
+          "offset_s": 3.40089650003938
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 66.88922004088131,
+          "timestamp": "2026-12-27T06:31:57.360239+00:00",
+          "error": null,
+          "scheduled_s": 3.45,
+          "offset_s": 3.4507006000494584
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 39.880940152409565,
+          "timestamp": "2026-12-27T06:31:57.410030+00:00",
+          "error": null,
+          "scheduled_s": 3.5,
+          "offset_s": 3.5004922000225633
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 43.745845579958434,
+          "timestamp": "2026-12-27T06:31:57.460233+00:00",
+          "error": null,
+          "scheduled_s": 3.55,
+          "offset_s": 3.55069210001966
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 116.51382835711577,
+          "timestamp": "2026-12-27T06:31:57.509866+00:00",
+          "error": null,
+          "scheduled_s": 3.6,
+          "offset_s": 3.6003243000013754
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 135.38858535924825,
+          "timestamp": "2026-12-27T06:31:57.560740+00:00",
+          "error": null,
+          "scheduled_s": 3.65,
+          "offset_s": 3.651203000044916
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 51.89520808972361,
+          "timestamp": "2026-12-27T06:31:57.609852+00:00",
+          "error": null,
+          "scheduled_s": 3.7,
+          "offset_s": 3.7003224000218324
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 76.43913694190184,
+          "timestamp": "2026-12-27T06:31:57.659885+00:00",
+          "error": null,
+          "scheduled_s": 3.75,
+          "offset_s": 3.7503474000259303
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 67.63571565393613,
+          "timestamp": "2026-12-27T06:31:57.709895+00:00",
+          "error": null,
+          "scheduled_s": 3.8,
+          "offset_s": 3.8003530999994837
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 30.070583060211995,
+          "timestamp": "2026-12-27T06:31:57.760174+00:00",
+          "error": null,
+          "scheduled_s": 3.85,
+          "offset_s": 3.8506285000476055
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 160.71997865891475,
+          "timestamp": "2026-12-27T06:31:57.810190+00:00",
+          "error": null,
+          "scheduled_s": 3.9,
+          "offset_s": 3.900647000002209
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 117.63536940600594,
+          "timestamp": "2026-12-27T06:31:57.860028+00:00",
+          "error": null,
+          "scheduled_s": 3.95,
+          "offset_s": 3.950490700022783
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 95.09060964025036,
+          "timestamp": "2026-12-27T06:31:57.909893+00:00",
+          "error": null,
+          "scheduled_s": 4.0,
+          "offset_s": 4.0003515999997035
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 42.8189647597084,
+          "timestamp": "2026-12-27T06:31:57.960172+00:00",
+          "error": null,
+          "scheduled_s": 4.05,
+          "offset_s": 4.050634400045965
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 47.80454867394774,
+          "timestamp": "2026-12-27T06:31:58.009939+00:00",
+          "error": null,
+          "scheduled_s": 4.1,
+          "offset_s": 4.100405200035311
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 42.61857036550518,
+          "timestamp": "2026-12-27T06:31:58.060167+00:00",
+          "error": null,
+          "scheduled_s": 4.15,
+          "offset_s": 4.1506295000435784
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 30.646764308150594,
+          "timestamp": "2026-12-27T06:31:58.110305+00:00",
+          "error": null,
+          "scheduled_s": 4.2,
+          "offset_s": 4.200769300048705
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 42.64286638377212,
+          "timestamp": "2026-12-27T06:31:58.160238+00:00",
+          "error": null,
+          "scheduled_s": 4.25,
+          "offset_s": 4.250696800008882
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 10.793447492537261,
+          "timestamp": "2026-12-27T06:31:58.210198+00:00",
+          "error": null,
+          "scheduled_s": 4.3,
+          "offset_s": 4.300648800039198
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 47.83413666420604,
+          "timestamp": "2026-12-27T06:31:58.259958+00:00",
+          "error": null,
+          "scheduled_s": 4.35,
+          "offset_s": 4.3504200000315905
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 14.593550357810985,
+          "timestamp": "2026-12-27T06:31:58.309843+00:00",
+          "error": null,
+          "scheduled_s": 4.4,
+          "offset_s": 4.400270900048781
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 54.28864482460916,
+          "timestamp": "2026-12-27T06:31:58.360214+00:00",
+          "error": null,
+          "scheduled_s": 4.45,
+          "offset_s": 4.450669400044717
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 94.99744437029052,
+          "timestamp": "2026-12-27T06:31:58.409736+00:00",
+          "error": null,
+          "scheduled_s": 4.5,
+          "offset_s": 4.500207400007639
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 113.06808553113508,
+          "timestamp": "2026-12-27T06:31:58.459989+00:00",
+          "error": null,
+          "scheduled_s": 4.55,
+          "offset_s": 4.550458300043829
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 89.25122547462846,
+          "timestamp": "2026-12-27T06:31:58.511004+00:00",
+          "error": null,
+          "scheduled_s": 4.6,
+          "offset_s": 4.60146320000058
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 104.21702821119234,
+          "timestamp": "2026-12-27T06:31:58.559848+00:00",
+          "error": null,
+          "scheduled_s": 4.65,
+          "offset_s": 4.650305000017397
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 13.064071695424524,
+          "timestamp": "2026-12-27T06:31:58.610021+00:00",
+          "error": null,
+          "scheduled_s": 4.7,
+          "offset_s": 4.70046010002261
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 41.04387591882336,
+          "timestamp": "2026-12-27T06:31:58.660062+00:00",
+          "error": null,
+          "scheduled_s": 4.75,
+          "offset_s": 4.750510700047016
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 32.24000201953671,
+          "timestamp": "2026-12-27T06:31:58.709915+00:00",
+          "error": null,
+          "scheduled_s": 4.8,
+          "offset_s": 4.8003725000307895
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 113.6647109241659,
+          "timestamp": "2026-12-27T06:31:58.760621+00:00",
+          "error": null,
+          "scheduled_s": 4.85,
+          "offset_s": 4.851078600040637
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 59.772773738572305,
+          "timestamp": "2026-12-27T06:31:58.810154+00:00",
+          "error": null,
+          "scheduled_s": 4.9,
+          "offset_s": 4.900599600048736
+        },
+        {
+          "ammeter_type": "entes",
+          "status": "ok",
+          "current_a": 17.53226960852844,
+          "timestamp": "2026-12-27T06:31:58.860030+00:00",
+          "error": null,
+          "scheduled_s": 4.95,
+          "offset_s": 4.950499500031583
+        }
+      ],
+      "analysis": {
+        "ammeter_type": "entes",
+        "samples_used": 100,
+        "samples_failed": 0,
+        "metrics": {
+          "mean": 67.87074370484822,
+          "median": 60.39431813190624,
+          "std_dev": 37.46807963893205,
+          "min": 10.518868212265618,
+          "max": 173.70275077187378
+        }
+      }
+    },
+    "circutor": {
+      "ammeter_type": "circutor",
+      "measurements_count": 100,
+      "total_duration_seconds": 5.0,
+      "sampling_frequency_hz": 20,
+      "samples": [
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.019073281176483475,
+          "timestamp": "2026-12-27T06:31:58.883386+00:00",
+          "error": null,
+          "scheduled_s": 0.0,
+          "offset_s": 4.800036549568176e-06
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.021229641772201158,
+          "timestamp": "2026-12-27T06:31:58.934082+00:00",
+          "error": null,
+          "scheduled_s": 0.05,
+          "offset_s": 0.050688099989201874
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.06317938548126395,
+          "timestamp": "2026-12-27T06:31:58.984079+00:00",
+          "error": null,
+          "scheduled_s": 0.1,
+          "offset_s": 0.10067980003077537
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.040466292409835444,
+          "timestamp": "2026-12-27T06:31:59.033848+00:00",
+          "error": null,
+          "scheduled_s": 0.15,
+          "offset_s": 0.1504543999908492
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.038425906647867394,
+          "timestamp": "2026-12-27T06:31:59.083448+00:00",
+          "error": null,
+          "scheduled_s": 0.2,
+          "offset_s": 0.20005720003973693
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.03655853542665795,
+          "timestamp": "2026-12-27T06:31:59.133819+00:00",
+          "error": null,
+          "scheduled_s": 0.25,
+          "offset_s": 0.25042140000732616
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.05258300549271497,
+          "timestamp": "2026-12-27T06:31:59.183909+00:00",
+          "error": null,
+          "scheduled_s": 0.3,
+          "offset_s": 0.3005144000053406
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.008420381701200016,
+          "timestamp": "2026-12-27T06:31:59.233863+00:00",
+          "error": null,
+          "scheduled_s": 0.35,
+          "offset_s": 0.35046809999039397
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.01852751290243793,
+          "timestamp": "2026-12-27T06:31:59.283667+00:00",
+          "error": null,
+          "scheduled_s": 0.4,
+          "offset_s": 0.400271899998188
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.0178173676881219,
+          "timestamp": "2026-12-27T06:31:59.333921+00:00",
+          "error": null,
+          "scheduled_s": 0.45,
+          "offset_s": 0.4505283000180498
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.04532251607512982,
+          "timestamp": "2026-12-27T06:31:59.384088+00:00",
+          "error": null,
+          "scheduled_s": 0.5,
+          "offset_s": 0.5006844000308774
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.028479331932485474,
+          "timestamp": "2026-12-27T06:31:59.433818+00:00",
+          "error": null,
+          "scheduled_s": 0.55,
+          "offset_s": 0.5504162000142969
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.022420420149182517,
+          "timestamp": "2026-12-27T06:31:59.484167+00:00",
+          "error": null,
+          "scheduled_s": 0.6,
+          "offset_s": 0.6007528000045568
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.014075713908078328,
+          "timestamp": "2026-12-27T06:31:59.534293+00:00",
+          "error": null,
+          "scheduled_s": 0.65,
+          "offset_s": 0.6508796000271104
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.02399603381301657,
+          "timestamp": "2026-12-27T06:31:59.583940+00:00",
+          "error": null,
+          "scheduled_s": 0.7,
+          "offset_s": 0.7005377000314184
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.024334886265261875,
+          "timestamp": "2026-12-27T06:31:59.633962+00:00",
+          "error": null,
+          "scheduled_s": 0.75,
+          "offset_s": 0.7505537000251934
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.025473716284025928,
+          "timestamp": "2026-12-27T06:31:59.683802+00:00",
+          "error": null,
+          "scheduled_s": 0.8,
+          "offset_s": 0.800394200021401
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.010672793034434533,
+          "timestamp": "2026-12-27T06:31:59.734145+00:00",
+          "error": null,
+          "scheduled_s": 0.85,
+          "offset_s": 0.850734600040596
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.019030457201674348,
+          "timestamp": "2026-12-27T06:31:59.784270+00:00",
+          "error": null,
+          "scheduled_s": 0.9,
+          "offset_s": 0.9008622000110336
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.04114454269894641,
+          "timestamp": "2026-12-27T06:31:59.833699+00:00",
+          "error": null,
+          "scheduled_s": 0.95,
+          "offset_s": 0.9502990000182763
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.024579318116815598,
+          "timestamp": "2026-12-27T06:31:59.883887+00:00",
+          "error": null,
+          "scheduled_s": 1.0,
+          "offset_s": 1.0004705000319518
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.014475056037309144,
+          "timestamp": "2026-12-27T06:31:59.933954+00:00",
+          "error": null,
+          "scheduled_s": 1.05,
+          "offset_s": 1.0505561000318266
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.036563393683982495,
+          "timestamp": "2026-12-27T06:31:59.983946+00:00",
+          "error": null,
+          "scheduled_s": 1.1,
+          "offset_s": 1.1005212999880314
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.011143662697516902,
+          "timestamp": "2026-12-27T06:32:00.034065+00:00",
+          "error": null,
+          "scheduled_s": 1.15,
+          "offset_s": 1.1506580000277609
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.016174503474727975,
+          "timestamp": "2026-12-27T06:32:00.083926+00:00",
+          "error": null,
+          "scheduled_s": 1.2,
+          "offset_s": 1.2005144000286236
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.05188149756980229,
+          "timestamp": "2026-12-27T06:32:00.133805+00:00",
+          "error": null,
+          "scheduled_s": 1.25,
+          "offset_s": 1.2504008000250906
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.0280410109080444,
+          "timestamp": "2026-12-27T06:32:00.183782+00:00",
+          "error": null,
+          "scheduled_s": 1.3,
+          "offset_s": 1.3003670999896713
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.05302413876421317,
+          "timestamp": "2026-12-27T06:32:00.234080+00:00",
+          "error": null,
+          "scheduled_s": 1.35,
+          "offset_s": 1.350667099992279
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.02576470302083039,
+          "timestamp": "2026-12-27T06:32:00.283636+00:00",
+          "error": null,
+          "scheduled_s": 1.4,
+          "offset_s": 1.40023420000216
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.01706730678938514,
+          "timestamp": "2026-12-27T06:32:00.334189+00:00",
+          "error": null,
+          "scheduled_s": 1.45,
+          "offset_s": 1.4507686999859288
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.04689984912887029,
+          "timestamp": "2026-12-27T06:32:00.384600+00:00",
+          "error": null,
+          "scheduled_s": 1.5,
+          "offset_s": 1.501181700034067
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.03640785421692307,
+          "timestamp": "2026-12-27T06:32:00.433764+00:00",
+          "error": null,
+          "scheduled_s": 1.55,
+          "offset_s": 1.5503427000367083
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.009695738982014241,
+          "timestamp": "2026-12-27T06:32:00.483964+00:00",
+          "error": null,
+          "scheduled_s": 1.6,
+          "offset_s": 1.600567499990575
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.007858314361420385,
+          "timestamp": "2026-12-27T06:32:00.533794+00:00",
+          "error": null,
+          "scheduled_s": 1.65,
+          "offset_s": 1.650376400037203
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.04762667058620008,
+          "timestamp": "2026-12-27T06:32:00.583982+00:00",
+          "error": null,
+          "scheduled_s": 1.7,
+          "offset_s": 1.70056890003616
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.012743709988075756,
+          "timestamp": "2026-12-27T06:32:00.633683+00:00",
+          "error": null,
+          "scheduled_s": 1.75,
+          "offset_s": 1.7502804000396281
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.016835580592160528,
+          "timestamp": "2026-12-27T06:32:00.683837+00:00",
+          "error": null,
+          "scheduled_s": 1.8,
+          "offset_s": 1.8004174000234343
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.04302184308161739,
+          "timestamp": "2026-12-27T06:32:00.733701+00:00",
+          "error": null,
+          "scheduled_s": 1.85,
+          "offset_s": 1.8503000999917276
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.024455629975449224,
+          "timestamp": "2026-12-27T06:32:00.784345+00:00",
+          "error": null,
+          "scheduled_s": 1.9,
+          "offset_s": 1.9009316000156105
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.015381152524131194,
+          "timestamp": "2026-12-27T06:32:00.833689+00:00",
+          "error": null,
+          "scheduled_s": 1.95,
+          "offset_s": 1.9502858000341803
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.011912396580388241,
+          "timestamp": "2026-12-27T06:32:00.883867+00:00",
+          "error": null,
+          "scheduled_s": 2.0,
+          "offset_s": 2.000351499998942
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.03919937191256736,
+          "timestamp": "2026-12-27T06:32:00.933943+00:00",
+          "error": null,
+          "scheduled_s": 2.05,
+          "offset_s": 2.050539000018034
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.04244105194272677,
+          "timestamp": "2026-12-27T06:32:00.983874+00:00",
+          "error": null,
+          "scheduled_s": 2.1,
+          "offset_s": 2.100475000042934
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.017775639855305028,
+          "timestamp": "2026-12-27T06:32:01.034200+00:00",
+          "error": null,
+          "scheduled_s": 2.15,
+          "offset_s": 2.1507886000326835
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.013750347839771379,
+          "timestamp": "2026-12-27T06:32:01.083785+00:00",
+          "error": null,
+          "scheduled_s": 2.2,
+          "offset_s": 2.2003744000103325
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.010197744413207619,
+          "timestamp": "2026-12-27T06:32:01.133627+00:00",
+          "error": null,
+          "scheduled_s": 2.25,
+          "offset_s": 2.2502320000203326
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.016875065830472713,
+          "timestamp": "2026-12-27T06:32:01.183879+00:00",
+          "error": null,
+          "scheduled_s": 2.3,
+          "offset_s": 2.3004706000210717
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.015855655079810686,
+          "timestamp": "2026-12-27T06:32:01.233658+00:00",
+          "error": null,
+          "scheduled_s": 2.35,
+          "offset_s": 2.350248900009319
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.006833728656938786,
+          "timestamp": "2026-12-27T06:32:01.283631+00:00",
+          "error": null,
+          "scheduled_s": 2.4,
+          "offset_s": 2.400229200022295
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.051264103129036745,
+          "timestamp": "2026-12-27T06:32:01.333963+00:00",
+          "error": null,
+          "scheduled_s": 2.45,
+          "offset_s": 2.450554600043688
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.03782779598715711,
+          "timestamp": "2026-12-27T06:32:01.384034+00:00",
+          "error": null,
+          "scheduled_s": 2.5,
+          "offset_s": 2.5006218000198714
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.04061668225075874,
+          "timestamp": "2026-12-27T06:32:01.433663+00:00",
+          "error": null,
+          "scheduled_s": 2.55,
+          "offset_s": 2.5502634000149556
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.04103114454366789,
+          "timestamp": "2026-12-27T06:32:01.484208+00:00",
+          "error": null,
+          "scheduled_s": 2.6,
+          "offset_s": 2.600778200023342
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.047987222967738954,
+          "timestamp": "2026-12-27T06:32:01.533906+00:00",
+          "error": null,
+          "scheduled_s": 2.65,
+          "offset_s": 2.650481500022579
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.021137111435745395,
+          "timestamp": "2026-12-27T06:32:01.584521+00:00",
+          "error": null,
+          "scheduled_s": 2.7,
+          "offset_s": 2.70108040003106
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.046108846671968545,
+          "timestamp": "2026-12-27T06:32:01.633880+00:00",
+          "error": null,
+          "scheduled_s": 2.75,
+          "offset_s": 2.7504299000138417
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.03499899607142964,
+          "timestamp": "2026-12-27T06:32:01.683650+00:00",
+          "error": null,
+          "scheduled_s": 2.8,
+          "offset_s": 2.800244100042619
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.03433745863351082,
+          "timestamp": "2026-12-27T06:32:01.733661+00:00",
+          "error": null,
+          "scheduled_s": 2.85,
+          "offset_s": 2.850263000000268
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.0272265266399332,
+          "timestamp": "2026-12-27T06:32:01.783850+00:00",
+          "error": null,
+          "scheduled_s": 2.9,
+          "offset_s": 2.900451100023929
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.017689267105098983,
+          "timestamp": "2026-12-27T06:32:01.834313+00:00",
+          "error": null,
+          "scheduled_s": 2.95,
+          "offset_s": 2.9509040000266396
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.04037549147647052,
+          "timestamp": "2026-12-27T06:32:01.883789+00:00",
+          "error": null,
+          "scheduled_s": 3.0,
+          "offset_s": 3.0003701000241563
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.03953482017595055,
+          "timestamp": "2026-12-27T06:32:01.933998+00:00",
+          "error": null,
+          "scheduled_s": 3.05,
+          "offset_s": 3.0505874000373296
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.006477805263907275,
+          "timestamp": "2026-12-27T06:32:01.983899+00:00",
+          "error": null,
+          "scheduled_s": 3.1,
+          "offset_s": 3.1004927000030875
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.01918670906151069,
+          "timestamp": "2026-12-27T06:32:02.033809+00:00",
+          "error": null,
+          "scheduled_s": 3.15,
+          "offset_s": 3.1504032000084408
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.046169123685832286,
+          "timestamp": "2026-12-27T06:32:02.084641+00:00",
+          "error": null,
+          "scheduled_s": 3.2,
+          "offset_s": 3.201243699993938
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.013814450014025524,
+          "timestamp": "2026-12-27T06:32:02.133747+00:00",
+          "error": null,
+          "scheduled_s": 3.25,
+          "offset_s": 3.2503322000266053
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.03128623807173403,
+          "timestamp": "2026-12-27T06:32:02.183752+00:00",
+          "error": null,
+          "scheduled_s": 3.3,
+          "offset_s": 3.300352699996438
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.05013693074580183,
+          "timestamp": "2026-12-27T06:32:02.233625+00:00",
+          "error": null,
+          "scheduled_s": 3.35,
+          "offset_s": 3.350208099989686
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.008988103982155736,
+          "timestamp": "2026-12-27T06:32:02.284016+00:00",
+          "error": null,
+          "scheduled_s": 3.4,
+          "offset_s": 3.4006077999947593
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.07007352046876755,
+          "timestamp": "2026-12-27T06:32:02.334088+00:00",
+          "error": null,
+          "scheduled_s": 3.45,
+          "offset_s": 3.45068170002196
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.05198013733453016,
+          "timestamp": "2026-12-27T06:32:02.384383+00:00",
+          "error": null,
+          "scheduled_s": 3.5,
+          "offset_s": 3.5009795000078157
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.023613216534864232,
+          "timestamp": "2026-12-27T06:32:02.433646+00:00",
+          "error": null,
+          "scheduled_s": 3.55,
+          "offset_s": 3.550243700039573
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.02638542218210997,
+          "timestamp": "2026-12-27T06:32:02.483904+00:00",
+          "error": null,
+          "scheduled_s": 3.6,
+          "offset_s": 3.600487800023984
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.010460706397586008,
+          "timestamp": "2026-12-27T06:32:02.534034+00:00",
+          "error": null,
+          "scheduled_s": 3.65,
+          "offset_s": 3.6506152999936603
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.02368906775966024,
+          "timestamp": "2026-12-27T06:32:02.583829+00:00",
+          "error": null,
+          "scheduled_s": 3.7,
+          "offset_s": 3.7004236000357196
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.05103474497156353,
+          "timestamp": "2026-12-27T06:32:02.633659+00:00",
+          "error": null,
+          "scheduled_s": 3.75,
+          "offset_s": 3.7502503000432625
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.019759496602349255,
+          "timestamp": "2026-12-27T06:32:02.684064+00:00",
+          "error": null,
+          "scheduled_s": 3.8,
+          "offset_s": 3.8006534000160173
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.019874312450117948,
+          "timestamp": "2026-12-27T06:32:02.734499+00:00",
+          "error": null,
+          "scheduled_s": 3.85,
+          "offset_s": 3.851090500014834
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.02722870100942502,
+          "timestamp": "2026-12-27T06:32:02.783817+00:00",
+          "error": null,
+          "scheduled_s": 3.9,
+          "offset_s": 3.9004045000183396
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.010462295097766404,
+          "timestamp": "2026-12-27T06:32:02.834194+00:00",
+          "error": null,
+          "scheduled_s": 3.95,
+          "offset_s": 3.9507926999940537
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.010900080799820893,
+          "timestamp": "2026-12-27T06:32:02.883694+00:00",
+          "error": null,
+          "scheduled_s": 4.0,
+          "offset_s": 4.0002807000419125
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.05547498301958636,
+          "timestamp": "2026-12-27T06:32:02.933906+00:00",
+          "error": null,
+          "scheduled_s": 4.05,
+          "offset_s": 4.050508600019384
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.04299493450398596,
+          "timestamp": "2026-12-27T06:32:02.983923+00:00",
+          "error": null,
+          "scheduled_s": 4.1,
+          "offset_s": 4.100518300023396
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.03600345928608591,
+          "timestamp": "2026-12-27T06:32:03.033810+00:00",
+          "error": null,
+          "scheduled_s": 4.15,
+          "offset_s": 4.150409599998966
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.011855189093772114,
+          "timestamp": "2026-12-27T06:32:03.084068+00:00",
+          "error": null,
+          "scheduled_s": 4.2,
+          "offset_s": 4.200661799986847
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.033893721246991394,
+          "timestamp": "2026-12-27T06:32:03.133899+00:00",
+          "error": null,
+          "scheduled_s": 4.25,
+          "offset_s": 4.250490100006573
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.021764619401237053,
+          "timestamp": "2026-12-27T06:32:03.183656+00:00",
+          "error": null,
+          "scheduled_s": 4.3,
+          "offset_s": 4.300256200018339
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.01857746145413674,
+          "timestamp": "2026-12-27T06:32:03.234098+00:00",
+          "error": null,
+          "scheduled_s": 4.35,
+          "offset_s": 4.350700000009965
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.00721432366115235,
+          "timestamp": "2026-12-27T06:32:03.283546+00:00",
+          "error": null,
+          "scheduled_s": 4.4,
+          "offset_s": 4.400150300003588
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.04769691904471312,
+          "timestamp": "2026-12-27T06:32:03.333824+00:00",
+          "error": null,
+          "scheduled_s": 4.45,
+          "offset_s": 4.450412000005599
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.04070459854194661,
+          "timestamp": "2026-12-27T06:32:03.384046+00:00",
+          "error": null,
+          "scheduled_s": 4.5,
+          "offset_s": 4.500652200018521
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.009867971465890225,
+          "timestamp": "2026-12-27T06:32:03.433660+00:00",
+          "error": null,
+          "scheduled_s": 4.55,
+          "offset_s": 4.550268999999389
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.017549914097189374,
+          "timestamp": "2026-12-27T06:32:03.483981+00:00",
+          "error": null,
+          "scheduled_s": 4.6,
+          "offset_s": 4.600519800034817
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.03926577745226688,
+          "timestamp": "2026-12-27T06:32:03.534317+00:00",
+          "error": null,
+          "scheduled_s": 4.65,
+          "offset_s": 4.650919700041413
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.01354207542121207,
+          "timestamp": "2026-12-27T06:32:03.583628+00:00",
+          "error": null,
+          "scheduled_s": 4.7,
+          "offset_s": 4.700232900038827
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.04612880423863925,
+          "timestamp": "2026-12-27T06:32:03.633974+00:00",
+          "error": null,
+          "scheduled_s": 4.75,
+          "offset_s": 4.75057780003408
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.03308634935686723,
+          "timestamp": "2026-12-27T06:32:03.683923+00:00",
+          "error": null,
+          "scheduled_s": 4.8,
+          "offset_s": 4.800528599997051
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.061064702250226484,
+          "timestamp": "2026-12-27T06:32:03.733740+00:00",
+          "error": null,
+          "scheduled_s": 4.85,
+          "offset_s": 4.8503431000281125
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.010904311188377123,
+          "timestamp": "2026-12-27T06:32:03.784276+00:00",
+          "error": null,
+          "scheduled_s": 4.9,
+          "offset_s": 4.900867099990137
+        },
+        {
+          "ammeter_type": "circutor",
+          "status": "ok",
+          "current_a": 0.028685041019999104,
+          "timestamp": "2026-12-27T06:32:03.833795+00:00",
+          "error": null,
+          "scheduled_s": 4.95,
+          "offset_s": 4.950389900011942
+        }
+      ],
+      "analysis": {
+        "ammeter_type": "circutor",
+        "samples_used": 100,
+        "samples_failed": 0,
+        "metrics": {
+          "mean": 0.02863645343937969,
+          "median": 0.02502651720042076,
+          "std_dev": 0.015338972052360804,
+          "min": 0.006477805263907275,
+          "max": 0.07007352046876755
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,7 @@
+2026-12-27 08:33:32,745 INFO    ammeter.tests: START functional.py::test_consistency_does_not_depend_on_the_current_range[1000.0] (run 2026-12-27_08-33-23_c738)
+2026-12-27 08:33:32,746 INFO    ammeter.tests: STEP  rank readings scaled by 1000.0
+2026-12-27 08:33:32,751 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:33:32,751 INFO    ammeter.framework: Consistency ranking: greenlee
+2026-12-27 08:33:32,751 DEBUG   ammeter.tests: entry: {'ammeter_type': 'greenlee', 'relative_spread': 0.1, 'samples_used': 3, 'samples_failed': 0}
+2026-12-27 08:33:32,751 INFO    ammeter.tests: PASS  rank readings scaled by 1000.0
+2026-12-27 08:33:32,752 INFO    ammeter.tests: END   test_consistency_does_not_depend_on_the_current_range[1000.0]: PASSED, 1 of 1 steps passed

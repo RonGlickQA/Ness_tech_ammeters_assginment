@@ -1,0 +1,54 @@
+2026-12-27 08:33:35,434 INFO    ammeter.tests: START functional.py::test_a_partial_run_is_saved_with_the_skipped_ammeter (run 2026-12-27_08-33-23_c738)
+2026-12-27 08:33:35,446 INFO    ammeter.tests: STEP  run the tests while greenlee's port is busy
+2026-12-27 08:33:35,460 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:33:35,461 WARNING ammeter.tests: On purpose: another program holds the ports [5000]
+2026-12-27 08:33:35,469 ERROR   ammeter.emulator: GreenleeAmmeter could not start on port 5000: [WinError 10048] Only one usage of each socket address (protocol/network address/port) is normally permitted
+2026-12-27 08:33:35,471 INFO    ammeter.emulator: CircutorAmmeter is running on port 5002
+2026-12-27 08:33:35,471 INFO    ammeter.emulator: EntesAmmeter is running on port 5001
+2026-12-27 08:33:35,472 WARNING ammeter.main: greenlee will not be tested: port 5000: [WinError 10048] Only one usage of each socket address (protocol/network address/port) is normally permitted
+2026-12-27 08:33:35,473 INFO    ammeter.framework: entes: sampling started: 5 measurements at 20 Hz over 0.25 s
+2026-12-27 08:33:35,478 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:2835
+2026-12-27 08:33:35,480 DEBUG   ammeter.emulator: EntesAmmeter replied 27.024408838622687
+2026-12-27 08:33:35,481 DEBUG   ammeter.framework: entes: measured 27.024408838622687 A
+2026-12-27 08:33:35,528 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:2836
+2026-12-27 08:33:35,529 DEBUG   ammeter.emulator: EntesAmmeter replied 98.39427060099959
+2026-12-27 08:33:35,530 DEBUG   ammeter.framework: entes: measured 98.39427060099959 A
+2026-12-27 08:33:35,578 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:2837
+2026-12-27 08:33:35,580 DEBUG   ammeter.emulator: EntesAmmeter replied 21.970997152827103
+2026-12-27 08:33:35,582 DEBUG   ammeter.framework: entes: measured 21.970997152827103 A
+2026-12-27 08:33:35,626 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:2838
+2026-12-27 08:33:35,627 DEBUG   ammeter.emulator: EntesAmmeter replied 8.945135642410301
+2026-12-27 08:33:35,628 DEBUG   ammeter.framework: entes: measured 8.945135642410301 A
+2026-12-27 08:33:35,692 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:2839
+2026-12-27 08:33:35,693 DEBUG   ammeter.emulator: EntesAmmeter replied 16.53431681263529
+2026-12-27 08:33:35,694 DEBUG   ammeter.framework: entes: measured 16.53431681263529 A
+2026-12-27 08:33:35,694 INFO    ammeter.framework: entes: sampling finished: 5 ok, 0 failed
+2026-12-27 08:33:35,695 INFO    ammeter.framework: circutor: sampling started: 5 measurements at 20 Hz over 0.25 s
+2026-12-27 08:33:35,722 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:2840
+2026-12-27 08:33:35,723 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.019502575147389963
+2026-12-27 08:33:35,724 DEBUG   ammeter.framework: circutor: measured 0.019502575147389963 A
+2026-12-27 08:33:35,748 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:2841
+2026-12-27 08:33:35,749 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.017189452093554693
+2026-12-27 08:33:35,750 DEBUG   ammeter.framework: circutor: measured 0.017189452093554693 A
+2026-12-27 08:33:35,799 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:2842
+2026-12-27 08:33:35,801 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.06491593010056752
+2026-12-27 08:33:35,802 DEBUG   ammeter.framework: circutor: measured 0.06491593010056752 A
+2026-12-27 08:33:35,850 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:2843
+2026-12-27 08:33:35,851 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.017270090289132893
+2026-12-27 08:33:35,852 DEBUG   ammeter.framework: circutor: measured 0.017270090289132893 A
+2026-12-27 08:33:35,898 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:2844
+2026-12-27 08:33:35,899 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.06406650728156765
+2026-12-27 08:33:35,900 DEBUG   ammeter.framework: circutor: measured 0.06406650728156765 A
+2026-12-27 08:33:35,900 INFO    ammeter.framework: circutor: sampling finished: 5 ok, 0 failed
+2026-12-27 08:33:35,901 INFO    ammeter.framework: Consistency ranking: circutor, entes
+2026-12-27 08:33:35,903 INFO    ammeter.framework: entes: statistics {'mean': 34.57382580949899, 'median': 21.970997152827103, 'std_dev': 36.30126652288841, 'min': 8.945135642410301, 'max': 98.39427060099959}
+2026-12-27 08:33:35,904 INFO    ammeter.framework: circutor: statistics {'mean': 0.036588910982442546, 'median': 0.019502575147389963, 'std_dev': 0.025489885351480168, 'min': 0.017189452093554693, 'max': 0.06491593010056752}
+2026-12-27 08:33:35,904 INFO    ammeter.framework: Saved run 2026-12-27_08-33-23_c738 to C:\Users\user\AppData\Local\Temp\pytest-of-user\pytest-2186\test_a_partial_run_is_saved_wi0
+2026-12-27 08:33:35,904 INFO    ammeter.tests: PASS  run the tests while greenlee's port is busy
+2026-12-27 08:33:35,905 INFO    ammeter.tests: STEP  the saved run names the skipped ammeter
+2026-12-27 08:33:35,908 DEBUG   ammeter.framework: Loaded saved run 2026-12-27_08-33-23_c738
+2026-12-27 08:33:35,909 INFO    ammeter.framework: Listed 1 saved runs in C:\Users\user\AppData\Local\Temp\pytest-of-user\pytest-2186\test_a_partial_run_is_saved_wi0
+2026-12-27 08:33:35,910 DEBUG   ammeter.framework: Loaded saved run 2026-12-27_08-33-23_c738
+2026-12-27 08:33:35,910 DEBUG   ammeter.tests: skipped: {'greenlee': 'port 5000: [WinError 10048] Only one usage of each socket address (protocol/network address/port) is normally permitted'}, saved ammeters: ['circutor', 'entes']
+2026-12-27 08:33:35,911 INFO    ammeter.tests: PASS  the saved run names the skipped ammeter
+2026-12-27 08:33:35,916 INFO    ammeter.tests: END   test_a_partial_run_is_saved_with_the_skipped_ammeter: PASSED, 2 of 2 steps passed

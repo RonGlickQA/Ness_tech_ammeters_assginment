@@ -1,0 +1,25 @@
+2026-12-27 08:32:52,518 INFO    ammeter.tests: START sanity.py::test_list_runs_count (run 2026-12-27_08-32-51_23df)
+2026-12-27 08:32:52,528 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:32:52,529 INFO    ammeter.tests: STEP  save three runs
+2026-12-27 08:32:52,696 INFO    ammeter.framework: greenlee: statistics {'mean': 1.5, 'median': 1.5, 'std_dev': 0.7071067811865476, 'min': 1.0, 'max': 2.0}
+2026-12-27 08:32:52,697 INFO    ammeter.framework: Saved run 2026-12-27_08-32-51_23df to C:\Users\user\AppData\Local\Temp\pytest-of-user\pytest-2184\test_list_runs_count0
+2026-12-27 08:32:52,698 INFO    ammeter.framework: greenlee: statistics {'mean': 1.5, 'median': 1.5, 'std_dev': 0.7071067811865476, 'min': 1.0, 'max': 2.0}
+2026-12-27 08:32:52,698 INFO    ammeter.framework: Saved run 2026-12-27_08-32-51_23df_02 to C:\Users\user\AppData\Local\Temp\pytest-of-user\pytest-2184\test_list_runs_count0
+2026-12-27 08:32:52,701 INFO    ammeter.framework: greenlee: statistics {'mean': 1.5, 'median': 1.5, 'std_dev': 0.7071067811865476, 'min': 1.0, 'max': 2.0}
+2026-12-27 08:32:52,701 INFO    ammeter.framework: Saved run 2026-12-27_08-32-51_23df_03 to C:\Users\user\AppData\Local\Temp\pytest-of-user\pytest-2184\test_list_runs_count0
+2026-12-27 08:32:52,701 DEBUG   ammeter.tests: IDs: ['2026-12-27_08-32-51_23df', '2026-12-27_08-32-51_23df_02', '2026-12-27_08-32-51_23df_03']
+2026-12-27 08:32:52,701 INFO    ammeter.tests: PASS  save three runs
+2026-12-27 08:32:52,701 INFO    ammeter.tests: STEP  list_results returns three summaries, one per saved run
+2026-12-27 08:32:52,702 DEBUG   ammeter.framework: Loaded saved run 2026-12-27_08-32-51_23df
+2026-12-27 08:32:52,702 DEBUG   ammeter.framework: Loaded saved run 2026-12-27_08-32-51_23df_02
+2026-12-27 08:32:52,703 DEBUG   ammeter.framework: Loaded saved run 2026-12-27_08-32-51_23df_03
+2026-12-27 08:32:52,704 INFO    ammeter.framework: Listed 3 saved runs in C:\Users\user\AppData\Local\Temp\pytest-of-user\pytest-2184\test_list_runs_count0
+2026-12-27 08:32:52,704 INFO    ammeter.tests: PASS  list_results returns three summaries, one per saved run
+2026-12-27 08:32:52,704 INFO    ammeter.tests: STEP  --list prints one line per run, starting with its ID
+2026-12-27 08:32:52,705 DEBUG   ammeter.framework: Loaded saved run 2026-12-27_08-32-51_23df
+2026-12-27 08:32:52,705 DEBUG   ammeter.framework: Loaded saved run 2026-12-27_08-32-51_23df_02
+2026-12-27 08:32:52,706 DEBUG   ammeter.framework: Loaded saved run 2026-12-27_08-32-51_23df_03
+2026-12-27 08:32:52,706 INFO    ammeter.framework: Listed 3 saved runs in C:\Users\user\AppData\Local\Temp\pytest-of-user\pytest-2184\test_list_runs_count0
+2026-12-27 08:32:52,706 DEBUG   ammeter.tests: --list printed: ['2026-12-27_08-32-51_23df  2026-12-27T08:32:51.535255  greenlee', '2026-12-27_08-32-51_23df_02  2026-12-27T08:32:51.535255  greenlee', '2026-12-27_08-32-51_23df_03  2026-12-27T08:32:51.535255  greenlee']
+2026-12-27 08:32:52,707 INFO    ammeter.tests: PASS  --list prints one line per run, starting with its ID
+2026-12-27 08:32:52,708 INFO    ammeter.tests: END   test_list_runs_count: PASSED, 3 of 3 steps passed

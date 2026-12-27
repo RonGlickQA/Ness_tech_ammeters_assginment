@@ -1,0 +1,17 @@
+2026-12-27 08:33:08,688 INFO    ammeter.tests: START invalid.py::test_invalid_error_simulation_settings_are_refused (run 2026-12-27_08-32-59_3834)
+2026-12-27 08:33:08,692 INFO    ammeter.tests: STEP  start the emulators with {'probability': 2}
+2026-12-27 08:33:08,697 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:33:08,697 WARNING ammeter.main: Error simulation is ON: {'enabled': True, 'probability': 2}
+2026-12-27 08:33:08,698 DEBUG   ammeter.tests: refused: error_simulation.probability must be between 0 and 1, got 2
+2026-12-27 08:33:08,698 INFO    ammeter.tests: PASS  start the emulators with {'probability': 2}
+2026-12-27 08:33:08,702 INFO    ammeter.tests: STEP  start the emulators with {'types': ['smoke']}
+2026-12-27 08:33:08,708 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:33:08,710 WARNING ammeter.main: Error simulation is ON: {'enabled': True, 'types': ['smoke']}
+2026-12-27 08:33:08,710 DEBUG   ammeter.tests: refused: Unknown error types ['smoke']. Available: ['no_reply', 'bad_value', 'delay']
+2026-12-27 08:33:08,710 INFO    ammeter.tests: PASS  start the emulators with {'types': ['smoke']}
+2026-12-27 08:33:08,715 INFO    ammeter.tests: STEP  start the emulators with {'delay_seconds': -1}
+2026-12-27 08:33:08,718 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:33:08,719 WARNING ammeter.main: Error simulation is ON: {'enabled': True, 'delay_seconds': -1}
+2026-12-27 08:33:08,719 DEBUG   ammeter.tests: refused: error_simulation.delay_seconds cannot be negative, got -1
+2026-12-27 08:33:08,719 INFO    ammeter.tests: PASS  start the emulators with {'delay_seconds': -1}
+2026-12-27 08:33:08,722 INFO    ammeter.tests: END   test_invalid_error_simulation_settings_are_refused: PASSED, 3 of 3 steps passed

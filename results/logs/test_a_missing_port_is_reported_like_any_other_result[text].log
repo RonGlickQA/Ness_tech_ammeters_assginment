@@ -1,0 +1,9 @@
+2026-12-27 08:33:11,297 INFO    ammeter.tests: START invalid.py::test_a_missing_port_is_reported_like_any_other_result[text] (run 2026-12-27_08-32-59_3834)
+2026-12-27 08:33:11,299 WARNING ammeter.tests: On purpose: greenlee points at port 'abc', where nothing can answer
+2026-12-27 08:33:11,305 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:33:11,306 DEBUG   ammeter.tests: Test setup: greenlee uses port 'abc'
+2026-12-27 08:33:11,306 INFO    ammeter.tests: STEP  read greenlee and check the record
+2026-12-27 08:33:11,307 WARNING ammeter.framework: greenlee: measurement failed: TypeError: 'str' object cannot be interpreted as an integer
+2026-12-27 08:33:11,307 DEBUG   ammeter.tests: result: {'ammeter_type': 'greenlee', 'status': 'error', 'current_a': None, 'timestamp': '2026-12-27T06:33:11.306634+00:00', 'error': "TypeError: 'str' object cannot be interpreted as an integer"}
+2026-12-27 08:33:11,308 INFO    ammeter.tests: PASS  read greenlee and check the record
+2026-12-27 08:33:11,310 INFO    ammeter.tests: END   test_a_missing_port_is_reported_like_any_other_result[text]: PASSED, 1 of 1 steps passed

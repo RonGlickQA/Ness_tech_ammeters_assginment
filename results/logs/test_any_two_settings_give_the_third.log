@@ -1,0 +1,113 @@
+2026-12-27 08:33:23,646 INFO    ammeter.tests: START functional.py::test_any_two_settings_give_the_third (run 2026-12-27_08-33-23_c738)
+2026-12-27 08:33:23,646 INFO    ammeter.tests: STEP  start the emulators
+2026-12-27 08:33:23,647 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:33:23,653 INFO    ammeter.emulator: EntesAmmeter is running on port 5001
+2026-12-27 08:33:23,654 INFO    ammeter.emulator: CircutorAmmeter is running on port 5002
+2026-12-27 08:33:23,654 INFO    ammeter.emulator: GreenleeAmmeter is running on port 5000
+2026-12-27 08:33:23,654 INFO    ammeter.tests: PASS  start the emulators
+2026-12-27 08:33:23,656 INFO    ammeter.tests: STEP  sample without setting measurements_count
+2026-12-27 08:33:23,656 INFO    ammeter.framework: greenlee: sampling started: 10 measurements at 20 Hz over 0.5 s
+2026-12-27 08:33:23,657 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:29128
+2026-12-27 08:33:23,657 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.08701046973956605
+2026-12-27 08:33:23,657 DEBUG   ammeter.framework: greenlee: measured 0.08701046973956605 A
+2026-12-27 08:33:23,731 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:29129
+2026-12-27 08:33:23,732 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.46487089686044886
+2026-12-27 08:33:23,733 DEBUG   ammeter.framework: greenlee: measured 0.46487089686044886 A
+2026-12-27 08:33:23,777 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:29130
+2026-12-27 08:33:23,778 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.12373917998935385
+2026-12-27 08:33:23,779 DEBUG   ammeter.framework: greenlee: measured 0.12373917998935385 A
+2026-12-27 08:33:23,824 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:29131
+2026-12-27 08:33:23,825 DEBUG   ammeter.emulator: GreenleeAmmeter replied 5.08001022932553
+2026-12-27 08:33:23,826 DEBUG   ammeter.framework: greenlee: measured 5.08001022932553 A
+2026-12-27 08:33:23,871 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:29132
+2026-12-27 08:33:23,872 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.1734639063585184
+2026-12-27 08:33:23,872 DEBUG   ammeter.framework: greenlee: measured 0.1734639063585184 A
+2026-12-27 08:33:23,909 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:29133
+2026-12-27 08:33:23,909 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.13480712988088284
+2026-12-27 08:33:23,910 DEBUG   ammeter.framework: greenlee: measured 0.13480712988088284 A
+2026-12-27 08:33:23,981 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:29134
+2026-12-27 08:33:23,981 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.15056576962670126
+2026-12-27 08:33:23,983 DEBUG   ammeter.framework: greenlee: measured 0.15056576962670126 A
+2026-12-27 08:33:24,027 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:29135
+2026-12-27 08:33:24,028 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.0458027642641028
+2026-12-27 08:33:24,029 DEBUG   ammeter.framework: greenlee: measured 0.0458027642641028 A
+2026-12-27 08:33:24,059 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:29136
+2026-12-27 08:33:24,059 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.09757546715767121
+2026-12-27 08:33:24,060 DEBUG   ammeter.framework: greenlee: measured 0.09757546715767121 A
+2026-12-27 08:33:24,121 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:29137
+2026-12-27 08:33:24,122 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.17802900389769016
+2026-12-27 08:33:24,123 DEBUG   ammeter.framework: greenlee: measured 0.17802900389769016 A
+2026-12-27 08:33:24,124 INFO    ammeter.framework: greenlee: sampling finished: 10 ok, 0 failed
+2026-12-27 08:33:24,124 DEBUG   ammeter.tests: used: {'measurements_count': 10, 'total_duration_seconds': 0.5, 'sampling_frequency_hz': 20}
+2026-12-27 08:33:24,124 INFO    ammeter.tests: PASS  sample without setting measurements_count
+2026-12-27 08:33:24,131 INFO    ammeter.tests: STEP  sample without setting total_duration_seconds
+2026-12-27 08:33:24,132 INFO    ammeter.framework: greenlee: sampling started: 10 measurements at 20 Hz over 0.5 s
+2026-12-27 08:33:24,152 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:29138
+2026-12-27 08:33:24,153 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.32247587687345325
+2026-12-27 08:33:24,154 DEBUG   ammeter.framework: greenlee: measured 0.32247587687345325 A
+2026-12-27 08:33:24,198 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:29140
+2026-12-27 08:33:24,199 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.9141343280070022
+2026-12-27 08:33:24,200 DEBUG   ammeter.framework: greenlee: measured 0.9141343280070022 A
+2026-12-27 08:33:24,245 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:29141
+2026-12-27 08:33:24,246 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.0778687413659516
+2026-12-27 08:33:24,249 DEBUG   ammeter.framework: greenlee: measured 0.0778687413659516 A
+2026-12-27 08:33:24,283 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:29142
+2026-12-27 08:33:24,284 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.020095865870200524
+2026-12-27 08:33:24,284 DEBUG   ammeter.framework: greenlee: measured 0.020095865870200524 A
+2026-12-27 08:33:24,335 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:29143
+2026-12-27 08:33:24,336 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.08929813322648295
+2026-12-27 08:33:24,337 DEBUG   ammeter.framework: greenlee: measured 0.08929813322648295 A
+2026-12-27 08:33:24,386 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:29145
+2026-12-27 08:33:24,386 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.1747533421639458
+2026-12-27 08:33:24,387 DEBUG   ammeter.framework: greenlee: measured 0.1747533421639458 A
+2026-12-27 08:33:24,448 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:29146
+2026-12-27 08:33:24,449 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.03586570245760433
+2026-12-27 08:33:24,450 DEBUG   ammeter.framework: greenlee: measured 0.03586570245760433 A
+2026-12-27 08:33:24,485 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:29147
+2026-12-27 08:33:24,486 DEBUG   ammeter.emulator: GreenleeAmmeter replied 1.1973595860141204
+2026-12-27 08:33:24,487 DEBUG   ammeter.framework: greenlee: measured 1.1973595860141204 A
+2026-12-27 08:33:24,557 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:29148
+2026-12-27 08:33:24,557 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.04105006746721079
+2026-12-27 08:33:24,559 DEBUG   ammeter.framework: greenlee: measured 0.04105006746721079 A
+2026-12-27 08:33:24,585 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:29149
+2026-12-27 08:33:24,586 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.05611955083834507
+2026-12-27 08:33:24,587 DEBUG   ammeter.framework: greenlee: measured 0.05611955083834507 A
+2026-12-27 08:33:24,587 INFO    ammeter.framework: greenlee: sampling finished: 10 ok, 0 failed
+2026-12-27 08:33:24,588 DEBUG   ammeter.tests: used: {'measurements_count': 10, 'total_duration_seconds': 0.5, 'sampling_frequency_hz': 20}
+2026-12-27 08:33:24,588 INFO    ammeter.tests: PASS  sample without setting total_duration_seconds
+2026-12-27 08:33:24,597 INFO    ammeter.tests: STEP  sample without setting sampling_frequency_hz
+2026-12-27 08:33:24,598 INFO    ammeter.framework: greenlee: sampling started: 10 measurements at 20 Hz over 0.5 s
+2026-12-27 08:33:24,603 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:29150
+2026-12-27 08:33:24,604 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.09733679213899998
+2026-12-27 08:33:24,605 DEBUG   ammeter.framework: greenlee: measured 0.09733679213899998 A
+2026-12-27 08:33:24,666 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:29151
+2026-12-27 08:33:24,667 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.16497193867910656
+2026-12-27 08:33:24,668 DEBUG   ammeter.framework: greenlee: measured 0.16497193867910656 A
+2026-12-27 08:33:24,703 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:29152
+2026-12-27 08:33:24,704 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.04770431918950848
+2026-12-27 08:33:24,707 DEBUG   ammeter.framework: greenlee: measured 0.04770431918950848 A
+2026-12-27 08:33:24,752 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:29153
+2026-12-27 08:33:24,753 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.017255421274820732
+2026-12-27 08:33:24,754 DEBUG   ammeter.framework: greenlee: measured 0.017255421274820732 A
+2026-12-27 08:33:24,802 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:29154
+2026-12-27 08:33:24,803 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.0700670041262702
+2026-12-27 08:33:24,805 DEBUG   ammeter.framework: greenlee: measured 0.0700670041262702 A
+2026-12-27 08:33:24,852 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:29155
+2026-12-27 08:33:24,852 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.051308379676964916
+2026-12-27 08:33:24,854 DEBUG   ammeter.framework: greenlee: measured 0.051308379676964916 A
+2026-12-27 08:33:24,915 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:29156
+2026-12-27 08:33:24,915 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.2748474119486281
+2026-12-27 08:33:24,916 DEBUG   ammeter.framework: greenlee: measured 0.2748474119486281 A
+2026-12-27 08:33:24,976 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:29157
+2026-12-27 08:33:24,977 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.12070435251991048
+2026-12-27 08:33:24,979 DEBUG   ammeter.framework: greenlee: measured 0.12070435251991048 A
+2026-12-27 08:33:25,022 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:29158
+2026-12-27 08:33:25,023 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.08648524394680279
+2026-12-27 08:33:25,024 DEBUG   ammeter.framework: greenlee: measured 0.08648524394680279 A
+2026-12-27 08:33:25,052 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:29159
+2026-12-27 08:33:25,053 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.11282391595034649
+2026-12-27 08:33:25,054 DEBUG   ammeter.framework: greenlee: measured 0.11282391595034649 A
+2026-12-27 08:33:25,054 INFO    ammeter.framework: greenlee: sampling finished: 10 ok, 0 failed
+2026-12-27 08:33:25,055 DEBUG   ammeter.tests: used: {'measurements_count': 10, 'total_duration_seconds': 0.5, 'sampling_frequency_hz': 20.0}
+2026-12-27 08:33:25,055 INFO    ammeter.tests: PASS  sample without setting sampling_frequency_hz
+2026-12-27 08:33:25,063 INFO    ammeter.tests: END   test_any_two_settings_give_the_third: PASSED, 4 of 4 steps passed

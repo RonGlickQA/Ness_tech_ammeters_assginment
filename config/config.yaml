@@ -1,0 +1,35 @@
+testing:
+  sampling:
+    # Set any two and leave the third NULL: count = duration x frequency
+    measurements_count: 100
+    sampling_frequency_hz: 20
+    total_duration_seconds: NULL
+  # To test the busy-port handling: ports to occupy on purpose before the emulators start.
+  # [] is off. [5000] blocks Greenlee: the other two are still tested. [5000, 5001, 5002] blocks all: the run stops.
+  busy_ports: []
+
+ammeters:
+  greenlee:
+    port: 5000
+    command: "MEASURE_GREENLEE -get_measurement"
+  entes:
+    port: 5001
+    command: "MEASURE_ENTES -get_data"
+  circutor:
+    port: 5002
+    command: "MEASURE_CIRCUTOR -get_measurement"
+
+error_simulation:  # Makes the emulators misbehave on purpose, to exercise the error handling
+  enabled: false  # Off for normal runs; set true to see the error handling at work
+  probability: 0.1  # Share of requests affected (0 - 1)
+  types: [no_reply, bad_value, delay]
+  delay_seconds: 0.2  # More than the 5 s client timeout produces TimeoutError
+
+analysis:
+  statistical_metrics: [mean, median, std_dev, min, max]
+  visualization:
+    enabled: true
+    plot_types: [time_series, histogram]  # Readings over time, and how often each current occurred; each is its own image
+
+result_management:
+  directory: results  # One JSON file per test run, relative to the project root

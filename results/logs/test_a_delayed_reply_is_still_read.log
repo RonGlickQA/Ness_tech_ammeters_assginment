@@ -1,0 +1,15 @@
+2026-12-27 08:33:33,569 INFO    ammeter.tests: START functional.py::test_a_delayed_reply_is_still_read (run 2026-12-27_08-33-23_c738)
+2026-12-27 08:33:33,570 INFO    ammeter.tests: STEP  read greenlee while every reply is 0.3 s late
+2026-12-27 08:33:33,574 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:33:33,575 WARNING ammeter.tests: On purpose: every reply is affected by {'types': ['delay'], 'delay_seconds': 0.3}
+2026-12-27 08:33:33,575 WARNING ammeter.main: Error simulation is ON: {'enabled': True, 'probability': 1, 'types': ['delay'], 'delay_seconds': 0.3}
+2026-12-27 08:33:33,578 INFO    ammeter.emulator: GreenleeAmmeter is running on port 5000
+2026-12-27 08:33:33,579 INFO    ammeter.emulator: EntesAmmeter is running on port 5001
+2026-12-27 08:33:33,579 INFO    ammeter.emulator: CircutorAmmeter is running on port 5002
+2026-12-27 08:33:33,582 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:18673
+2026-12-27 08:33:33,582 WARNING ammeter.emulator: GreenleeAmmeter is simulating an error: delay
+2026-12-27 08:33:33,884 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.07772862356797691
+2026-12-27 08:33:33,885 DEBUG   ammeter.framework: greenlee: measured 0.07772862356797691 A
+2026-12-27 08:33:33,886 DEBUG   ammeter.tests: status ok after 0.306 s
+2026-12-27 08:33:33,886 INFO    ammeter.tests: PASS  read greenlee while every reply is 0.3 s late
+2026-12-27 08:33:33,894 INFO    ammeter.tests: END   test_a_delayed_reply_is_still_read: PASSED, 1 of 1 steps passed

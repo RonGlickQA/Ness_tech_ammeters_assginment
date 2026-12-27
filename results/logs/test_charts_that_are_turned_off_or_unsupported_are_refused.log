@@ -1,0 +1,10 @@
+2026-12-27 08:33:08,650 INFO    ammeter.tests: START invalid.py::test_charts_that_are_turned_off_or_unsupported_are_refused (run 2026-12-27_08-32-59_3834)
+2026-12-27 08:33:08,657 INFO    ammeter.tests: STEP  plot with {'enabled': False}
+2026-12-27 08:33:08,667 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:33:08,668 DEBUG   ammeter.tests: stopped with: Charts are turned off (analysis.visualization.enabled in the config)
+2026-12-27 08:33:08,668 INFO    ammeter.tests: PASS  plot with {'enabled': False}
+2026-12-27 08:33:08,675 INFO    ammeter.tests: STEP  plot with {'enabled': True, 'plot_types': ['pie']}
+2026-12-27 08:33:08,683 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:33:08,683 DEBUG   ammeter.tests: stopped with: Unsupported plot types ['pie']. Available: ['time_series', 'histogram']
+2026-12-27 08:33:08,684 INFO    ammeter.tests: PASS  plot with {'enabled': True, 'plot_types': ['pie']}
+2026-12-27 08:33:08,686 INFO    ammeter.tests: END   test_charts_that_are_turned_off_or_unsupported_are_refused: PASSED, 2 of 2 steps passed

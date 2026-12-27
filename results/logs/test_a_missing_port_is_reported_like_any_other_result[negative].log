@@ -1,0 +1,9 @@
+2026-12-27 08:33:11,286 INFO    ammeter.tests: START invalid.py::test_a_missing_port_is_reported_like_any_other_result[negative] (run 2026-12-27_08-32-59_3834)
+2026-12-27 08:33:11,288 WARNING ammeter.tests: On purpose: greenlee points at port -1, where nothing can answer
+2026-12-27 08:33:11,293 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:33:11,293 DEBUG   ammeter.tests: Test setup: greenlee uses port -1
+2026-12-27 08:33:11,293 INFO    ammeter.tests: STEP  read greenlee and check the record
+2026-12-27 08:33:11,294 WARNING ammeter.framework: greenlee: measurement failed: OverflowError: connect(): port must be 0-65535.
+2026-12-27 08:33:11,294 DEBUG   ammeter.tests: result: {'ammeter_type': 'greenlee', 'status': 'error', 'current_a': None, 'timestamp': '2026-12-27T06:33:11.293733+00:00', 'error': 'OverflowError: connect(): port must be 0-65535.'}
+2026-12-27 08:33:11,294 INFO    ammeter.tests: PASS  read greenlee and check the record
+2026-12-27 08:33:11,295 INFO    ammeter.tests: END   test_a_missing_port_is_reported_like_any_other_result[negative]: PASSED, 1 of 1 steps passed

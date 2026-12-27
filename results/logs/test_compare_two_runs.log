@@ -1,0 +1,27 @@
+2026-12-27 08:32:52,953 INFO    ammeter.tests: START sanity.py::test_compare_two_runs (run 2026-12-27_08-32-51_23df)
+2026-12-27 08:32:52,963 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:32:52,964 INFO    ammeter.tests: STEP  save a run and a second run with doubled readings
+2026-12-27 08:32:52,966 INFO    ammeter.framework: greenlee: statistics {'mean': 2.0, 'median': 2.0, 'std_dev': 1.4142135623730951, 'min': 1.0, 'max': 3.0}
+2026-12-27 08:32:52,966 INFO    ammeter.framework: Saved run 2026-12-27_08-32-51_23df to C:\Users\user\AppData\Local\Temp\pytest-of-user\pytest-2184\test_compare_two_runs0
+2026-12-27 08:32:52,968 INFO    ammeter.framework: greenlee: statistics {'mean': 4.0, 'median': 4.0, 'std_dev': 2.8284271247461903, 'min': 2.0, 'max': 6.0}
+2026-12-27 08:32:52,968 INFO    ammeter.framework: Saved run 2026-12-27_08-32-51_23df_02 to C:\Users\user\AppData\Local\Temp\pytest-of-user\pytest-2184\test_compare_two_runs0
+2026-12-27 08:32:52,968 INFO    ammeter.tests: PASS  save a run and a second run with doubled readings
+2026-12-27 08:32:52,968 INFO    ammeter.tests: STEP  every statistic shows its value in both runs and the change
+2026-12-27 08:32:52,968 DEBUG   ammeter.framework: Loaded saved run 2026-12-27_08-32-51_23df
+2026-12-27 08:32:52,969 DEBUG   ammeter.framework: Loaded saved run 2026-12-27_08-32-51_23df_02
+2026-12-27 08:32:52,969 INFO    ammeter.framework: Compared saved runs 2026-12-27_08-32-51_23df and 2026-12-27_08-32-51_23df_02
+2026-12-27 08:32:52,969 DEBUG   ammeter.tests: comparison: {'mean': {'first': 2.0, 'second': 4.0, 'change': 2.0}, 'median': {'first': 2.0, 'second': 4.0, 'change': 2.0}, 'std_dev': {'first': 1.4142135623730951, 'second': 2.8284271247461903, 'change': 1.4142135623730951}, 'min': {'first': 1.0, 'second': 2.0, 'change': 1.0}, 'max': {'first': 3.0, 'second': 6.0, 'change': 3.0}}
+2026-12-27 08:32:52,970 INFO    ammeter.tests: PASS  every statistic shows its value in both runs and the change
+2026-12-27 08:32:52,970 INFO    ammeter.tests: STEP  --compare prints the five statistics
+2026-12-27 08:32:52,971 DEBUG   ammeter.framework: Loaded saved run 2026-12-27_08-32-51_23df
+2026-12-27 08:32:52,971 DEBUG   ammeter.framework: Loaded saved run 2026-12-27_08-32-51_23df_02
+2026-12-27 08:32:52,971 INFO    ammeter.framework: Compared saved runs 2026-12-27_08-32-51_23df and 2026-12-27_08-32-51_23df_02
+2026-12-27 08:32:52,971 INFO    ammeter.main: Comparison of greenlee:
+          2026-12-27_08-32-51_23df  2026-12-27_08-32-51_23df_02      Change
+mean                        2.0000                       4.0000      2.0000
+median                      2.0000                       4.0000      2.0000
+std_dev                     1.4142                       2.8284      1.4142
+min                         1.0000                       2.0000      1.0000
+max                         3.0000                       6.0000      3.0000
+2026-12-27 08:32:52,972 INFO    ammeter.tests: PASS  --compare prints the five statistics
+2026-12-27 08:32:52,972 INFO    ammeter.tests: END   test_compare_two_runs: PASSED, 3 of 3 steps passed

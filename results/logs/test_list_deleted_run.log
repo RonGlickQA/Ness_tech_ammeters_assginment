@@ -1,0 +1,26 @@
+2026-12-27 08:33:29,242 INFO    ammeter.tests: START functional.py::test_list_deleted_run (run 2026-12-27_08-33-23_c738)
+2026-12-27 08:33:29,244 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:33:29,244 INFO    ammeter.tests: STEP  save three runs
+2026-12-27 08:33:29,245 INFO    ammeter.framework: greenlee: statistics {'mean': 1.5, 'median': 1.5, 'std_dev': 0.7071067811865476, 'min': 1.0, 'max': 2.0}
+2026-12-27 08:33:29,245 INFO    ammeter.framework: Saved run 2026-12-27_08-33-23_c738 to C:\Users\user\AppData\Local\Temp\pytest-of-user\pytest-2186\test_list_deleted_run0
+2026-12-27 08:33:29,246 INFO    ammeter.framework: greenlee: statistics {'mean': 1.5, 'median': 1.5, 'std_dev': 0.7071067811865476, 'min': 1.0, 'max': 2.0}
+2026-12-27 08:33:29,247 INFO    ammeter.framework: Saved run 2026-12-27_08-33-23_c738_02 to C:\Users\user\AppData\Local\Temp\pytest-of-user\pytest-2186\test_list_deleted_run0
+2026-12-27 08:33:29,248 INFO    ammeter.framework: greenlee: statistics {'mean': 1.5, 'median': 1.5, 'std_dev': 0.7071067811865476, 'min': 1.0, 'max': 2.0}
+2026-12-27 08:33:29,248 INFO    ammeter.framework: Saved run 2026-12-27_08-33-23_c738_03 to C:\Users\user\AppData\Local\Temp\pytest-of-user\pytest-2186\test_list_deleted_run0
+2026-12-27 08:33:29,248 INFO    ammeter.tests: PASS  save three runs
+2026-12-27 08:33:29,248 INFO    ammeter.tests: STEP  delete the middle run's file: it leaves the list and the other two stay
+2026-12-27 08:33:29,249 DEBUG   ammeter.framework: Loaded saved run 2026-12-27_08-33-23_c738
+2026-12-27 08:33:29,249 DEBUG   ammeter.framework: Loaded saved run 2026-12-27_08-33-23_c738_03
+2026-12-27 08:33:29,249 INFO    ammeter.framework: Listed 2 saved runs in C:\Users\user\AppData\Local\Temp\pytest-of-user\pytest-2186\test_list_deleted_run0
+2026-12-27 08:33:29,249 DEBUG   ammeter.tests: listed: ['2026-12-27_08-33-23_c738', '2026-12-27_08-33-23_c738_03']
+2026-12-27 08:33:29,249 INFO    ammeter.tests: PASS  delete the middle run's file: it leaves the list and the other two stay
+2026-12-27 08:33:29,249 INFO    ammeter.tests: STEP  the deleted run cannot be loaded or compared, and the message says so
+2026-12-27 08:33:29,250 DEBUG   ammeter.framework: Loaded saved run 2026-12-27_08-33-23_c738
+2026-12-27 08:33:29,250 DEBUG   ammeter.tests: stopped with: Cannot compare: No saved run with ID '2026-12-27_08-33-23_c738_02' in 'C:\Users\user\AppData\Local\Temp\pytest-of-user\pytest-2186\test_list_deleted_run0'
+2026-12-27 08:33:29,250 INFO    ammeter.tests: PASS  the deleted run cannot be loaded or compared, and the message says so
+2026-12-27 08:33:29,250 INFO    ammeter.tests: STEP  the runs that are left still load and compare
+2026-12-27 08:33:29,250 DEBUG   ammeter.framework: Loaded saved run 2026-12-27_08-33-23_c738
+2026-12-27 08:33:29,250 DEBUG   ammeter.framework: Loaded saved run 2026-12-27_08-33-23_c738_03
+2026-12-27 08:33:29,250 INFO    ammeter.framework: Compared saved runs 2026-12-27_08-33-23_c738 and 2026-12-27_08-33-23_c738_03
+2026-12-27 08:33:29,250 INFO    ammeter.tests: PASS  the runs that are left still load and compare
+2026-12-27 08:33:29,251 INFO    ammeter.tests: END   test_list_deleted_run: PASSED, 4 of 4 steps passed

@@ -1,0 +1,33 @@
+2026-12-27 08:33:29,251 INFO    ammeter.tests: START functional.py::test_compare_missing_ammeter (run 2026-12-27_08-33-23_c738)
+2026-12-27 08:33:29,254 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:33:29,254 INFO    ammeter.tests: STEP  save a run of greenlee and entes, and a run of greenlee only
+2026-12-27 08:33:29,255 INFO    ammeter.framework: greenlee: statistics {'mean': 2.0, 'median': 2.0, 'std_dev': 1.4142135623730951, 'min': 1.0, 'max': 3.0}
+2026-12-27 08:33:29,255 INFO    ammeter.framework: entes: statistics {'mean': 15.0, 'median': 15.0, 'std_dev': 7.0710678118654755, 'min': 10.0, 'max': 20.0}
+2026-12-27 08:33:29,255 INFO    ammeter.framework: Saved run 2026-12-27_08-33-23_c738 to C:\Users\user\AppData\Local\Temp\pytest-of-user\pytest-2186\test_compare_missing_ammeter0
+2026-12-27 08:33:29,256 INFO    ammeter.framework: greenlee: statistics {'mean': 4.0, 'median': 4.0, 'std_dev': 2.8284271247461903, 'min': 2.0, 'max': 6.0}
+2026-12-27 08:33:29,256 INFO    ammeter.framework: Saved run 2026-12-27_08-33-23_c738_02 to C:\Users\user\AppData\Local\Temp\pytest-of-user\pytest-2186\test_compare_missing_ammeter0
+2026-12-27 08:33:29,256 INFO    ammeter.tests: PASS  save a run of greenlee and entes, and a run of greenlee only
+2026-12-27 08:33:29,256 INFO    ammeter.tests: STEP  only greenlee is compared and entes is named as missing from one run
+2026-12-27 08:33:29,256 DEBUG   ammeter.framework: Loaded saved run 2026-12-27_08-33-23_c738
+2026-12-27 08:33:29,256 DEBUG   ammeter.framework: Loaded saved run 2026-12-27_08-33-23_c738_02
+2026-12-27 08:33:29,256 INFO    ammeter.framework: Compared saved runs 2026-12-27_08-33-23_c738 and 2026-12-27_08-33-23_c738_02
+2026-12-27 08:33:29,256 DEBUG   ammeter.tests: comparison: {'same_sampling': True, 'ammeters': {'greenlee': {'mean': {'first': 2.0, 'second': 4.0, 'change': 2.0}, 'median': {'first': 2.0, 'second': 4.0, 'change': 2.0}, 'std_dev': {'first': 1.4142135623730951, 'second': 2.8284271247461903, 'change': 1.4142135623730951}, 'min': {'first': 1.0, 'second': 2.0, 'change': 1.0}, 'max': {'first': 3.0, 'second': 6.0, 'change': 3.0}}}, 'not_in_both': ['entes']}
+2026-12-27 08:33:29,256 INFO    ammeter.tests: PASS  only greenlee is compared and entes is named as missing from one run
+2026-12-27 08:33:29,256 INFO    ammeter.tests: STEP  the order of the two runs does not change which ammeter is missing
+2026-12-27 08:33:29,257 DEBUG   ammeter.framework: Loaded saved run 2026-12-27_08-33-23_c738_02
+2026-12-27 08:33:29,257 DEBUG   ammeter.framework: Loaded saved run 2026-12-27_08-33-23_c738
+2026-12-27 08:33:29,257 INFO    ammeter.framework: Compared saved runs 2026-12-27_08-33-23_c738_02 and 2026-12-27_08-33-23_c738
+2026-12-27 08:33:29,257 INFO    ammeter.tests: PASS  the order of the two runs does not change which ammeter is missing
+2026-12-27 08:33:29,257 INFO    ammeter.tests: STEP  --compare prints the comparison of greenlee and names entes
+2026-12-27 08:33:29,257 DEBUG   ammeter.framework: Loaded saved run 2026-12-27_08-33-23_c738
+2026-12-27 08:33:29,257 DEBUG   ammeter.framework: Loaded saved run 2026-12-27_08-33-23_c738_02
+2026-12-27 08:33:29,257 INFO    ammeter.framework: Compared saved runs 2026-12-27_08-33-23_c738 and 2026-12-27_08-33-23_c738_02
+2026-12-27 08:33:29,257 INFO    ammeter.main: Comparison of greenlee:
+          2026-12-27_08-33-23_c738  2026-12-27_08-33-23_c738_02      Change
+mean                        2.0000                       4.0000      2.0000
+median                      2.0000                       4.0000      2.0000
+std_dev                     1.4142                       2.8284      1.4142
+min                         1.0000                       2.0000      1.0000
+max                         3.0000                       6.0000      3.0000
+2026-12-27 08:33:29,257 INFO    ammeter.tests: PASS  --compare prints the comparison of greenlee and names entes
+2026-12-27 08:33:29,258 INFO    ammeter.tests: END   test_compare_missing_ammeter: PASSED, 4 of 4 steps passed

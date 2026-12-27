@@ -1,0 +1,3 @@
+pyyaml>=6.0
+matplotlib>=3.6  # Only for main.py --plot
+pytest>=9  # Only for the tests in src/tests

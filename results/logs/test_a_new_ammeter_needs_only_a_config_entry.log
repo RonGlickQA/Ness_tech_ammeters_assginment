@@ -1,0 +1,15 @@
+2026-12-27 08:32:56,023 INFO    ammeter.tests: START sanity.py::test_a_new_ammeter_needs_only_a_config_entry (run 2026-12-27_08-32-51_23df)
+2026-12-27 08:32:56,029 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:32:56,031 WARNING ammeter.tests: On purpose: a stand-in device on port 5000 answers b'1.25'
+2026-12-27 08:32:56,032 INFO    ammeter.tests: STEP  measure, sample and analyse the new ammeter
+2026-12-27 08:32:56,034 DEBUG   ammeter.framework: lab_meter: measured 1.25 A
+2026-12-27 08:32:56,034 INFO    ammeter.framework: lab_meter: sampling started: 5 measurements at 20 Hz over 0.25 s
+2026-12-27 08:32:56,036 DEBUG   ammeter.framework: lab_meter: measured 1.25 A
+2026-12-27 08:32:56,111 DEBUG   ammeter.framework: lab_meter: measured 1.25 A
+2026-12-27 08:32:56,158 DEBUG   ammeter.framework: lab_meter: measured 1.25 A
+2026-12-27 08:32:56,208 DEBUG   ammeter.framework: lab_meter: measured 1.25 A
+2026-12-27 08:32:56,239 DEBUG   ammeter.framework: lab_meter: measured 1.25 A
+2026-12-27 08:32:56,239 INFO    ammeter.framework: lab_meter: sampling finished: 5 ok, 0 failed
+2026-12-27 08:32:56,239 DEBUG   ammeter.tests: analysis: {'ammeter_type': 'lab_meter', 'samples_used': 5, 'samples_failed': 0, 'metrics': {'mean': 1.25, 'median': 1.25, 'std_dev': 0.0, 'min': 1.25, 'max': 1.25}}
+2026-12-27 08:32:56,240 INFO    ammeter.tests: PASS  measure, sample and analyse the new ammeter
+2026-12-27 08:32:56,242 INFO    ammeter.tests: END   test_a_new_ammeter_needs_only_a_config_entry: PASSED, 1 of 1 steps passed

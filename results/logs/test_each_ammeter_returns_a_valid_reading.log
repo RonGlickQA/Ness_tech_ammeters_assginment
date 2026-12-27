@@ -1,0 +1,24 @@
+2026-12-27 08:32:51,649 INFO    ammeter.tests: START sanity.py::test_each_ammeter_returns_a_valid_reading (run 2026-12-27_08-32-51_23df)
+2026-12-27 08:32:51,650 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:32:51,651 INFO    ammeter.emulator: GreenleeAmmeter is running on port 5000
+2026-12-27 08:32:51,651 INFO    ammeter.emulator: CircutorAmmeter is running on port 5002
+2026-12-27 08:32:51,651 INFO    ammeter.emulator: EntesAmmeter is running on port 5001
+2026-12-27 08:32:51,653 INFO    ammeter.tests: STEP  read greenlee, expect 0.01-100.0 A
+2026-12-27 08:32:51,653 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:47375
+2026-12-27 08:32:51,653 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.23395259072824118
+2026-12-27 08:32:51,654 DEBUG   ammeter.framework: greenlee: measured 0.23395259072824118 A
+2026-12-27 08:32:51,654 DEBUG   ammeter.tests: result: {'ammeter_type': 'greenlee', 'status': 'ok', 'current_a': 0.23395259072824118, 'timestamp': '2026-12-27T06:32:51.653115+00:00', 'error': None}
+2026-12-27 08:32:51,654 INFO    ammeter.tests: PASS  read greenlee, expect 0.01-100.0 A
+2026-12-27 08:32:51,655 INFO    ammeter.tests: STEP  read entes, expect 5.0-200.0 A
+2026-12-27 08:32:51,674 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:47376
+2026-12-27 08:32:51,675 DEBUG   ammeter.emulator: EntesAmmeter replied 51.11923946499717
+2026-12-27 08:32:51,676 DEBUG   ammeter.framework: entes: measured 51.11923946499717 A
+2026-12-27 08:32:51,676 DEBUG   ammeter.tests: result: {'ammeter_type': 'entes', 'status': 'ok', 'current_a': 51.11923946499717, 'timestamp': '2026-12-27T06:32:51.655484+00:00', 'error': None}
+2026-12-27 08:32:51,676 INFO    ammeter.tests: PASS  read entes, expect 5.0-200.0 A
+2026-12-27 08:32:51,681 INFO    ammeter.tests: STEP  read circutor, expect 0.001-0.1 A
+2026-12-27 08:32:51,706 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:47377
+2026-12-27 08:32:51,708 DEBUG   ammeter.emulator: CircutorAmmeter replied 0.016146081873597496
+2026-12-27 08:32:51,709 DEBUG   ammeter.framework: circutor: measured 0.016146081873597496 A
+2026-12-27 08:32:51,709 DEBUG   ammeter.tests: result: {'ammeter_type': 'circutor', 'status': 'ok', 'current_a': 0.016146081873597496, 'timestamp': '2026-12-27T06:32:51.681676+00:00', 'error': None}
+2026-12-27 08:32:51,710 INFO    ammeter.tests: PASS  read circutor, expect 0.001-0.1 A
+2026-12-27 08:32:51,716 INFO    ammeter.tests: END   test_each_ammeter_returns_a_valid_reading: PASSED, 3 of 3 steps passed

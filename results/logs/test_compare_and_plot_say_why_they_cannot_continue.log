@@ -1,0 +1,9 @@
+2026-12-27 08:33:08,750 INFO    ammeter.tests: START invalid.py::test_compare_and_plot_say_why_they_cannot_continue (run 2026-12-27_08-32-59_3834)
+2026-12-27 08:33:08,757 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:33:08,761 INFO    ammeter.tests: STEP  expect 'Cannot compare' for a missing run
+2026-12-27 08:33:08,762 DEBUG   ammeter.tests: stopped with: Cannot compare: No saved run with ID 'nope' in 'C:\Users\user\AppData\Local\Temp\pytest-of-user\pytest-2185\test_compare_and_plot_say_why_0'
+2026-12-27 08:33:08,762 INFO    ammeter.tests: PASS  expect 'Cannot compare' for a missing run
+2026-12-27 08:33:08,767 INFO    ammeter.tests: STEP  expect 'Cannot plot' for a missing run
+2026-12-27 08:33:08,767 DEBUG   ammeter.tests: stopped with: Cannot plot: No saved run with ID 'nope' in 'C:\Users\user\AppData\Local\Temp\pytest-of-user\pytest-2185\test_compare_and_plot_say_why_0'
+2026-12-27 08:33:08,768 INFO    ammeter.tests: PASS  expect 'Cannot plot' for a missing run
+2026-12-27 08:33:08,770 INFO    ammeter.tests: END   test_compare_and_plot_say_why_they_cannot_continue: PASSED, 2 of 2 steps passed

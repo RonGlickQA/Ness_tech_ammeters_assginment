@@ -1,0 +1,13 @@
+2026-12-27 08:32:52,483 INFO    ammeter.tests: START sanity.py::test_no_runs_empty_list (run 2026-12-27_08-32-51_23df)
+2026-12-27 08:32:52,505 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:32:52,507 INFO    ammeter.tests: STEP  list an archive that holds no run
+2026-12-27 08:32:52,508 INFO    ammeter.framework: Listed 0 saved runs in C:\Users\user\AppData\Local\Temp\pytest-of-user\pytest-2184\test_no_runs_empty_list0
+2026-12-27 08:32:52,508 INFO    ammeter.tests: PASS  list an archive that holds no run
+2026-12-27 08:32:52,509 INFO    ammeter.tests: STEP  --list says that there are no saved runs
+2026-12-27 08:32:52,509 INFO    ammeter.framework: Listed 0 saved runs in C:\Users\user\AppData\Local\Temp\pytest-of-user\pytest-2184\test_no_runs_empty_list0
+2026-12-27 08:32:52,510 DEBUG   ammeter.tests: --list printed: "No saved runs in 'C:\\Users\\user\\AppData\\Local\\Temp\\pytest-of-user\\pytest-2184\\test_no_runs_empty_list0'\n"
+2026-12-27 08:32:52,510 INFO    ammeter.tests: PASS  --list says that there are no saved runs
+2026-12-27 08:32:52,510 INFO    ammeter.tests: STEP  a results folder that was never created is an empty history too
+2026-12-27 08:32:52,511 INFO    ammeter.framework: Listed 0 saved runs in C:\Users\user\AppData\Local\Temp\pytest-of-user\pytest-2184\test_no_runs_empty_list0\never_created
+2026-12-27 08:32:52,511 INFO    ammeter.tests: PASS  a results folder that was never created is an empty history too
+2026-12-27 08:32:52,513 INFO    ammeter.tests: END   test_no_runs_empty_list: PASSED, 3 of 3 steps passed

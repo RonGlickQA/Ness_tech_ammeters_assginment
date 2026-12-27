@@ -1,0 +1,80 @@
+2026-12-27 08:32:56,625 INFO    ammeter.tests: START sanity.py::test_main_reports_statistics_and_a_ranking_for_every_ammeter (run 2026-12-27_08-32-51_23df)
+2026-12-27 08:32:56,627 INFO    ammeter.tests: STEP  run main.py on a copy of the project
+2026-12-27 08:32:57,932 DEBUG   ammeter.tests: main.py  ended with exit code 0
+EntesAmmeter is running on port 5001
+CircutorAmmeter is running on port 5002
+GreenleeAmmeter is running on port 5000
+Connected by ('127.0.0.1', 47473)
+CIRCUTOR Ammeter - Voltages: [0.31850677679317685, 0.479526988654976, 0.8404479036176336, 0.8406095257925361, 0.9344796438464262, 0.24788916871642236, 0.9876605998515126, 0.6869129755163773, 0.27667724697825946, 0.4681211198966184], Time Step: 0.0010883386784103426s
+Current: 0.006618004607732638A
+Received current measurement from port 5002: 0.006618004607732638 A
+Connected by ('127.0.0.1', 47474)
+CIRCUTOR Ammeter - Voltages: [0.8262509792857883, 0.6116937205800462, 0.24627303065991496, 0.6387268445779127, 0.8330607732950956, 0.7733440354277934, 0.3403785681982186, 0.32035587574831625, 0.504908302324683, 0.18009524879514893], Time Step: 0.008962658041819335s
+Current: 0.047278804317734284A
+Received current measurement from port 5002: 0.047278804317734284 A
+Connected by ('127.0.0.1', 47475)
+CIRCUTOR Ammeter - Voltages: [0.5650734178190668, 0.6946906320401276, 0.7590823927691147, 0.9121101424327934, 0.4385436512740595, 0.15539476333714158, 0.8983713794700902, 0.25500191348930595, 0.8567213425809624, 0.5290796246746933], Time Step: 0.0049797249229796845s
+Current: 0.030197396828136033A
+Received current measurement from port 5002: 0.030197396828136033 A
+Connected by ('127.0.0.1', 47476)
+CIRCUTOR Ammeter - Voltages: [0.5210932115043141, 0.40870934646781654, 0.8972726348463771, 0.2694425503988934, 0.8065555137682794, 0.34672741076116576, 0.5300271854577073, 0.175944236945552, 0.9916884063862595, 0.8967515197488476], Time Step: 0.004038542492903412s
+Current: 0.023602098565304555A
+Received current measurement from port 5002: 0.023602098565304555 A
+Connected by ('127.0.0.1', 47477)
+CIRCUTOR Ammeter - Voltages: [0.7513807733010489, 0.282192857530563, 0.4609886846180613, 0.46928278552133973, 0.27974020492461554, 0.5708805476444724, 0.8027634054921863, 0.11718352191282083, 0.47702515617818464, 0.6761282382464181], Time Step: 0.00582922176050176s
+Current: 0.02849070710535748A
+Received current measurement from port 5002: 0.02849070710535748 A
+Connected by ('127.0.0.1', 47478)
+ENTES Ammeter - Magnetic Field: 0.09509688316425988T, Calibration Factor: 1785.1878447329027, Current: 169.76579989682176A
+Received current measurement from port 5001: 169.76579989682176 A
+Connected by ('127.0.0.1', 47479)
+ENTES Ammeter - Magnetic Field: 0.035599012521980784T, Calibration Factor: 1224.2279577027311, Current: 43.58130639601849A
+Received current measurement from port 5001: 43.58130639601849 A
+Connected by ('127.0.0.1', 47480)
+ENTES Ammeter - Magnetic Field: 0.027238537641655375T, Calibration Factor: 1358.4940641676853, Current: 37.00339170279689A
+Received current measurement from port 5001: 37.00339170279689 A
+Connected by ('127.0.0.1', 47481)
+ENTES Ammeter - Magnetic Field: 0.012597834901781757T, Calibration Factor: 969.9998217005934, Current: 12.219897608541817A
+Received current measurement from port 5001: 12.219897608541817 A
+Connected by ('127.0.0.1', 47482)
+ENTES Ammeter - Magnetic Field: 0.03512050393801453T, Calibration Factor: 595.4779334373416, Current: 20.91348510628691A
+Received current measurement from port 5001: 20.91348510628691 A
+Connected by ('127.0.0.1', 47483)
+Greenlee Ammeter - Voltage: 3.8956941727834953V, Resistance: 62.66906888164193 Ohm, Current: 0.06216294963853671A
+Received current measurement from port 5000: 0.06216294963853671 A
+Connected by ('127.0.0.1', 47484)
+Greenlee Ammeter - Voltage: 5.952693998853082V, Resistance: 8.44848210228934 Ohm, Current: 0.7045873953192185A
+Received current measurement from port 5000: 0.7045873953192185 A
+Connected by ('127.0.0.1', 47485)
+Greenlee Ammeter - Voltage: 8.385228248073714V, Resistance: 44.609116523179615 Ohm, Current: 0.1879711794721739A
+Received current measurement from port 5000: 0.1879711794721739 A
+Connected by ('127.0.0.1', 47486)
+Greenlee Ammeter - Voltage: 1.0474438880666017V, Resistance: 49.1707058428652 Ohm, Current: 0.021302193452620296A
+Received current measurement from port 5000: 0.021302193452620296 A
+Connected by ('127.0.0.1', 47487)
+Greenlee Ammeter - Voltage: 8.287526806149785V, Resistance: 27.107847923532287 Ohm, Current: 0.30572426219624A
+Received current measurement from port 5000: 0.30572426219624 A
+
+Results:
+  circutor   5/5 ok, 20 Hz over 0.25 s, max delay 0.8 ms
+    current (A): 0.0066, 0.0473, 0.0302, 0.0236, 0.0285
+    statistics (A): mean 0.0272, median 0.0285, std_dev 0.0146, min 0.0066, max 0.0473
+  entes      5/5 ok, 20 Hz over 0.25 s, max delay 0.8 ms
+    current (A): 169.7658, 43.5813, 37.0034, 12.2199, 20.9135
+    statistics (A): mean 56.6968, median 37.0034, std_dev 64.4265, min 12.2199, max 169.7658
+  greenlee   5/5 ok, 20 Hz over 0.25 s, max delay 0.8 ms
+    current (A): 0.0622, 0.7046, 0.1880, 0.0213, 0.3057
+    statistics (A): mean 0.2563, median 0.1880, std_dev 0.2743, min 0.0213, max 0.7046
+
+Consistency ranking (std dev / mean, lower is better; not a measure of accuracy):
+  1. circutor     53.5%  (5 readings, 0 failed)
+  2. greenlee    107.0%  (5 readings, 0 failed)
+  3. entes       113.6%  (5 readings, 0 failed)
+
+Saved as run 2026-12-27_08-32-56_102a
+Log written to results/logs/2026-12-27_08-32-56_102a_test.log
+
+2026-12-27 08:32:57,933 INFO    ammeter.tests: PASS  run main.py on a copy of the project
+2026-12-27 08:32:57,934 INFO    ammeter.tests: STEP  the report names each ammeter, its statistics and its place
+2026-12-27 08:32:57,934 INFO    ammeter.tests: PASS  the report names each ammeter, its statistics and its place
+2026-12-27 08:32:57,937 INFO    ammeter.tests: END   test_main_reports_statistics_and_a_ranking_for_every_ammeter: PASSED, 2 of 2 steps passed

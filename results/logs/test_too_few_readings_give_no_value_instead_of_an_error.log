@@ -1,0 +1,10 @@
+2026-12-27 08:33:26,570 INFO    ammeter.tests: START functional.py::test_too_few_readings_give_no_value_instead_of_an_error (run 2026-12-27_08-33-23_c738)
+2026-12-27 08:33:26,571 INFO    ammeter.tests: STEP  analyse one reading
+2026-12-27 08:33:26,574 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:33:26,574 DEBUG   ammeter.tests: metrics: {'mean': 5.0, 'median': 5.0, 'std_dev': None, 'min': 5.0, 'max': 5.0}
+2026-12-27 08:33:26,574 INFO    ammeter.tests: PASS  analyse one reading
+2026-12-27 08:33:26,574 INFO    ammeter.tests: STEP  analyse no successful reading
+2026-12-27 08:33:26,576 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:33:26,576 DEBUG   ammeter.tests: metrics: {'mean': None, 'median': None, 'std_dev': None, 'min': None, 'max': None}
+2026-12-27 08:33:26,576 INFO    ammeter.tests: PASS  analyse no successful reading
+2026-12-27 08:33:26,577 INFO    ammeter.tests: END   test_too_few_readings_give_no_value_instead_of_an_error: PASSED, 2 of 2 steps passed

@@ -1,0 +1,73 @@
+2026-12-27 08:33:25,067 INFO    ammeter.tests: START functional.py::test_each_measurement_is_taken_on_schedule (run 2026-12-27_08-33-23_c738)
+2026-12-27 08:33:25,070 INFO    ammeter.tests: STEP  sample entes 20 times at 20 Hz
+2026-12-27 08:33:25,082 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:33:25,089 INFO    ammeter.emulator: GreenleeAmmeter is running on port 5000
+2026-12-27 08:33:25,090 INFO    ammeter.emulator: EntesAmmeter is running on port 5001
+2026-12-27 08:33:25,090 INFO    ammeter.emulator: CircutorAmmeter is running on port 5002
+2026-12-27 08:33:25,091 INFO    ammeter.framework: entes: sampling started: 20 measurements at 20 Hz over 1 s
+2026-12-27 08:33:25,115 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:29160
+2026-12-27 08:33:25,117 DEBUG   ammeter.emulator: EntesAmmeter replied 28.470597758768452
+2026-12-27 08:33:25,119 DEBUG   ammeter.framework: entes: measured 28.470597758768452 A
+2026-12-27 08:33:25,147 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:29161
+2026-12-27 08:33:25,149 DEBUG   ammeter.emulator: EntesAmmeter replied 46.311765875374974
+2026-12-27 08:33:25,150 DEBUG   ammeter.framework: entes: measured 46.311765875374974 A
+2026-12-27 08:33:25,197 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:29162
+2026-12-27 08:33:25,200 DEBUG   ammeter.emulator: EntesAmmeter replied 115.56241271897149
+2026-12-27 08:33:25,202 DEBUG   ammeter.framework: entes: measured 115.56241271897149 A
+2026-12-27 08:33:25,246 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:29163
+2026-12-27 08:33:25,246 DEBUG   ammeter.emulator: EntesAmmeter replied 136.1415052823705
+2026-12-27 08:33:25,247 DEBUG   ammeter.framework: entes: measured 136.1415052823705 A
+2026-12-27 08:33:25,318 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:29164
+2026-12-27 08:33:25,319 DEBUG   ammeter.emulator: EntesAmmeter replied 112.38804398836201
+2026-12-27 08:33:25,320 DEBUG   ammeter.framework: entes: measured 112.38804398836201 A
+2026-12-27 08:33:25,364 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:29165
+2026-12-27 08:33:25,365 DEBUG   ammeter.emulator: EntesAmmeter replied 12.93319494359246
+2026-12-27 08:33:25,366 DEBUG   ammeter.framework: entes: measured 12.93319494359246 A
+2026-12-27 08:33:25,395 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:29166
+2026-12-27 08:33:25,396 DEBUG   ammeter.emulator: EntesAmmeter replied 86.31601377527113
+2026-12-27 08:33:25,397 DEBUG   ammeter.framework: entes: measured 86.31601377527113 A
+2026-12-27 08:33:25,445 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:29167
+2026-12-27 08:33:25,446 DEBUG   ammeter.emulator: EntesAmmeter replied 74.57134730592533
+2026-12-27 08:33:25,446 DEBUG   ammeter.framework: entes: measured 74.57134730592533 A
+2026-12-27 08:33:25,496 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:29168
+2026-12-27 08:33:25,497 DEBUG   ammeter.emulator: EntesAmmeter replied 78.7930337739079
+2026-12-27 08:33:25,498 DEBUG   ammeter.framework: entes: measured 78.7930337739079 A
+2026-12-27 08:33:25,568 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:29169
+2026-12-27 08:33:25,569 DEBUG   ammeter.emulator: EntesAmmeter replied 36.83917443033224
+2026-12-27 08:33:25,569 DEBUG   ammeter.framework: entes: measured 36.83917443033224 A
+2026-12-27 08:33:25,595 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:29170
+2026-12-27 08:33:25,596 DEBUG   ammeter.emulator: EntesAmmeter replied 60.699830401275406
+2026-12-27 08:33:25,596 DEBUG   ammeter.framework: entes: measured 60.699830401275406 A
+2026-12-27 08:33:25,661 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:29171
+2026-12-27 08:33:25,661 DEBUG   ammeter.emulator: EntesAmmeter replied 23.447907540727474
+2026-12-27 08:33:25,662 DEBUG   ammeter.framework: entes: measured 23.447907540727474 A
+2026-12-27 08:33:25,708 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:29172
+2026-12-27 08:33:25,708 DEBUG   ammeter.emulator: EntesAmmeter replied 76.07787474862238
+2026-12-27 08:33:25,709 DEBUG   ammeter.framework: entes: measured 76.07787474862238 A
+2026-12-27 08:33:25,756 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:29173
+2026-12-27 08:33:25,757 DEBUG   ammeter.emulator: EntesAmmeter replied 70.2743200879367
+2026-12-27 08:33:25,758 DEBUG   ammeter.framework: entes: measured 70.2743200879367 A
+2026-12-27 08:33:25,818 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:29175
+2026-12-27 08:33:25,818 DEBUG   ammeter.emulator: EntesAmmeter replied 5.994242555075613
+2026-12-27 08:33:25,820 DEBUG   ammeter.framework: entes: measured 5.994242555075613 A
+2026-12-27 08:33:25,867 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:29176
+2026-12-27 08:33:25,868 DEBUG   ammeter.emulator: EntesAmmeter replied 44.53727723607055
+2026-12-27 08:33:25,869 DEBUG   ammeter.framework: entes: measured 44.53727723607055 A
+2026-12-27 08:33:25,915 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:29177
+2026-12-27 08:33:25,915 DEBUG   ammeter.emulator: EntesAmmeter replied 34.05017225107635
+2026-12-27 08:33:25,916 DEBUG   ammeter.framework: entes: measured 34.05017225107635 A
+2026-12-27 08:33:25,960 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:29178
+2026-12-27 08:33:25,961 DEBUG   ammeter.emulator: EntesAmmeter replied 22.90508203576681
+2026-12-27 08:33:25,961 DEBUG   ammeter.framework: entes: measured 22.90508203576681 A
+2026-12-27 08:33:26,008 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:29179
+2026-12-27 08:33:26,008 DEBUG   ammeter.emulator: EntesAmmeter replied 49.13085940731276
+2026-12-27 08:33:26,009 DEBUG   ammeter.framework: entes: measured 49.13085940731276 A
+2026-12-27 08:33:26,055 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:29180
+2026-12-27 08:33:26,056 DEBUG   ammeter.emulator: EntesAmmeter replied 47.29806210280569
+2026-12-27 08:33:26,056 DEBUG   ammeter.framework: entes: measured 47.29806210280569 A
+2026-12-27 08:33:26,056 INFO    ammeter.framework: entes: sampling finished: 20 ok, 0 failed
+2026-12-27 08:33:26,056 INFO    ammeter.tests: PASS  sample entes 20 times at 20 Hz
+2026-12-27 08:33:26,057 INFO    ammeter.tests: STEP  each sample is taken within 0.1 s of its time
+2026-12-27 08:33:26,057 DEBUG   ammeter.tests: largest delay: 1.0 ms
+2026-12-27 08:33:26,058 INFO    ammeter.tests: PASS  each sample is taken within 0.1 s of its time
+2026-12-27 08:33:26,061 INFO    ammeter.tests: END   test_each_measurement_is_taken_on_schedule: PASSED, 2 of 2 steps passed

@@ -1,0 +1,14 @@
+2026-12-27 08:33:29,281 INFO    ammeter.tests: START functional.py::test_saved_runs_are_listed_oldest_first (run 2026-12-27_08-33-23_c738)
+2026-12-27 08:33:29,283 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:33:29,283 INFO    ammeter.tests: STEP  save a run and add an older one
+2026-12-27 08:33:29,284 INFO    ammeter.framework: greenlee: statistics {'mean': 1.5, 'median': 1.5, 'std_dev': 0.7071067811865476, 'min': 1.0, 'max': 2.0}
+2026-12-27 08:33:29,284 INFO    ammeter.framework: Saved run 2026-12-27_08-33-23_c738 to C:\Users\user\AppData\Local\Temp\pytest-of-user\pytest-2186\test_saved_runs_are_listed_old0
+2026-12-27 08:33:29,284 DEBUG   ammeter.framework: Loaded saved run 2026-12-27_08-33-23_c738
+2026-12-27 08:33:29,284 INFO    ammeter.tests: PASS  save a run and add an older one
+2026-12-27 08:33:29,284 INFO    ammeter.tests: STEP  list the runs, oldest first
+2026-12-27 08:33:29,285 DEBUG   ammeter.framework: Loaded saved run 2026-12-27_08-33-23_c738
+2026-12-27 08:33:29,285 DEBUG   ammeter.framework: Loaded saved run zz_old
+2026-12-27 08:33:29,285 INFO    ammeter.framework: Listed 2 saved runs in C:\Users\user\AppData\Local\Temp\pytest-of-user\pytest-2186\test_saved_runs_are_listed_old0
+2026-12-27 08:33:29,285 DEBUG   ammeter.tests: listed: ['zz_old', '2026-12-27_08-33-23_c738']
+2026-12-27 08:33:29,285 INFO    ammeter.tests: PASS  list the runs, oldest first
+2026-12-27 08:33:29,285 INFO    ammeter.tests: END   test_saved_runs_are_listed_oldest_first: PASSED, 2 of 2 steps passed

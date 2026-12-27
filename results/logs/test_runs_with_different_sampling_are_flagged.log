@@ -1,0 +1,12 @@
+2026-12-27 08:33:29,301 INFO    ammeter.tests: START functional.py::test_runs_with_different_sampling_are_flagged (run 2026-12-27_08-33-23_c738)
+2026-12-27 08:33:29,304 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:33:29,305 INFO    ammeter.tests: STEP  compare runs of 2 and of 3 samples
+2026-12-27 08:33:29,306 INFO    ammeter.framework: greenlee: statistics {'mean': 1.5, 'median': 1.5, 'std_dev': 0.7071067811865476, 'min': 1.0, 'max': 2.0}
+2026-12-27 08:33:29,306 INFO    ammeter.framework: Saved run 2026-12-27_08-33-23_c738 to C:\Users\user\AppData\Local\Temp\pytest-of-user\pytest-2186\test_runs_with_different_sampl0
+2026-12-27 08:33:29,306 INFO    ammeter.framework: greenlee: statistics {'mean': 2.0, 'median': 2.0, 'std_dev': 1.0, 'min': 1.0, 'max': 3.0}
+2026-12-27 08:33:29,306 INFO    ammeter.framework: Saved run 2026-12-27_08-33-23_c738_02 to C:\Users\user\AppData\Local\Temp\pytest-of-user\pytest-2186\test_runs_with_different_sampl0
+2026-12-27 08:33:29,306 DEBUG   ammeter.framework: Loaded saved run 2026-12-27_08-33-23_c738
+2026-12-27 08:33:29,307 DEBUG   ammeter.framework: Loaded saved run 2026-12-27_08-33-23_c738_02
+2026-12-27 08:33:29,307 INFO    ammeter.framework: Compared saved runs 2026-12-27_08-33-23_c738 and 2026-12-27_08-33-23_c738_02
+2026-12-27 08:33:29,307 INFO    ammeter.tests: PASS  compare runs of 2 and of 3 samples
+2026-12-27 08:33:29,307 INFO    ammeter.tests: END   test_runs_with_different_sampling_are_flagged: PASSED, 1 of 1 steps passed

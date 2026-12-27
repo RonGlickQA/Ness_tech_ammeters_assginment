@@ -1,0 +1,6 @@
+2026-12-27 08:32:05,902 INFO    ammeter: Started: main.py --plot 2026-12-27_08-31-33_1b42
+2026-12-27 08:32:05,905 INFO    ammeter.framework: Configuration loaded from config/config.yaml
+2026-12-27 08:32:05,907 DEBUG   ammeter.framework: Loaded saved run 2026-12-27_08-31-33_1b42
+2026-12-27 08:32:06,421 INFO    ammeter.main: Chart (time_series) saved to results\2026-12-27_08-31-33_1b42.png
+2026-12-27 08:32:06,659 INFO    ammeter.main: Chart (histogram) saved to results\2026-12-27_08-31-33_1b42_histogram.png
+2026-12-27 08:32:06,659 INFO    ammeter: Finished

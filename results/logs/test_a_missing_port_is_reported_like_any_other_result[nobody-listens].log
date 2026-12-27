@@ -1,0 +1,9 @@
+2026-12-27 08:33:09,194 INFO    ammeter.tests: START invalid.py::test_a_missing_port_is_reported_like_any_other_result[nobody-listens] (run 2026-12-27_08-32-59_3834)
+2026-12-27 08:33:09,195 WARNING ammeter.tests: On purpose: greenlee points at port 5000, where nothing can answer
+2026-12-27 08:33:09,196 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:33:09,196 DEBUG   ammeter.tests: Test setup: greenlee uses port 5000
+2026-12-27 08:33:09,196 INFO    ammeter.tests: STEP  read greenlee and check the record
+2026-12-27 08:33:11,265 WARNING ammeter.framework: greenlee: measurement failed: ConnectionRefusedError: [WinError 10061] No connection could be made because the target machine actively refused it
+2026-12-27 08:33:11,265 DEBUG   ammeter.tests: result: {'ammeter_type': 'greenlee', 'status': 'error', 'current_a': None, 'timestamp': '2026-12-27T06:33:09.196469+00:00', 'error': 'ConnectionRefusedError: [WinError 10061] No connection could be made because the target machine actively refused it'}
+2026-12-27 08:33:11,266 INFO    ammeter.tests: PASS  read greenlee and check the record
+2026-12-27 08:33:11,267 INFO    ammeter.tests: END   test_a_missing_port_is_reported_like_any_other_result[nobody-listens]: PASSED, 1 of 1 steps passed

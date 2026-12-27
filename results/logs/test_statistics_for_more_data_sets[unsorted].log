@@ -1,0 +1,6 @@
+2026-12-27 08:33:26,593 INFO    ammeter.tests: START functional.py::test_statistics_for_more_data_sets[unsorted] (run 2026-12-27_08-33-23_c738)
+2026-12-27 08:33:26,594 INFO    ammeter.tests: STEP  analyse (10.0, 1.0, 7.0)
+2026-12-27 08:33:26,597 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:33:26,597 DEBUG   ammeter.tests: metrics: {'mean': 6.0, 'median': 7.0, 'std_dev': 4.58257569495584, 'min': 1.0, 'max': 10.0}
+2026-12-27 08:33:26,597 INFO    ammeter.tests: PASS  analyse (10.0, 1.0, 7.0)
+2026-12-27 08:33:26,598 INFO    ammeter.tests: END   test_statistics_for_more_data_sets[unsorted]: PASSED, 1 of 1 steps passed

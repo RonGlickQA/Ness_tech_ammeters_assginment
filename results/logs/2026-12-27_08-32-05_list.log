@@ -1,0 +1,6 @@
+2026-12-27 08:32:05,439 INFO    ammeter: Started: main.py --list
+2026-12-27 08:32:05,441 INFO    ammeter.framework: Configuration loaded from config/config.yaml
+2026-12-27 08:32:05,443 DEBUG   ammeter.framework: Loaded saved run 2026-12-27_08-31-33_1b42
+2026-12-27 08:32:05,443 DEBUG   ammeter.framework: Loaded saved run 2026-12-27_08-31-48_8355
+2026-12-27 08:32:05,443 INFO    ammeter.framework: Listed 2 saved runs in results
+2026-12-27 08:32:05,443 INFO    ammeter: Finished

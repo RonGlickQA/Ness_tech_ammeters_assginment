@@ -1,0 +1,7 @@
+2026-12-27 08:33:20,774 INFO    ammeter.tests: START invalid.py::test_a_missing_or_empty_config_file_is_an_error (run 2026-12-27_08-32-59_3834)
+2026-12-27 08:33:20,778 INFO    ammeter.tests: STEP  load a config file that does not exist
+2026-12-27 08:33:20,779 INFO    ammeter.tests: PASS  load a config file that does not exist
+2026-12-27 08:33:20,779 INFO    ammeter.tests: STEP  measure with an empty config file
+2026-12-27 08:33:20,780 INFO    ammeter.framework: Configuration loaded from C:\Users\user\AppData\Local\Temp\pytest-of-user\pytest-2185\test_a_missing_or_empty_config0\empty.yaml
+2026-12-27 08:33:20,780 INFO    ammeter.tests: PASS  measure with an empty config file
+2026-12-27 08:33:20,781 INFO    ammeter.tests: END   test_a_missing_or_empty_config_file_is_an_error: PASSED, 2 of 2 steps passed

@@ -1,0 +1,30 @@
+2026-12-27 08:33:06,818 INFO    ammeter.tests: START invalid.py::test_main_stops_with_only_the_message (run 2026-12-27_08-32-59_3834)
+2026-12-27 08:33:06,840 INFO    ammeter.tests: STEP  copy the project
+2026-12-27 08:33:06,900 INFO    ammeter.tests: PASS  copy the project
+2026-12-27 08:33:06,903 INFO    ammeter.tests: STEP  run main.py with a zero sampling value
+2026-12-27 08:33:07,472 DEBUG   ammeter.tests: main.py  ended with exit code 1
+GreenleeAmmeter is running on port 5000
+CircutorAmmeter is running on port 5002
+EntesAmmeter is running on port 5001
+Invalid testing.sampling in config.yaml: Sampling values must be positive, finite numbers, got [0, 20]
+
+2026-12-27 08:33:07,473 INFO    ammeter.tests: PASS  run main.py with a zero sampling value
+2026-12-27 08:33:07,483 INFO    ammeter.tests: STEP  run main.py with a infinite sampling value
+2026-12-27 08:33:08,021 DEBUG   ammeter.tests: main.py  ended with exit code 1
+EntesAmmeter is running on port 5001
+CircutorAmmeter is running on port 5002
+GreenleeAmmeter is running on port 5000
+Invalid testing.sampling in config.yaml: Sampling values must be positive, finite numbers, got [inf, 20]
+
+2026-12-27 08:33:08,022 INFO    ammeter.tests: PASS  run main.py with a infinite sampling value
+2026-12-27 08:33:08,029 INFO    ammeter.tests: STEP  run main.py with a too large sampling value
+2026-12-27 08:33:08,618 DEBUG   ammeter.tests: main.py  ended with exit code 1
+GreenleeAmmeter is running on port 5000
+EntesAmmeter is running on port 5001
+CircutorAmmeter is running on port 5002
+Invalid testing.sampling in config.yaml: cannot convert float infinity to integer
+
+2026-12-27 08:33:08,619 INFO    ammeter.tests: PASS  run main.py with a too large sampling value
+2026-12-27 08:33:08,621 INFO    ammeter.tests: STEP  check that nothing half-finished was saved
+2026-12-27 08:33:08,623 INFO    ammeter.tests: PASS  check that nothing half-finished was saved
+2026-12-27 08:33:08,625 INFO    ammeter.tests: END   test_main_stops_with_only_the_message: PASSED, 5 of 5 steps passed

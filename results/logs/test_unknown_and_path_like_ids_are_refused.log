@@ -1,0 +1,9 @@
+2026-12-27 08:33:08,724 INFO    ammeter.tests: START invalid.py::test_unknown_and_path_like_ids_are_refused (run 2026-12-27_08-32-59_3834)
+2026-12-27 08:33:08,730 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:33:08,732 INFO    ammeter.tests: STEP  load the run ID 'nope'
+2026-12-27 08:33:08,732 INFO    ammeter.tests: PASS  load the run ID 'nope'
+2026-12-27 08:33:08,734 INFO    ammeter.tests: STEP  load the run ID '../secret'
+2026-12-27 08:33:08,734 INFO    ammeter.tests: PASS  load the run ID '../secret'
+2026-12-27 08:33:08,736 INFO    ammeter.tests: STEP  load the run ID 'a/b'
+2026-12-27 08:33:08,736 INFO    ammeter.tests: PASS  load the run ID 'a/b'
+2026-12-27 08:33:08,737 INFO    ammeter.tests: END   test_unknown_and_path_like_ids_are_refused: PASSED, 3 of 3 steps passed

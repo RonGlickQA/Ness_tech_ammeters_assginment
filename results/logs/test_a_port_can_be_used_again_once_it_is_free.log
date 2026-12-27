@@ -1,0 +1,14 @@
+2026-12-27 08:33:37,039 INFO    ammeter.tests: START functional.py::test_a_port_can_be_used_again_once_it_is_free (run 2026-12-27_08-33-23_c738)
+2026-12-27 08:33:37,040 INFO    ammeter.tests: STEP  start while another program holds greenlee's port
+2026-12-27 08:33:37,040 WARNING ammeter.tests: On purpose: another program holds the ports [5000]
+2026-12-27 08:33:37,048 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:33:37,050 ERROR   ammeter.emulator: GreenleeAmmeter could not start on port 5000: [WinError 10048] Only one usage of each socket address (protocol/network address/port) is normally permitted
+2026-12-27 08:33:37,051 INFO    ammeter.emulator: CircutorAmmeter is running on port 5002
+2026-12-27 08:33:37,052 INFO    ammeter.emulator: EntesAmmeter is running on port 5001
+2026-12-27 08:33:37,052 WARNING ammeter.main: greenlee will not be tested: port 5000: [WinError 10048] Only one usage of each socket address (protocol/network address/port) is normally permitted
+2026-12-27 08:33:37,052 INFO    ammeter.tests: PASS  start while another program holds greenlee's port
+2026-12-27 08:33:37,052 INFO    ammeter.tests: STEP  start greenlee again after the port is released
+2026-12-27 08:33:37,060 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:33:37,063 INFO    ammeter.emulator: GreenleeAmmeter is running on port 5000
+2026-12-27 08:33:37,063 INFO    ammeter.tests: PASS  start greenlee again after the port is released
+2026-12-27 08:33:37,066 INFO    ammeter.tests: END   test_a_port_can_be_used_again_once_it_is_free: PASSED, 2 of 2 steps passed

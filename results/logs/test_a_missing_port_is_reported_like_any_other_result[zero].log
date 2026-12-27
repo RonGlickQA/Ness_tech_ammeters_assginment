@@ -1,0 +1,9 @@
+2026-12-27 08:33:11,314 INFO    ammeter.tests: START invalid.py::test_a_missing_port_is_reported_like_any_other_result[zero] (run 2026-12-27_08-32-59_3834)
+2026-12-27 08:33:11,317 WARNING ammeter.tests: On purpose: greenlee points at port 0, where nothing can answer
+2026-12-27 08:33:11,328 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:33:11,328 DEBUG   ammeter.tests: Test setup: greenlee uses port 0
+2026-12-27 08:33:11,329 INFO    ammeter.tests: STEP  read greenlee and check the record
+2026-12-27 08:33:11,333 WARNING ammeter.framework: greenlee: measurement failed: OSError: [WinError 10049] The requested address is not valid in its context
+2026-12-27 08:33:11,334 DEBUG   ammeter.tests: result: {'ammeter_type': 'greenlee', 'status': 'error', 'current_a': None, 'timestamp': '2026-12-27T06:33:11.329821+00:00', 'error': 'OSError: [WinError 10049] The requested address is not valid in its context'}
+2026-12-27 08:33:11,334 INFO    ammeter.tests: PASS  read greenlee and check the record
+2026-12-27 08:33:11,336 INFO    ammeter.tests: END   test_a_missing_port_is_reported_like_any_other_result[zero]: PASSED, 1 of 1 steps passed

@@ -1,0 +1,8 @@
+2026-12-27 08:33:26,548 INFO    ammeter.tests: START functional.py::test_statistics_of_known_readings_and_failures_left_out (run 2026-12-27_08-33-23_c738)
+2026-12-27 08:33:26,549 INFO    ammeter.tests: STEP  analyse the readings 1, 2, failed, 3, 4, 10
+2026-12-27 08:33:26,552 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:33:26,553 DEBUG   ammeter.tests: analysis: {'ammeter_type': 'greenlee', 'samples_used': 5, 'samples_failed': 1, 'metrics': {'mean': 4.0, 'median': 3.0, 'std_dev': 3.5355339059327378, 'min': 1.0, 'max': 10.0}}
+2026-12-27 08:33:26,553 INFO    ammeter.tests: PASS  analyse the readings 1, 2, failed, 3, 4, 10
+2026-12-27 08:33:26,553 INFO    ammeter.tests: STEP  compare each statistic with its known value
+2026-12-27 08:33:26,554 INFO    ammeter.tests: PASS  compare each statistic with its known value
+2026-12-27 08:33:26,555 INFO    ammeter.tests: END   test_statistics_of_known_readings_and_failures_left_out: PASSED, 2 of 2 steps passed

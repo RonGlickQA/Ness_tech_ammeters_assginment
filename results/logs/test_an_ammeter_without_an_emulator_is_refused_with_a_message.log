@@ -1,0 +1,6 @@
+2026-12-27 08:33:22,450 INFO    ammeter.tests: START invalid.py::test_an_ammeter_without_an_emulator_is_refused_with_a_message (run 2026-12-27_08-32-59_3834)
+2026-12-27 08:33:22,456 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:33:22,457 INFO    ammeter.tests: STEP  start the emulators with an ammeter that is not in Ammeters/registry.py
+2026-12-27 08:33:22,457 DEBUG   ammeter.tests: stopped with: No emulator for ['lab_meter']. Add its class to Ammeters/registry.py, or remove it from the config.
+2026-12-27 08:33:22,457 INFO    ammeter.tests: PASS  start the emulators with an ammeter that is not in Ammeters/registry.py
+2026-12-27 08:33:22,458 INFO    ammeter.tests: END   test_an_ammeter_without_an_emulator_is_refused_with_a_message: PASSED, 1 of 1 steps passed

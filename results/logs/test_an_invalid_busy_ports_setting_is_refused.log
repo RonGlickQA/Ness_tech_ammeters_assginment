@@ -1,0 +1,18 @@
+2026-12-27 08:33:06,356 INFO    ammeter.tests: START invalid.py::test_an_invalid_busy_ports_setting_is_refused (run 2026-12-27_08-32-59_3834)
+2026-12-27 08:33:06,365 INFO    ammeter.tests: STEP  set busy_ports to [70000]
+2026-12-27 08:33:06,374 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:33:06,375 DEBUG   ammeter.tests: stopped with: testing.busy_ports must be a list of port numbers, such as [5000], got [70000]
+2026-12-27 08:33:06,375 INFO    ammeter.tests: PASS  set busy_ports to [70000]
+2026-12-27 08:33:06,382 INFO    ammeter.tests: STEP  set busy_ports to [0]
+2026-12-27 08:33:06,389 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:33:06,390 DEBUG   ammeter.tests: stopped with: testing.busy_ports must be a list of port numbers, such as [5000], got [0]
+2026-12-27 08:33:06,390 INFO    ammeter.tests: PASS  set busy_ports to [0]
+2026-12-27 08:33:06,400 INFO    ammeter.tests: STEP  set busy_ports to ['abc']
+2026-12-27 08:33:06,413 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:33:06,415 DEBUG   ammeter.tests: stopped with: testing.busy_ports must be a list of port numbers, such as [5000], got ['abc']
+2026-12-27 08:33:06,415 INFO    ammeter.tests: PASS  set busy_ports to ['abc']
+2026-12-27 08:33:06,424 INFO    ammeter.tests: STEP  set busy_ports to 5000
+2026-12-27 08:33:06,438 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:33:06,439 DEBUG   ammeter.tests: stopped with: testing.busy_ports must be a list of port numbers, such as [5000], got 5000
+2026-12-27 08:33:06,439 INFO    ammeter.tests: PASS  set busy_ports to 5000
+2026-12-27 08:33:06,446 INFO    ammeter.tests: END   test_an_invalid_busy_ports_setting_is_refused: PASSED, 4 of 4 steps passed

@@ -1,0 +1,26 @@
+2026-12-27 08:32:55,571 INFO    ammeter.tests: START sanity.py::test_every_sample_has_the_same_fields_and_a_later_time[entes] (run 2026-12-27_08-32-51_23df)
+2026-12-27 08:32:55,575 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:32:55,577 INFO    ammeter.emulator: GreenleeAmmeter is running on port 5000
+2026-12-27 08:32:55,577 INFO    ammeter.emulator: EntesAmmeter is running on port 5001
+2026-12-27 08:32:55,578 INFO    ammeter.emulator: CircutorAmmeter is running on port 5002
+2026-12-27 08:32:55,579 INFO    ammeter.tests: STEP  sample entes and check each record
+2026-12-27 08:32:55,579 INFO    ammeter.framework: entes: sampling started: 5 measurements at 20 Hz over 0.25 s
+2026-12-27 08:32:55,593 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:47454
+2026-12-27 08:32:55,594 DEBUG   ammeter.emulator: EntesAmmeter replied 159.72240308713447
+2026-12-27 08:32:55,595 DEBUG   ammeter.framework: entes: measured 159.72240308713447 A
+2026-12-27 08:32:55,657 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:47455
+2026-12-27 08:32:55,658 DEBUG   ammeter.emulator: EntesAmmeter replied 50.39402308312168
+2026-12-27 08:32:55,658 DEBUG   ammeter.framework: entes: measured 50.39402308312168 A
+2026-12-27 08:32:55,703 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:47456
+2026-12-27 08:32:55,704 DEBUG   ammeter.emulator: EntesAmmeter replied 10.511720016460892
+2026-12-27 08:32:55,705 DEBUG   ammeter.framework: entes: measured 10.511720016460892 A
+2026-12-27 08:32:55,749 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:47457
+2026-12-27 08:32:55,750 DEBUG   ammeter.emulator: EntesAmmeter replied 99.00058119504057
+2026-12-27 08:32:55,751 DEBUG   ammeter.framework: entes: measured 99.00058119504057 A
+2026-12-27 08:32:55,783 DEBUG   ammeter.emulator: EntesAmmeter received b'MEASURE_ENTES -get_data' from 127.0.0.1:47458
+2026-12-27 08:32:55,784 DEBUG   ammeter.emulator: EntesAmmeter replied 88.4517587417483
+2026-12-27 08:32:55,785 DEBUG   ammeter.framework: entes: measured 88.4517587417483 A
+2026-12-27 08:32:55,785 INFO    ammeter.framework: entes: sampling finished: 5 ok, 0 failed
+2026-12-27 08:32:55,786 DEBUG   ammeter.tests: first sample: {'ammeter_type': 'entes', 'status': 'ok', 'current_a': 159.72240308713447, 'timestamp': '2026-12-27T06:32:55.579790+00:00', 'error': None, 'scheduled_s': 0.0, 'offset_s': 6.399990525096655e-06}
+2026-12-27 08:32:55,786 INFO    ammeter.tests: PASS  sample entes and check each record
+2026-12-27 08:32:55,790 INFO    ammeter.tests: END   test_every_sample_has_the_same_fields_and_a_later_time[entes]: PASSED, 1 of 1 steps passed

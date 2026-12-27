@@ -1,0 +1,43 @@
+2026-12-27 08:33:27,404 INFO    ammeter.tests: START functional.py::test_a_saved_run_is_drawn_as_a_histogram_per_ammeter (run 2026-12-27_08-33-23_c738)
+2026-12-27 08:33:27,408 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:33:27,409 INFO    ammeter.tests: STEP  charts need matplotlib
+2026-12-27 08:33:27,409 INFO    ammeter.tests: PASS  charts need matplotlib
+2026-12-27 08:33:27,410 INFO    ammeter.tests: STEP  plot a run with ordinary readings
+2026-12-27 08:33:27,411 INFO    ammeter.framework: greenlee: statistics {'mean': 3.5, 'median': 2.5, 'std_dev': 3.1622776601683795, 'min': 1.0, 'max': 9.0}
+2026-12-27 08:33:27,411 INFO    ammeter.framework: entes: statistics {'mean': 11.0, 'median': 11.0, 'std_dev': 1.0, 'min': 10.0, 'max': 12.0}
+2026-12-27 08:33:27,411 INFO    ammeter.framework: Saved run 2026-12-27_08-33-23_c738 to C:\Users\user\AppData\Local\Temp\pytest-of-user\pytest-2186\test_a_saved_run_is_drawn_as_a1
+2026-12-27 08:33:27,412 DEBUG   ammeter.framework: Loaded saved run 2026-12-27_08-33-23_c738
+2026-12-27 08:33:27,830 INFO    ammeter.main: Chart (histogram) saved to C:\Users\user\AppData\Local\Temp\pytest-of-user\pytest-2186\test_a_saved_run_is_drawn_as_a1\2026-12-27_08-33-23_c738_histogram.png
+2026-12-27 08:33:27,830 DEBUG   ammeter.tests: 2026-12-27_08-33-23_c738_histogram.png: 36375 bytes, 1000 x 600 pixels
+2026-12-27 08:33:27,830 INFO    ammeter.tests: PASS  plot a run with ordinary readings
+2026-12-27 08:33:27,832 INFO    ammeter.tests: STEP  plot a run with a spike, which needs a log scale
+2026-12-27 08:33:27,832 INFO    ammeter.framework: greenlee: statistics {'mean': 6.086, 'median': 0.11, 'std_dev': 13.368334974857564, 'min': 0.1, 'max': 30.0}
+2026-12-27 08:33:27,832 INFO    ammeter.framework: Saved run 2026-12-27_08-33-23_c738_02 to C:\Users\user\AppData\Local\Temp\pytest-of-user\pytest-2186\test_a_saved_run_is_drawn_as_a1
+2026-12-27 08:33:27,832 DEBUG   ammeter.framework: Loaded saved run 2026-12-27_08-33-23_c738_02
+2026-12-27 08:33:27,917 INFO    ammeter.main: Chart (histogram) saved to C:\Users\user\AppData\Local\Temp\pytest-of-user\pytest-2186\test_a_saved_run_is_drawn_as_a1\2026-12-27_08-33-23_c738_02_histogram.png
+2026-12-27 08:33:27,917 DEBUG   ammeter.tests: 2026-12-27_08-33-23_c738_02_histogram.png: 16928 bytes, 1000 x 300 pixels
+2026-12-27 08:33:27,917 INFO    ammeter.tests: PASS  plot a run with a spike, which needs a log scale
+2026-12-27 08:33:27,918 INFO    ammeter.tests: STEP  plot a run with identical readings
+2026-12-27 08:33:27,919 INFO    ammeter.framework: greenlee: statistics {'mean': 5.0, 'median': 5.0, 'std_dev': 0.0, 'min': 5.0, 'max': 5.0}
+2026-12-27 08:33:27,919 INFO    ammeter.framework: Saved run 2026-12-27_08-33-23_c738_03 to C:\Users\user\AppData\Local\Temp\pytest-of-user\pytest-2186\test_a_saved_run_is_drawn_as_a1
+2026-12-27 08:33:27,919 DEBUG   ammeter.framework: Loaded saved run 2026-12-27_08-33-23_c738_03
+2026-12-27 08:33:27,987 INFO    ammeter.main: Chart (histogram) saved to C:\Users\user\AppData\Local\Temp\pytest-of-user\pytest-2186\test_a_saved_run_is_drawn_as_a1\2026-12-27_08-33-23_c738_03_histogram.png
+2026-12-27 08:33:27,987 DEBUG   ammeter.tests: 2026-12-27_08-33-23_c738_03_histogram.png: 18016 bytes, 1000 x 300 pixels
+2026-12-27 08:33:27,987 INFO    ammeter.tests: PASS  plot a run with identical readings
+2026-12-27 08:33:27,989 INFO    ammeter.tests: STEP  plot a run with failed readings and an ammeter with none
+2026-12-27 08:33:27,989 INFO    ammeter.framework: greenlee: statistics {'mean': 2.0, 'median': 2.0, 'std_dev': 1.4142135623730951, 'min': 1.0, 'max': 3.0}
+2026-12-27 08:33:27,989 INFO    ammeter.framework: entes: statistics {'mean': None, 'median': None, 'std_dev': None, 'min': None, 'max': None}
+2026-12-27 08:33:27,990 INFO    ammeter.framework: Saved run 2026-12-27_08-33-23_c738_04 to C:\Users\user\AppData\Local\Temp\pytest-of-user\pytest-2186\test_a_saved_run_is_drawn_as_a1
+2026-12-27 08:33:27,990 DEBUG   ammeter.framework: Loaded saved run 2026-12-27_08-33-23_c738_04
+2026-12-27 08:33:28,468 INFO    ammeter.main: Chart (histogram) saved to C:\Users\user\AppData\Local\Temp\pytest-of-user\pytest-2186\test_a_saved_run_is_drawn_as_a1\2026-12-27_08-33-23_c738_04_histogram.png
+2026-12-27 08:33:28,469 DEBUG   ammeter.tests: 2026-12-27_08-33-23_c738_04_histogram.png: 35147 bytes, 1000 x 600 pixels
+2026-12-27 08:33:28,470 INFO    ammeter.tests: PASS  plot a run with failed readings and an ammeter with none
+2026-12-27 08:33:28,472 INFO    ammeter.tests: STEP  both plot types give two images with the names of their types
+2026-12-27 08:33:28,474 INFO    ammeter.framework: greenlee: statistics {'mean': 3.5, 'median': 2.5, 'std_dev': 3.1622776601683795, 'min': 1.0, 'max': 9.0}
+2026-12-27 08:33:28,474 INFO    ammeter.framework: entes: statistics {'mean': 11.0, 'median': 11.0, 'std_dev': 1.0, 'min': 10.0, 'max': 12.0}
+2026-12-27 08:33:28,475 INFO    ammeter.framework: Saved run 2026-12-27_08-33-23_c738_05 to C:\Users\user\AppData\Local\Temp\pytest-of-user\pytest-2186\test_a_saved_run_is_drawn_as_a1
+2026-12-27 08:33:28,476 DEBUG   ammeter.framework: Loaded saved run 2026-12-27_08-33-23_c738_05
+2026-12-27 08:33:28,888 INFO    ammeter.main: Chart (time_series) saved to C:\Users\user\AppData\Local\Temp\pytest-of-user\pytest-2186\test_a_saved_run_is_drawn_as_a1\2026-12-27_08-33-23_c738_05.png
+2026-12-27 08:33:29,217 INFO    ammeter.main: Chart (histogram) saved to C:\Users\user\AppData\Local\Temp\pytest-of-user\pytest-2186\test_a_saved_run_is_drawn_as_a1\2026-12-27_08-33-23_c738_05_histogram.png
+2026-12-27 08:33:29,218 INFO    ammeter.tests: PASS  both plot types give two images with the names of their types
+2026-12-27 08:33:29,218 INFO    ammeter.tests: END   test_a_saved_run_is_drawn_as_a_histogram_per_ammeter: PASSED, 6 of 6 steps passed

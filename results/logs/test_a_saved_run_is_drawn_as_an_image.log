@@ -1,0 +1,12 @@
+2026-12-27 08:33:26,600 INFO    ammeter.tests: START functional.py::test_a_saved_run_is_drawn_as_an_image (run 2026-12-27_08-33-23_c738)
+2026-12-27 08:33:26,621 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:33:26,622 INFO    ammeter.tests: STEP  save a run and plot it
+2026-12-27 08:33:26,824 INFO    ammeter.framework: greenlee: statistics {'mean': 2.0, 'median': 2.0, 'std_dev': 1.4142135623730951, 'min': 1.0, 'max': 3.0}
+2026-12-27 08:33:26,824 INFO    ammeter.framework: entes: statistics {'mean': 11.0, 'median': 11.0, 'std_dev': 1.0, 'min': 10.0, 'max': 12.0}
+2026-12-27 08:33:26,824 INFO    ammeter.framework: Saved run 2026-12-27_08-33-23_c738 to C:\Users\user\AppData\Local\Temp\pytest-of-user\pytest-2186\test_a_saved_run_is_drawn_as_a0
+2026-12-27 08:33:26,825 DEBUG   ammeter.framework: Loaded saved run 2026-12-27_08-33-23_c738
+2026-12-27 08:33:27,402 INFO    ammeter.main: Chart (time_series) saved to C:\Users\user\AppData\Local\Temp\pytest-of-user\pytest-2186\test_a_saved_run_is_drawn_as_a0\2026-12-27_08-33-23_c738.png
+2026-12-27 08:33:27,402 INFO    ammeter.tests: PASS  save a run and plot it
+2026-12-27 08:33:27,402 INFO    ammeter.tests: STEP  the chart is a PNG image
+2026-12-27 08:33:27,402 INFO    ammeter.tests: PASS  the chart is a PNG image
+2026-12-27 08:33:27,403 INFO    ammeter.tests: END   test_a_saved_run_is_drawn_as_an_image: PASSED, 2 of 2 steps passed

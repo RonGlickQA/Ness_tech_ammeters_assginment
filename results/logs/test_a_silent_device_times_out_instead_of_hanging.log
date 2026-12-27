@@ -1,0 +1,9 @@
+2026-12-27 08:33:15,746 INFO    ammeter.tests: START invalid.py::test_a_silent_device_times_out_instead_of_hanging (run 2026-12-27_08-32-59_3834)
+2026-12-27 08:33:15,748 WARNING ammeter.tests: On purpose: a stand-in device on port 5000 answers None
+2026-12-27 08:33:15,752 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:33:15,752 DEBUG   ammeter.tests: Test setup: greenlee uses port 5000
+2026-12-27 08:33:15,752 INFO    ammeter.tests: STEP  read a device that never answers
+2026-12-27 08:33:20,768 WARNING ammeter.framework: greenlee: measurement failed: TimeoutError: timed out
+2026-12-27 08:33:20,769 DEBUG   ammeter.tests: after 5.0 s: {'ammeter_type': 'greenlee', 'status': 'error', 'current_a': None, 'timestamp': '2026-12-27T06:33:15.752963+00:00', 'error': 'TimeoutError: timed out'}
+2026-12-27 08:33:20,769 INFO    ammeter.tests: PASS  read a device that never answers
+2026-12-27 08:33:20,771 INFO    ammeter.tests: END   test_a_silent_device_times_out_instead_of_hanging: PASSED, 1 of 1 steps passed

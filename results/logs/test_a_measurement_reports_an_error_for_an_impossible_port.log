@@ -1,0 +1,32 @@
+2026-12-27 08:33:05,960 INFO    ammeter.tests: START invalid.py::test_a_measurement_reports_an_error_for_an_impossible_port (run 2026-12-27_08-32-59_3834)
+2026-12-27 08:33:05,969 INFO    ammeter.tests: STEP  read greenlee on port 70000
+2026-12-27 08:33:05,985 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:33:05,986 DEBUG   ammeter.tests: Test setup: greenlee uses port 70000
+2026-12-27 08:33:05,989 WARNING ammeter.framework: greenlee: measurement failed: OverflowError: connect(): port must be 0-65535.
+2026-12-27 08:33:05,989 DEBUG   ammeter.tests: result: {'ammeter_type': 'greenlee', 'status': 'error', 'current_a': None, 'timestamp': '2026-12-27T06:33:05.986658+00:00', 'error': 'OverflowError: connect(): port must be 0-65535.'}
+2026-12-27 08:33:05,990 INFO    ammeter.tests: PASS  read greenlee on port 70000
+2026-12-27 08:33:05,999 INFO    ammeter.tests: STEP  read greenlee on port -1
+2026-12-27 08:33:06,014 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:33:06,014 DEBUG   ammeter.tests: Test setup: greenlee uses port -1
+2026-12-27 08:33:06,016 WARNING ammeter.framework: greenlee: measurement failed: OverflowError: connect(): port must be 0-65535.
+2026-12-27 08:33:06,017 DEBUG   ammeter.tests: result: {'ammeter_type': 'greenlee', 'status': 'error', 'current_a': None, 'timestamp': '2026-12-27T06:33:06.015501+00:00', 'error': 'OverflowError: connect(): port must be 0-65535.'}
+2026-12-27 08:33:06,017 INFO    ammeter.tests: PASS  read greenlee on port -1
+2026-12-27 08:33:06,023 INFO    ammeter.tests: STEP  read greenlee on port 'abc'
+2026-12-27 08:33:06,036 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:33:06,036 DEBUG   ammeter.tests: Test setup: greenlee uses port 'abc'
+2026-12-27 08:33:06,038 WARNING ammeter.framework: greenlee: measurement failed: TypeError: 'str' object cannot be interpreted as an integer
+2026-12-27 08:33:06,038 DEBUG   ammeter.tests: result: {'ammeter_type': 'greenlee', 'status': 'error', 'current_a': None, 'timestamp': '2026-12-27T06:33:06.037525+00:00', 'error': "TypeError: 'str' object cannot be interpreted as an integer"}
+2026-12-27 08:33:06,039 INFO    ammeter.tests: PASS  read greenlee on port 'abc'
+2026-12-27 08:33:06,048 INFO    ammeter.tests: STEP  read greenlee on port 0
+2026-12-27 08:33:06,061 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:33:06,062 DEBUG   ammeter.tests: Test setup: greenlee uses port 0
+2026-12-27 08:33:06,066 WARNING ammeter.framework: greenlee: measurement failed: OSError: [WinError 10049] The requested address is not valid in its context
+2026-12-27 08:33:06,066 DEBUG   ammeter.tests: result: {'ammeter_type': 'greenlee', 'status': 'error', 'current_a': None, 'timestamp': '2026-12-27T06:33:06.062742+00:00', 'error': 'OSError: [WinError 10049] The requested address is not valid in its context'}
+2026-12-27 08:33:06,066 INFO    ammeter.tests: PASS  read greenlee on port 0
+2026-12-27 08:33:06,075 INFO    ammeter.tests: STEP  read greenlee on port None
+2026-12-27 08:33:06,086 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:33:06,087 DEBUG   ammeter.tests: Test setup: greenlee uses port None
+2026-12-27 08:33:06,088 WARNING ammeter.framework: greenlee: measurement failed: TypeError: 'NoneType' object cannot be interpreted as an integer
+2026-12-27 08:33:06,088 DEBUG   ammeter.tests: result: {'ammeter_type': 'greenlee', 'status': 'error', 'current_a': None, 'timestamp': '2026-12-27T06:33:06.087463+00:00', 'error': "TypeError: 'NoneType' object cannot be interpreted as an integer"}
+2026-12-27 08:33:06,089 INFO    ammeter.tests: PASS  read greenlee on port None
+2026-12-27 08:33:06,094 INFO    ammeter.tests: END   test_a_measurement_reports_an_error_for_an_impossible_port: PASSED, 5 of 5 steps passed

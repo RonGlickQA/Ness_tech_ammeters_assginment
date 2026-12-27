@@ -1,0 +1,26 @@
+2026-12-27 08:32:55,325 INFO    ammeter.tests: START sanity.py::test_every_sample_has_the_same_fields_and_a_later_time[greenlee] (run 2026-12-27_08-32-51_23df)
+2026-12-27 08:32:55,329 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:32:55,332 INFO    ammeter.emulator: GreenleeAmmeter is running on port 5000
+2026-12-27 08:32:55,332 INFO    ammeter.emulator: EntesAmmeter is running on port 5001
+2026-12-27 08:32:55,333 INFO    ammeter.emulator: CircutorAmmeter is running on port 5002
+2026-12-27 08:32:55,335 INFO    ammeter.tests: STEP  sample greenlee and check each record
+2026-12-27 08:32:55,335 INFO    ammeter.framework: greenlee: sampling started: 5 measurements at 20 Hz over 0.25 s
+2026-12-27 08:32:55,358 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:47449
+2026-12-27 08:32:55,359 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.05750454142694119
+2026-12-27 08:32:55,360 DEBUG   ammeter.framework: greenlee: measured 0.05750454142694119 A
+2026-12-27 08:32:55,404 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:47450
+2026-12-27 08:32:55,404 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.01865477130037491
+2026-12-27 08:32:55,405 DEBUG   ammeter.framework: greenlee: measured 0.01865477130037491 A
+2026-12-27 08:32:55,452 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:47451
+2026-12-27 08:32:55,453 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.06603728865420959
+2026-12-27 08:32:55,454 DEBUG   ammeter.framework: greenlee: measured 0.06603728865420959 A
+2026-12-27 08:32:55,499 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:47452
+2026-12-27 08:32:55,500 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.271066950005139
+2026-12-27 08:32:55,500 DEBUG   ammeter.framework: greenlee: measured 0.271066950005139 A
+2026-12-27 08:32:55,562 DEBUG   ammeter.emulator: GreenleeAmmeter received b'MEASURE_GREENLEE -get_measurement' from 127.0.0.1:47453
+2026-12-27 08:32:55,563 DEBUG   ammeter.emulator: GreenleeAmmeter replied 0.24377413003529627
+2026-12-27 08:32:55,564 DEBUG   ammeter.framework: greenlee: measured 0.24377413003529627 A
+2026-12-27 08:32:55,564 INFO    ammeter.framework: greenlee: sampling finished: 5 ok, 0 failed
+2026-12-27 08:32:55,565 DEBUG   ammeter.tests: first sample: {'ammeter_type': 'greenlee', 'status': 'ok', 'current_a': 0.05750454142694119, 'timestamp': '2026-12-27T06:32:55.335530+00:00', 'error': None, 'scheduled_s': 0.0, 'offset_s': 6.799993570894003e-06}
+2026-12-27 08:32:55,565 INFO    ammeter.tests: PASS  sample greenlee and check each record
+2026-12-27 08:32:55,569 INFO    ammeter.tests: END   test_every_sample_has_the_same_fields_and_a_later_time[greenlee]: PASSED, 1 of 1 steps passed

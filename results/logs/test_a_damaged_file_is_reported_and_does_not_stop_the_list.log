@@ -1,0 +1,11 @@
+2026-12-27 08:33:08,740 INFO    ammeter.tests: START invalid.py::test_a_damaged_file_is_reported_and_does_not_stop_the_list (run 2026-12-27_08-32-59_3834)
+2026-12-27 08:33:08,746 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:33:08,746 INFO    ammeter.tests: STEP  load a damaged file
+2026-12-27 08:33:08,747 WARNING ammeter.tests: On purpose: writing a bad result file damaged.json: {not json
+2026-12-27 08:33:08,748 INFO    ammeter.tests: PASS  load a damaged file
+2026-12-27 08:33:08,748 INFO    ammeter.tests: STEP  list the runs with the damaged file among them
+2026-12-27 08:33:08,749 WARNING ammeter.framework: Saved run damaged cannot be read: ValueError: Saved run 'damaged' is damaged: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)
+2026-12-27 08:33:08,749 INFO    ammeter.framework: Listed 1 saved runs in C:\Users\user\AppData\Local\Temp\pytest-of-user\pytest-2185\test_a_damaged_file_is_reporte0
+2026-12-27 08:33:08,749 DEBUG   ammeter.tests: listed: [{'run_id': 'damaged', 'created': None, 'ammeters': [], 'error': "ValueError: Saved run 'damaged' is damaged: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)"}]
+2026-12-27 08:33:08,749 INFO    ammeter.tests: PASS  list the runs with the damaged file among them
+2026-12-27 08:33:08,749 INFO    ammeter.tests: END   test_a_damaged_file_is_reported_and_does_not_stop_the_list: PASSED, 2 of 2 steps passed

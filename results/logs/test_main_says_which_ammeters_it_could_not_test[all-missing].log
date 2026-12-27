@@ -1,0 +1,13 @@
+2026-12-27 08:33:21,676 INFO    ammeter.tests: START invalid.py::test_main_says_which_ammeters_it_could_not_test[all-missing] (run 2026-12-27_08-32-59_3834)
+2026-12-27 08:33:21,717 INFO    ammeter.tests: STEP  run main.py with the ports [70000, 'abc', 0]
+2026-12-27 08:33:21,958 DEBUG   ammeter.tests: main.py  ended with exit code 1
+Cannot start the emulators:
+  CircutorAmmeter, port 70000: bind(): port must be 0-65535.
+  EntesAmmeter, port abc: 'str' object cannot be interpreted as an integer
+  GreenleeAmmeter, port 0: port must be 1-65535
+Close the program using the port (for example another main.py), or change the port in config/config.yaml.
+
+2026-12-27 08:33:21,958 INFO    ammeter.tests: PASS  run main.py with the ports [70000, 'abc', 0]
+2026-12-27 08:33:21,958 INFO    ammeter.tests: STEP  only the ammeters with a port are tested and saved
+2026-12-27 08:33:21,959 INFO    ammeter.tests: PASS  only the ammeters with a port are tested and saved
+2026-12-27 08:33:21,959 INFO    ammeter.tests: END   test_main_says_which_ammeters_it_could_not_test[all-missing]: PASSED, 2 of 2 steps passed

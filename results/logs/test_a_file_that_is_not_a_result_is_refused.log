@@ -1,0 +1,24 @@
+2026-12-27 08:33:08,772 INFO    ammeter.tests: START invalid.py::test_a_file_that_is_not_a_result_is_refused (run 2026-12-27_08-32-59_3834)
+2026-12-27 08:33:08,777 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:33:08,778 WARNING ammeter.tests: On purpose: writing a bad result file odd.json: []
+2026-12-27 08:33:08,780 INFO    ammeter.tests: STEP  --compare a file holding []
+2026-12-27 08:33:08,780 DEBUG   ammeter.tests: stopped with: Cannot compare: Saved run 'odd' is damaged: it is not a test result
+2026-12-27 08:33:08,780 INFO    ammeter.tests: PASS  --compare a file holding []
+2026-12-27 08:33:08,782 INFO    ammeter.tests: STEP  --plot a file holding []
+2026-12-27 08:33:08,782 DEBUG   ammeter.tests: stopped with: Cannot plot: Saved run 'odd' is damaged: it is not a test result
+2026-12-27 08:33:08,782 INFO    ammeter.tests: PASS  --plot a file holding []
+2026-12-27 08:33:08,783 WARNING ammeter.tests: On purpose: writing a bad result file odd.json: {}
+2026-12-27 08:33:08,784 INFO    ammeter.tests: STEP  --compare a file holding {}
+2026-12-27 08:33:08,784 DEBUG   ammeter.tests: stopped with: Cannot compare: Saved run 'odd' is damaged: it is not a test result
+2026-12-27 08:33:08,784 INFO    ammeter.tests: PASS  --compare a file holding {}
+2026-12-27 08:33:08,786 INFO    ammeter.tests: STEP  --plot a file holding {}
+2026-12-27 08:33:08,786 DEBUG   ammeter.tests: stopped with: Cannot plot: Saved run 'odd' is damaged: it is not a test result
+2026-12-27 08:33:08,786 INFO    ammeter.tests: PASS  --plot a file holding {}
+2026-12-27 08:33:08,787 WARNING ammeter.tests: On purpose: writing a bad result file odd.json: {"ammeters": []}
+2026-12-27 08:33:08,789 INFO    ammeter.tests: STEP  --compare a file holding {"ammeters": []}
+2026-12-27 08:33:08,790 DEBUG   ammeter.tests: stopped with: Cannot compare: Saved run 'odd' is damaged: it is not a test result
+2026-12-27 08:33:08,790 INFO    ammeter.tests: PASS  --compare a file holding {"ammeters": []}
+2026-12-27 08:33:08,792 INFO    ammeter.tests: STEP  --plot a file holding {"ammeters": []}
+2026-12-27 08:33:08,792 DEBUG   ammeter.tests: stopped with: Cannot plot: Saved run 'odd' is damaged: it is not a test result
+2026-12-27 08:33:08,792 INFO    ammeter.tests: PASS  --plot a file holding {"ammeters": []}
+2026-12-27 08:33:08,793 INFO    ammeter.tests: END   test_a_file_that_is_not_a_result_is_refused: PASSED, 6 of 6 steps passed

@@ -1,0 +1,23 @@
+2026-12-27 08:33:08,794 INFO    ammeter.tests: START invalid.py::test_a_result_with_wrong_values_inside_is_refused (run 2026-12-27_08-32-59_3834)
+2026-12-27 08:33:08,797 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:33:08,798 WARNING ammeter.tests: On purpose: writing a bad result file odd.json: {"ammeters": {"greenlee": 5}, "metadata": []}
+2026-12-27 08:33:08,799 INFO    ammeter.tests: STEP  --compare a result with wrong values
+2026-12-27 08:33:08,800 DEBUG   ammeter.framework: Loaded saved run odd
+2026-12-27 08:33:08,800 DEBUG   ammeter.framework: Loaded saved run odd
+2026-12-27 08:33:08,800 DEBUG   ammeter.tests: stopped with: Cannot compare: 'int' object is not subscriptable
+2026-12-27 08:33:08,800 INFO    ammeter.tests: PASS  --compare a result with wrong values
+2026-12-27 08:33:08,801 INFO    ammeter.tests: STEP  --plot a result with wrong values
+2026-12-27 08:33:08,801 DEBUG   ammeter.framework: Loaded saved run odd
+2026-12-27 08:33:09,185 DEBUG   ammeter.tests: stopped with: Cannot plot: 'int' object is not subscriptable
+2026-12-27 08:33:09,186 INFO    ammeter.tests: PASS  --plot a result with wrong values
+2026-12-27 08:33:09,187 WARNING ammeter.tests: On purpose: writing a bad result file odd.json: {"ammeters": {"greenlee": {"samples": [], "analysis": {"metrics": []}}}, "metadata": []}
+2026-12-27 08:33:09,187 INFO    ammeter.tests: STEP  --compare a result with wrong values
+2026-12-27 08:33:09,187 DEBUG   ammeter.framework: Loaded saved run odd
+2026-12-27 08:33:09,188 DEBUG   ammeter.framework: Loaded saved run odd
+2026-12-27 08:33:09,188 DEBUG   ammeter.tests: stopped with: Cannot compare: 'list' object is not a mapping
+2026-12-27 08:33:09,188 INFO    ammeter.tests: PASS  --compare a result with wrong values
+2026-12-27 08:33:09,188 INFO    ammeter.tests: STEP  --plot a result with wrong values
+2026-12-27 08:33:09,188 DEBUG   ammeter.framework: Loaded saved run odd
+2026-12-27 08:33:09,192 DEBUG   ammeter.tests: stopped with: Cannot plot: 'list' object has no attribute 'get'
+2026-12-27 08:33:09,192 INFO    ammeter.tests: PASS  --plot a result with wrong values
+2026-12-27 08:33:09,193 INFO    ammeter.tests: END   test_a_result_with_wrong_values_inside_is_refused: PASSED, 4 of 4 steps passed

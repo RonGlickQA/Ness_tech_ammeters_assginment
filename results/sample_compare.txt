@@ -1,0 +1,18 @@
+greenlee
+  mean         0.2614 ->     0.2893   change 0.0280
+  median       0.1166 ->     0.1027   change -0.0139
+  std_dev      0.3955 ->     0.6363   change 0.2408
+  min          0.0147 ->     0.0154   change 0.0006
+  max          1.9937 ->     4.2432   change 2.2496
+entes
+  mean        57.7429 ->    67.8707   change 10.1278
+  median      48.2118 ->    60.3943   change 12.1825
+  std_dev     38.7829 ->    37.4681   change -1.3148
+  min         10.4744 ->    10.5189   change 0.0445
+  max        176.0255 ->   173.7028   change -2.3227
+circutor
+  mean         0.0273 ->     0.0286   change 0.0013
+  median       0.0253 ->     0.0250   change -0.0003
+  std_dev      0.0144 ->     0.0153   change 0.0009
+  min          0.0053 ->     0.0065   change 0.0011
+  max          0.0629 ->     0.0701   change 0.0072

@@ -1,0 +1,14 @@
+2026-12-27 08:33:35,392 INFO    ammeter.tests: START functional.py::test_all_ports_busy_stops_with_a_message (run 2026-12-27_08-33-23_c738)
+2026-12-27 08:33:35,396 INFO    ammeter.tests: STEP  starting the emulators stops with a message while all three ports are held
+2026-12-27 08:33:35,397 WARNING ammeter.tests: On purpose: another program holds the ports [5000, 5001, 5002]
+2026-12-27 08:33:35,414 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:33:35,419 ERROR   ammeter.emulator: GreenleeAmmeter could not start on port 5000: [WinError 10048] Only one usage of each socket address (protocol/network address/port) is normally permitted
+2026-12-27 08:33:35,420 ERROR   ammeter.emulator: EntesAmmeter could not start on port 5001: [WinError 10048] Only one usage of each socket address (protocol/network address/port) is normally permitted
+2026-12-27 08:33:35,422 ERROR   ammeter.emulator: CircutorAmmeter could not start on port 5002: [WinError 10048] Only one usage of each socket address (protocol/network address/port) is normally permitted
+2026-12-27 08:33:35,424 DEBUG   ammeter.tests: stopped with: Cannot start the emulators:
+  GreenleeAmmeter, port 5000: [WinError 10048] Only one usage of each socket address (protocol/network address/port) is normally permitted
+  EntesAmmeter, port 5001: [WinError 10048] Only one usage of each socket address (protocol/network address/port) is normally permitted
+  CircutorAmmeter, port 5002: [WinError 10048] Only one usage of each socket address (protocol/network address/port) is normally permitted
+Close the program using the port (for example another main.py), or change the port in config/config.yaml.
+2026-12-27 08:33:35,424 INFO    ammeter.tests: PASS  starting the emulators stops with a message while all three ports are held
+2026-12-27 08:33:35,427 INFO    ammeter.tests: END   test_all_ports_busy_stops_with_a_message: PASSED, 1 of 1 steps passed

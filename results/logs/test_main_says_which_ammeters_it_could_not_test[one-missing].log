@@ -1,0 +1,59 @@
+2026-12-27 08:33:20,783 INFO    ammeter.tests: START invalid.py::test_main_says_which_ammeters_it_could_not_test[one-missing] (run 2026-12-27_08-32-59_3834)
+2026-12-27 08:33:20,833 INFO    ammeter.tests: STEP  run main.py with the ports [70000]
+2026-12-27 08:33:21,674 DEBUG   ammeter.tests: main.py  ended with exit code 1
+GreenleeAmmeter is running on port 5000
+EntesAmmeter is running on port 5001
+circutor will not be tested: port 70000: bind(): port must be 0-65535.
+Connected by ('127.0.0.1', 21077)
+ENTES Ammeter - Magnetic Field: 0.08586184975173455T, Calibration Factor: 1013.9490320765834, Current: 87.05953944807628A
+Received current measurement from port 5001: 87.05953944807628 A
+Connected by ('127.0.0.1', 21078)
+ENTES Ammeter - Magnetic Field: 0.09454921394952287T, Calibration Factor: 1994.7593079156882, Current: 188.60292458192257A
+Received current measurement from port 5001: 188.60292458192257 A
+Connected by ('127.0.0.1', 21079)
+ENTES Ammeter - Magnetic Field: 0.019169636022963933T, Calibration Factor: 837.3325980411939, Current: 16.05136113461245A
+Received current measurement from port 5001: 16.05136113461245 A
+Connected by ('127.0.0.1', 21080)
+ENTES Ammeter - Magnetic Field: 0.04750326698108611T, Calibration Factor: 1664.4962978160522, Current: 79.06901202418534A
+Received current measurement from port 5001: 79.06901202418534 A
+Connected by ('127.0.0.1', 21081)
+ENTES Ammeter - Magnetic Field: 0.07164455697901333T, Calibration Factor: 1709.1747897518162, Current: 122.45307061146713A
+Received current measurement from port 5001: 122.45307061146713 A
+Connected by ('127.0.0.1', 29123)
+Greenlee Ammeter - Voltage: 1.0173657020694935V, Resistance: 40.25320173006897 Ohm, Current: 0.02527415605078504A
+Received current measurement from port 5000: 0.02527415605078504 A
+Connected by ('127.0.0.1', 29124)
+Greenlee Ammeter - Voltage: 9.794189778634022V, Resistance: 46.214528450582606 Ohm, Current: 0.2119288047936482A
+Received current measurement from port 5000: 0.2119288047936482 A
+Connected by ('127.0.0.1', 29125)
+Greenlee Ammeter - Voltage: 1.4689587096792125V, Resistance: 88.03739422870464 Ohm, Current: 0.016685622314798792A
+Received current measurement from port 5000: 0.016685622314798792 A
+Connected by ('127.0.0.1', 29126)
+Greenlee Ammeter - Voltage: 4.31244057016388V, Resistance: 1.8390615933381422 Ohm, Current: 2.344913615609918A
+Received current measurement from port 5000: 2.344913615609918 A
+Connected by ('127.0.0.1', 29127)
+Greenlee Ammeter - Voltage: 8.146296973362583V, Resistance: 11.780834616403402 Ohm, Current: 0.6914872535448244A
+Received current measurement from port 5000: 0.6914872535448244 A
+
+Results:
+  entes      5/5 ok, 20 Hz over 0.25 s, max delay 0.6 ms
+    current (A): 87.0595, 188.6029, 16.0514, 79.0690, 122.4531
+    statistics (A): mean 98.6472, median 87.0595, std_dev 63.2424, min 16.0514, max 188.6029
+  greenlee   5/5 ok, 20 Hz over 0.25 s, max delay 0.6 ms
+    current (A): 0.0253, 0.2119, 0.0167, 2.3449, 0.6915
+    statistics (A): mean 0.6581, median 0.2119, std_dev 0.9820, min 0.0167, max 2.3449
+
+Consistency ranking (std dev / mean, lower is better; not a measure of accuracy):
+  1. entes        64.1%  (5 readings, 0 failed)
+  2. greenlee    149.2%  (5 readings, 0 failed)
+
+Not tested (port unavailable):
+  circutor   port 70000: bind(): port must be 0-65535.
+
+Saved as run 2026-12-27_08-33-21_cf14
+Log written to results/logs/2026-12-27_08-33-21_cf14_test.log
+
+2026-12-27 08:33:21,674 INFO    ammeter.tests: PASS  run main.py with the ports [70000]
+2026-12-27 08:33:21,674 INFO    ammeter.tests: STEP  only the ammeters with a port are tested and saved
+2026-12-27 08:33:21,675 INFO    ammeter.tests: PASS  only the ammeters with a port are tested and saved
+2026-12-27 08:33:21,675 INFO    ammeter.tests: END   test_main_says_which_ammeters_it_could_not_test[one-missing]: PASSED, 2 of 2 steps passed

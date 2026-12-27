@@ -1,0 +1,33 @@
+2026-12-27 08:33:33,899 INFO    ammeter.tests: START functional.py::test_sampling_continues_through_failures_and_counts_them (run 2026-12-27_08-33-23_c738)
+2026-12-27 08:33:33,903 INFO    ammeter.tests: STEP  sample circutor while every reply is a bad value
+2026-12-27 08:33:33,915 INFO    ammeter.framework: Configuration loaded from D:\PyCharm projects\Test_QA_expanded\config\config.yaml
+2026-12-27 08:33:33,916 WARNING ammeter.tests: On purpose: every reply is affected by {'types': ['bad_value']}
+2026-12-27 08:33:33,917 WARNING ammeter.main: Error simulation is ON: {'enabled': True, 'probability': 1, 'types': ['bad_value']}
+2026-12-27 08:33:33,921 INFO    ammeter.emulator: GreenleeAmmeter is running on port 5000
+2026-12-27 08:33:33,922 INFO    ammeter.emulator: EntesAmmeter is running on port 5001
+2026-12-27 08:33:33,923 INFO    ammeter.emulator: CircutorAmmeter is running on port 5002
+2026-12-27 08:33:33,924 INFO    ammeter.framework: circutor: sampling started: 5 measurements at 20 Hz over 0.25 s
+2026-12-27 08:33:33,931 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:18674
+2026-12-27 08:33:33,932 WARNING ammeter.emulator: CircutorAmmeter is simulating an error: bad_value
+2026-12-27 08:33:33,934 DEBUG   ammeter.emulator: CircutorAmmeter replied ERR
+2026-12-27 08:33:33,935 WARNING ammeter.framework: circutor: measurement failed: ValueError: could not convert string to float: 'ERR'
+2026-12-27 08:33:33,994 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:2798
+2026-12-27 08:33:33,994 WARNING ammeter.emulator: CircutorAmmeter is simulating an error: bad_value
+2026-12-27 08:33:33,995 DEBUG   ammeter.emulator: CircutorAmmeter replied ERR
+2026-12-27 08:33:33,995 WARNING ammeter.framework: circutor: measurement failed: ValueError: could not convert string to float: 'ERR'
+2026-12-27 08:33:34,040 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:2799
+2026-12-27 08:33:34,041 WARNING ammeter.emulator: CircutorAmmeter is simulating an error: bad_value
+2026-12-27 08:33:34,042 DEBUG   ammeter.emulator: CircutorAmmeter replied ERR
+2026-12-27 08:33:34,043 WARNING ammeter.framework: circutor: measurement failed: ValueError: could not convert string to float: 'ERR'
+2026-12-27 08:33:34,102 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:2800
+2026-12-27 08:33:34,102 WARNING ammeter.emulator: CircutorAmmeter is simulating an error: bad_value
+2026-12-27 08:33:34,103 DEBUG   ammeter.emulator: CircutorAmmeter replied ERR
+2026-12-27 08:33:34,103 WARNING ammeter.framework: circutor: measurement failed: ValueError: could not convert string to float: 'ERR'
+2026-12-27 08:33:34,129 DEBUG   ammeter.emulator: CircutorAmmeter received b'MEASURE_CIRCUTOR -get_measurement' from 127.0.0.1:2801
+2026-12-27 08:33:34,130 WARNING ammeter.emulator: CircutorAmmeter is simulating an error: bad_value
+2026-12-27 08:33:34,131 DEBUG   ammeter.emulator: CircutorAmmeter replied ERR
+2026-12-27 08:33:34,131 WARNING ammeter.framework: circutor: measurement failed: ValueError: could not convert string to float: 'ERR'
+2026-12-27 08:33:34,132 INFO    ammeter.framework: circutor: sampling finished: 0 ok, 5 failed
+2026-12-27 08:33:34,133 DEBUG   ammeter.tests: 5 of 5 samples failed
+2026-12-27 08:33:34,133 INFO    ammeter.tests: PASS  sample circutor while every reply is a bad value
+2026-12-27 08:33:34,140 INFO    ammeter.tests: END   test_sampling_continues_through_failures_and_counts_them: PASSED, 1 of 1 steps passed
